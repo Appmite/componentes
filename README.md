@@ -13,6 +13,8 @@ Os arquivos SCSS e TSX de [ButtonX](src/scripts/components/ButtonX) e [MenuX](sr
 
 **Estado de consumo** — acervo migrado, ainda sem pacote autônomo. A origem preserva os caminhos usados pelo perfil atual. MenuX importa NavIcon, que importa os dois controles. O acervo também depende de Preact, aliases de jcemTS, auxiliares de classes e Font Awesome. Copiar NavIcon para cá duplicaria a autoridade do layout. Antes do corte, separar o contrato do painel, resolver dependências opcionais e provar instalação isolada, integração, aliases, temas, acessibilidade e ausência de regressão. Em caso de divergência, manter o consumidor na revisão de origem. Não editar as duas cópias em paralelo.
 
+O [estudo das folhas SCSS](ESTUDO.md) apresenta os tamanhos reais de MenuX e o bloqueio de compilação de ButtonX já presente na origem.
+
 Consultar o [RCF especializado](RCF.md) e a [matriz das issues e frentes de trabalho](https://github.com/Appmite/RCF-transversal/blob/dev/IMPACTO.md).
 
 ## Autoria
