@@ -1,0 +1,34 @@
+# RCF · Componentes do AppmiteUI
+
+Este RCF especializado está subordinado ao [RCF global da organização Appmite](https://github.com/Appmite/RCF-transversal/blob/dev/RCF.md). Sua leitura, consulta e observância são obrigatórias em toda revisão. Em conflito prevalece o global. A revisão de impacto e as adaptações nos demais repositórios atingidos são condição de conclusão. Esta especificação define o destino e os critérios de aceite. O suporte comprovado depende das evidências indicadas.
+
+## C1. Titularidade e migração
+
+Este repositório detém a especificação, protótipos, estados, evolução, fontes, compatibilidade, testes e distribuição dos controles individuais, inclusive de formulário. [Appmite #6](https://github.com/Appmite/Appmite/issues/6) transfere ButtonX e MenuX integralmente para cá. O layout recebe apenas dimensões intrínsecas, regiões de ação e referências visuais. Nenhum controle deve exigir PageZone ou a instalação do layout.
+
+Aplicar a cada item a matriz G4, a aprovação G5 e os três formatos G3. Preservar contratos do perfil Preact herdado, inclusive grafias públicas, eventos, configuração de classes, escopo e ícones. Mudança incompatível exige transição versionada, equivalência demonstrada e manutenção de caminhos anteriores durante a migração.
+
+## C2. ButtonX
+
+- Compor ícone esquerdo opcional, legenda opcional e ícone direito opcional nessa ordem visual de referência. Manter as combinações de texto, um ou dois ícones e somente ícone. Preservar dimensões dos ícones, centralização, tamanho, modo compacto e contenção de texto longo sem deslocamento. Testar RTL, rótulo extenso e ausência de biblioteca de ícones.
+- Conservar os aliases caption e label até transição versionada. Verificar a precedência legada quando ambos estiverem presentes. Sem texto visível exigir nome acessível via aria-label e preservar o mapeamento de ariaLabel. Ícone decorativo não duplica o nome. Uma ação sem representação ou nome utilizável reprova.
+- Distinguir comando, navegação e rótulo associado. Exigir semântica e comportamento do elemento adequado. A propriedade htmlFor preserva a associação a um controle. Para ações, provar uma única ativação por Enter, Espaço e toque, foco perceptível e bloqueio quando desabilitado. Em formulário, demonstrar que uma ação auxiliar não envia dados e que envio e reset explícitos preservam o contrato nativo.
+
+## C3. MenuX
+
+Especializa a ação visual de ButtonX e controla coleção aninhada. Preservar itens, checked, escopo, alinhamento, variantes horizontal e dropdown, personalização do painel e acionador. Manter estado básico por HTML/CSS nativos. O adaptador opcional pode coordenar foco, posicionamento e estado. Identidades e vínculos entre controle e painel são únicos por instância.
+
+| Origem e estímulo | Resultado e prova |
+|---|---|
+| Fechado, ativar acionador de comandos | Abrir uma vez, anunciar expansão e mover foco ao primeiro item habilitado. |
+| Aberto, setas e submenu | Navegar no nível correto, respeitar direção e impedir vazamento para menus vizinhos. |
+| Aberto, Escape | Fechar o nível atual, reconciliar estado e devolver foco ao acionador correspondente. |
+| Aberto, selecionar ou sair | Executar no máximo uma ação, aplicar política de fechamento e preservar sequência de foco. |
+| Sem itens, desabilitado ou desmontado | Sem painel órfão ou ação indevida. Expor indisponibilidade e limpar observadores. |
+| Navegação simples de links | Usar divulgação acessível com links e Tab. Não anunciar menu de comandos sem seu modelo de teclado. |
+
+## C4. Aceite e limites do legado
+
+Na revisão de origem, ButtonX retorna um label e avisa sobre nome ausente. MenuX usa hook de Preact e NavIcon para o painel. Esses fatos não comprovam semântica de botão, teclado completo ou paridade sem JS. Validar esses casos com e sem adaptador e com duas instâncias antes de classificar qualquer versão. As FTs de interação, ícones e testes (016, 020 e 027) mantêm os critérios do layout no titular de origem e os de controle neste repositório.
+
+Referências para os ensaios de [botão de menu](https://www.w3.org/WAI/ARIA/apg/patterns/menu-button/), [divulgação de navegação](https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/examples/disclosure-navigation/) e [associação de rótulos](https://www.w3.org/WAI/tutorials/forms/labels/).

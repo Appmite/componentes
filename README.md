@@ -1,0 +1,28 @@
+# Componentes do AppmiteUI
+
+## Migração dos controles
+
+Os arquivos SCSS e TSX de [ButtonX](src/scripts/components/ButtonX) e [MenuX](src/scripts/components/MenuX) foram recebidos integralmente da [revisão de origem](https://github.com/Appmite/Appmite/tree/833d3ede165c257dd565c5d20f7b0f0db75409dd/src/scripts/components). O histórico anterior permanece consultável nos commits 6c4449e e 9b5e633 do Appmite. Este repositório passa a ser o titular dos dois controles.
+
+| Arquivo | Blob Git de origem |
+|---|---|
+| ButtonX.scss | cafc81cf696666dd60f58d95f128991caeb9e35f |
+| ButtonX.tsx | 0a7d09f6c785129ab0f222f77adf299776b050c1 |
+| MenuX.scss | 3341b53ce697bc941f61f7bdec81ffcdcd9727f7 |
+| MenuX.tsx | ee3e435eb8201a4c56dd0cb24b72feabd27e65b1 |
+
+**Estado de consumo** — acervo migrado, ainda sem pacote autônomo. A origem preserva os caminhos usados pelo perfil atual. MenuX importa NavIcon, que importa os dois controles. O acervo também depende de Preact, aliases de jcemTS, auxiliares de classes e Font Awesome. Copiar NavIcon para cá duplicaria a autoridade do layout. Antes do corte, separar o contrato do painel, resolver dependências opcionais e provar instalação isolada, integração, aliases, temas, acessibilidade e ausência de regressão. Em caso de divergência, manter o consumidor na revisão de origem. Não editar as duas cópias em paralelo.
+
+Consultar o [RCF especializado](RCF.md) e a [matriz das issues e frentes de trabalho](https://github.com/Appmite/RCF-transversal/blob/dev/IMPACTO.md).
+
+## Autoria
+
+JeanCarloEM
+
+## Repositório
+
+[Appmite/componentes](https://github.com/Appmite/componentes)
+
+## Licença
+
+[Mozilla Public License 2.0](LICENSE)
