@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320" height="1770" viewBox="0 0 320 1770" font-family="Segoe UI,sans-serif"><title>Registro em 320 px com texto ampliado · acervo-claro</title><desc>A leitura segue uma coluna. Abaixo do formulário há uma orientação sobre datas. Os últimos links trocam tema e modo.</desc>
+<rect x="0" y="0" width="320" height="1770" fill="#F6F3EA" stroke="#F6F3EA" stroke-width="2" rx="16"/>
+<rect x="0" y="0" width="320" height="96" fill="#FFFEF9" stroke="#FFFEF9" stroke-width="2" rx="16"/>
+<text x="16" y="63" font-size="46" font-weight="700" fill="#135A46" font-family="Georgia,serif">Appmite</text>
+<text x="16" y="165" font-size="58" font-weight="700" fill="#1D322A" font-family="Georgia,serif">Verifique</text>
+<text x="16" y="247" font-size="58" font-weight="700" fill="#1D322A" font-family="Georgia,serif">os dados</text>
+<text x="17" y="315" font-size="24" font-weight="650" fill="#526459">Frente de trabalho</text>
+<rect x="16" y="335" width="288" height="115" fill="#FFFEF9" stroke="#526459" stroke-width="2" rx="16"/>
+<text x="31" y="377" font-size="32" font-weight="500" fill="#1D322A">Pesquisa de</text>
+<text x="31" y="425" font-size="32" font-weight="500" fill="#1D322A">campo</text>
+<text x="17" y="511" font-size="24" font-weight="650" fill="#992437">Data da entrevista</text>
+<rect x="16" y="531" width="288" height="114" fill="#FFFEF9" stroke="#992437" stroke-width="2" rx="16"/>
+<text x="31" y="574" font-size="32" font-weight="500" fill="#992437">Escolha uma</text>
+<text x="31" y="622" font-size="32" font-weight="500" fill="#992437">data</text>
+<text x="16" y="699" font-size="28" font-weight="600" fill="#992437">Informe o dia para</text>
+<text x="16" y="738" font-size="28" font-weight="600" fill="#992437">continuar.</text>
+<a xlink:href="#orientacao">
+<rect x="16" y="776" width="288" height="69" fill="#DBEDE3" stroke="#DBEDE3" stroke-width="2" rx="16"/>
+<text x="34" y="821" font-size="28" font-weight="650" fill="#135A46">Ajuda com a data</text>
+</a>
+<text x="17" y="910" font-size="24" font-weight="650" fill="#526459">Anexo opcional</text>
+<rect x="16" y="930" width="288" height="114" fill="#FFFEF9" stroke="#526459" stroke-width="2" rx="16"/>
+<text x="31" y="973" font-size="32" font-weight="500" fill="#1D322A">Consultar</text>
+<text x="31" y="1021" font-size="32" font-weight="500" fill="#1D322A">arquivos</text>
+<rect x="16" y="1081" width="288" height="72" fill="#135A46" stroke="#135A46" stroke-width="2" rx="16"/>
+<text x="34" y="1128" font-size="28" font-weight="700" fill="#FFFFFF">Salvar</text>
+<rect x="16" y="1170" width="288" height="72" fill="#DBEDE3" stroke="#DBEDE3" stroke-width="2" rx="16"/>
+<text x="34" y="1217" font-size="28" font-weight="700" fill="#1D322A">Cancelar</text>
+<g id="orientacao">
+<rect x="16" y="1291" width="288" height="251" fill="#FFFEF9" stroke="#FFFEF9" stroke-width="2" rx="16"/>
+<text x="31" y="1341" font-size="31" font-weight="700" fill="#1D322A" font-family="Georgia,serif">Qual data?</text>
+<text x="31" y="1384" font-size="28" font-weight="500" fill="#526459">Use o dia da</text>
+<text x="31" y="1422" font-size="28" font-weight="500" fill="#526459">entrevista, não</text>
+<text x="31" y="1460" font-size="28" font-weight="500" fill="#526459">o dia em que</text>
+<text x="31" y="1498" font-size="28" font-weight="500" fill="#526459">enviou as notas.</text>
+</g>
+<a xlink:href="linha-claro.svg">
+<rect x="16" y="1580" width="288" height="69" fill="#DBEDE3" stroke="#DBEDE3" stroke-width="2" rx="16"/>
+<text x="34" y="1625" font-size="28" font-weight="650" fill="#135A46">Tema Linha</text>
+</a>
+<a xlink:href="acervo-escuro.svg">
+<rect x="16" y="1668" width="288" height="69" fill="#DBEDE3" stroke="#DBEDE3" stroke-width="2" rx="16"/>
+<text x="34" y="1713" font-size="28" font-weight="650" fill="#135A46">Modo escuro</text>
+</a>
+</svg>

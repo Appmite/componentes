@@ -2,6 +2,8 @@
 
 ## Migração dos controles
 
+O [acervo Sass e a prova de isolamento](acervo/6c4449e/README.md) complementam os quatro módulos abaixo. O [estudo de formulário em 320 px](docs/prototipos/ampliacao/README.md) pertence a este repositório. O Appmite conserva a avaliação da composição inteira.
+
 Os arquivos SCSS e TSX de [ButtonX](src/scripts/components/ButtonX) e [MenuX](src/scripts/components/MenuX) foram recebidos integralmente da [revisão de origem](https://github.com/Appmite/Appmite/tree/833d3ede165c257dd565c5d20f7b0f0db75409dd/src/scripts/components). O histórico anterior permanece consultável nos commits 6c4449e e 9b5e633 do Appmite. Este repositório passa a ser o titular dos dois controles.
 
 | Arquivo | Blob Git de origem |

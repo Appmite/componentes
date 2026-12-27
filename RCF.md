@@ -40,3 +40,13 @@ A prova de conformidade deve identificar o item, sua configuração e o formulá
 ### C5.1 Instâncias no mesmo formulário
 
 Aplicar o [protocolo de G5](https://github.com/Appmite/RCF-transversal/blob/dev/PROTOTIPACAO.md) à abertura, seleção e recuperação do acionador. Registrar o valor inicial com a propriedade omitida, com valor explícito e após serialização e nova leitura. Duas instâncias autônomas precisam demonstrar independência de seleção **e** invariância dos pares de envio quando o estado for apenas visual. Nome de escopo não autoriza emissão de dados de formulário. Para ações de comando verificar o foco do primeiro item habilitado, inclusive com adaptador externo. Usar o [inventário](inventario.md) e o [ensaio de formulário](ENSAIO-FORMULARIO.md) como casos de caracterização.
+
+### C5.2 Responsável pelo estado
+
+Distinguir inicialização, solicitação de mudança e estado confirmado. Com controle externo, demonstrar aceite, recusa e confirmação tardia. Não anunciar expansão, mover foco para painel inacessível ou executar ação em duplicidade enquanto a mudança não estiver confirmada. No uso autônomo, omissão, valor falso explícito e restauração de estado têm casos distintos. A associação de instâncias é explícita. A simples proximidade no layout não cria exclusão mútua. Preservar a grafia de checked no perfil legado e documentar separadamente sua relação com seleção e visibilidade. Não reutilizar uma só opção para ambos no contrato canônico.
+
+Na troca de HTML nativo para adaptador, preservar estado efetivo, foco e valores já editados. Confrontar o segundo clique, Escape e remoção do acionador com a matriz C3. Quando a alternativa nativa só expuser links, identificar o alcance em G3. Não declarar paridade de menu de comandos.
+
+### C5.3 Isolamento visual
+
+Aplicar o [ensaio de cascata](acervo/6c4449e/README.md) também por controle. CSS importado indiretamente conta no custo e no teste de isolamento. Aparência de documento ou de layout não pode ser efeito da inclusão isolada de controle. O acervo histórico não integra entradas públicas nem exemplos de adoção.
