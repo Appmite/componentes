@@ -50,3 +50,7 @@ Na troca de HTML nativo para adaptador, preservar estado efetivo, foco e valores
 ### C5.3 Isolamento visual
 
 Aplicar o [ensaio de cascata](acervo/6c4449e/README.md) também por controle. CSS importado indiretamente conta no custo e no teste de isolamento. Aparência de documento ou de layout não pode ser efeito da inclusão isolada de controle. O acervo histórico não integra entradas públicas nem exemplos de adoção.
+
+### C5.4 Falha de campo e retomada
+
+Aplicar C1.1, C5.1 e C7.1 dos [contratos globais](https://github.com/Appmite/RCF-transversal/blob/dev/CONTRATOS.md). O controle identifica o campo, expõe instrução e erro associados e oferece destino de foco. O formulário coordena o resumo e a primeira correção. Selecionar a opção de um menu não confirma envio implicitamente. Testar edição com falha de rede, segunda tentativa e associação correta após reordenação. O [recorte do formulário](docs/prototipos/ampliacao/README.md) verifica apenas a acomodação visual.
