@@ -2,6 +2,17 @@
 
 Anexo obrigatório de [C1.1](RCF.md). Aplicar [G5 e a norma de temas](https://github.com/Appmite/RCF-transversal/blob/dev/TEMAS.md), a [família visual do ID](MATRIZ-REUSO.md) e o bloco **Personalização** da [ficha funcional](especificacoes/README.md). A ficha é a fonte das permissões por parte. O [catálogo](CATALOGO.md) leva diretamente a cada ID. São requisitos de projeto. Nenhum seletor, variável, parte implementada ou compatibilidade comercial está sendo anunciado.
 
+## Alcance no catálogo
+
+| Uso | Composição própria em pelo menos uma variante | Até métricas | Sem ajuste direto | Total |
+|---|---:|---:|---:|---:|
+| Essenciais | 34 | 8 | 0 | 42 |
+| Básicos | 60 | 12 | 1 | 73 |
+| Avançados | 56 | 7 | 2 | 65 |
+| Total | 150 | 27 | 3 | 180 |
+
+Os 177 itens com superfície ajustável recebem paleta e métricas. Destes, 150 também admitem um arranjo pleno nas condições da ficha. Os outros 27 mantêm a mesma estrutura mesmo em um tema pleno. Os três itens de acesso não oferecem nenhuma parte decorativa própria. Todos os 180 devem funcionar nos três níveis.
+
 ## Como decidir um ajuste
 
 1. Identificar o ID, a variante, o formato e a parte efetivamente fornecida. Incluir complementos de [escopo ampliado](especificacoes/AMPLIADO.md). A lista é fechada. A ausência de uma propriedade mantém a decisão com o produtor. Uma parte opcional só participa se já existir. Não criar conteúdo, regiões, ícones ou ações para satisfazer um tema.
@@ -39,6 +50,19 @@ Os dois padrões precisam respeitar a mesma lista de permissões ao variar entre
 **Comuns condicionais.** Onde houver foco visível, simples alcança a cor do anel e avançado sua espessura e afastamento, independentes da borda. Onde houver ação, edição ou escolha, conservar os pares correspondentes a repouso, ponteiro, pressão, leitura, indisponibilidade, espera, seleção e erro que a ficha realmente admitir. Para texto comum usar a escala de leitura herdada. Para controles nativos limitar a personalização à superfície pública suportada, preservando apresentação e operação do sistema onde for dono. Não aplicar estes ajustes a nós apenas assistivos ou privados. Uma representação visível delegada segue a ficha do controle representado.
 
 **Pleno.** Cada disposição autorizada admite proporções, áreas, quebra, empilhamento e adaptação ao contêiner estritamente dentro daquela disposição. Preferir o fluxo de origem em largura insuficiente. Sem alteração de HTML, papel, conteúdo, ordem significativa, direção de teclas, foco, gesto, rolagem funcional ou estado. Um grupo de ações não concede licença para inverter confirmar e cancelar. Uma parte desenhada pelo navegador ou por terceiro não se torna pública.
+
+Quando a ficha admite uma redistribuição interna de conteúdo fornecido pelo consumidor, como em B013, B014, A010, A019 e A035, exigir ao menos duas regiões públicas identificadas pelo produtor na variante. Só distribuir suas caixas externas. Uma única região indivisível mantém o limite avançado. No caso de A035 exigir também que a dimensão final continue válida para a janela medida. Nunca deduzir regiões pela posição dos descendentes.
+
+### Decisões que podem parecer equivalentes
+
+| Pedido | Nível mínimo e titular | Caso de recusa |
+|---|---|---|
+| Ajustar o contorno de E019 e E020 | Cor da borda de controle em simples. Espessura de família em avançado. | Fazer o campo crescer quando inválido ou apagar o anel de foco. |
+| Mudar o espaço de E001 | Intervalo fixo da escala em avançado. Redistribuição proporcional das áreas disponíveis em pleno. | Inverter ícones ou deslocar a legenda ao aparecer a espera. |
+| Reorganizar E025 com E017 | O rótulo lateral pertence a E017. A faixa com etiquetas pertence a E025. Ambos exigem pleno. | Tratar o painel deslocado como um novo tema ou ocultar a falha da busca. |
+| Redesenhar uma tabela | A largura do traço interno em E015 e A033 é avançada. As faixas de filtro e paginação de A033 são plenas. | Acrescentar edição a E015, esconder colunas ou mudar a ordenação em A033. |
+| Ajustar gráficos e seletores de cor | Séries em A053 admitem cores semânticas simples. Em A026 a tinta do aro é simples e sua espessura é avançada. | Aplicar a paleta do gráfico ao plano de valores de A026 ou à amostra de B035. |
+| Revelar instrução ao foco | E042 admite cores e métricas próprias. A revelação de B069 é responsabilidade do produto em todos os níveis. | Tornar B069, A062 ou A065 um alvo de decoração. Alterar o anel do controle visível requer a ficha desse controle. |
 
 ## Registro e aceite
 
