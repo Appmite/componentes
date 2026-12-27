@@ -1,5 +1,7 @@
 # Personalização visual por componente
 
+Para obter o nome CSS, partir dos [vínculos por ID](VARIAVEIS.md) e consultar o [registro de valores e escopos](https://github.com/Appmite/RCF-transversal/blob/dev/VARIAVEIS.md). Esses nomes são normativos para o planejamento. A comprovação em versão distribuída continua obrigatória e a ficha restringe as partes habilitadas.
+
 Anexo obrigatório de [C1.1](RCF.md). Aplicar [G5 e a norma de temas](https://github.com/Appmite/RCF-transversal/blob/dev/TEMAS.md), a [família visual do ID](MATRIZ-REUSO.md) e o bloco **Personalização** da [ficha funcional](especificacoes/README.md). A ficha é a fonte das permissões por parte. O [catálogo](CATALOGO.md) leva diretamente a cada ID. São requisitos de projeto. Nenhum seletor, variável, parte implementada ou compatibilidade comercial está sendo anunciado.
 
 ## Alcance no catálogo

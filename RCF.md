@@ -10,6 +10,8 @@ Aplicar a cada item a matriz G4, a aprovação G5 e os três formatos G3. Preser
 
 ## C1.1 Escopo do catálogo
 
+Vincular as decisões visuais pela [matriz de variáveis CSS](VARIAVEIS.md) ao [registro transversal](https://github.com/Appmite/RCF-transversal/blob/dev/VARIAVEIS.md). Exigir prova de alcance por formato e compatibilidade por versão antes de divulgar uma chave. Uma leitura opcional não autoriza emissão indiscriminada nem descarte por ausência de folha externa.
+
 Cumprir a [norma de personalização por componente](PERSONALIZACAO.md) e as quatro linhas de cada ficha para ambos os padrões e para os arquivos externos, nos dois modos. Registrar o limite de cada parte na versão de estrutura. Não inferir autorização de tema a partir de opção funcional ou de detalhe privado observado em concorrente.
 
 Aplicar a [norma de reutilização](REUTILIZACAO.md) e a [matriz por ID](MATRIZ-REUSO.md) em cada ficha. Reutilizar o contrato e provar separadamente o benefício de compartilhar código ou CSS emitido em cada formato. Os únicos temas internos são os dois padrões de G5. Toda personalização adicional por tema permanece em folha externa independente.
