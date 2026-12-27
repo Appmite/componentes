@@ -36,3 +36,7 @@ Referências para os ensaios de [botão de menu](https://www.w3.org/WAI/ARIA/apg
 ## C5. Comprovação por controle
 
 A prova de conformidade deve identificar o item, sua configuração e o formulário hospedeiro, quando aplicável. Os identificadores do anexo global têm escopo distinto da numeração deste RCF. Aplicar os [contratos globais](https://github.com/Appmite/RCF-transversal/blob/dev/CONTRATOS.md) conforme a [matriz local](CONTROLES.md).
+
+### C5.1 Instâncias no mesmo formulário
+
+Aplicar o [protocolo de G5](https://github.com/Appmite/RCF-transversal/blob/dev/PROTOTIPACAO.md) à abertura, seleção e recuperação do acionador. Registrar o valor inicial com a propriedade omitida, com valor explícito e após serialização e nova leitura. Duas instâncias autônomas precisam demonstrar independência de seleção **e** invariância dos pares de envio quando o estado for apenas visual. Nome de escopo não autoriza emissão de dados de formulário. Para ações de comando verificar o foco do primeiro item habilitado, inclusive com adaptador externo. Usar o [inventário](inventario.md) e o [ensaio de formulário](ENSAIO-FORMULARIO.md) como casos de caracterização.
