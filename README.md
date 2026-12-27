@@ -1,5 +1,7 @@
 # Componentes do AppmiteUI
 
+Para planejar uma tarefa, escolha o nome no [catálogo](CATALOGO.md) e abra a ficha. As [especificações de cada ID](especificacoes/README.md) descrevem opções, estados, risco técnico, problema de uso e alternativa sem script. A comparação expandida identifica as fontes das opções. Consulte os [relatos de problemas](especificacoes/CASOS.md) e as [capacidades incluídas sem edição Pro](especificacoes/AMPLIADO.md).
+
 O [catálogo de implementação futura](CATALOGO.md) reúne **180 componentes**, dos quais 42 são essenciais, 73 básicos e 65 avançados. Consulte [nomes equivalentes e diferenças por fornecedor](ORIGENS.md) ou filtre o [índice tabulado](correspondencias.tsv) por fonte ou ID. Nenhum item foi homologado para distribuição por esta revisão.
 
 ## Migração dos controles
