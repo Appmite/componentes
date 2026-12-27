@@ -70,3 +70,18 @@ Aplicar o [ensaio de cascata](acervo/6c4449e/README.md) também por controle. CS
 ### C5.4 Falha de campo e retomada
 
 Aplicar C1.1, C5.1 e C7.1 dos [contratos globais](https://github.com/Appmite/RCF-transversal/blob/dev/CONTRATOS.md). O controle identifica o campo, expõe instrução e erro associados e oferece destino de foco. O formulário coordena o resumo e a primeira correção. Selecionar a opção de um menu não confirma envio implicitamente. Testar edição com falha de rede, segunda tentativa e associação correta após reordenação. O [recorte do formulário](docs/prototipos/ampliacao/README.md) verifica apenas a acomodação visual.
+
+### C5.5 Projeto verificável e classificação por tarefa
+
+Vincular o ID à [pauta do conjunto](COBERTURA-CONJUNTO.md) e aplicar a [ordem de engenharia](https://github.com/Appmite/RCF-transversal/blob/dev/ENGENHARIA.md). Antes do desenho individual, registrar a variante representativa do conjunto e sua aprovação. Antes da implementação correspondente, exigir revisão integral do ID e dos percursos que dependem dele. A ficha escrita define requisitos, sem promover o estado visual. Um componente que usa outro não herda automaticamente sua aprovação.
+
+| Caso de fronteira | Comprovar separadamente | Circunstância que invalida a conclusão |
+|---|---|---|
+| E001, E003 e E004 em E016 | Tipo de botão, expansão, retorno, escolha, destino nativo e pares de envio antes e depois de mudar tema. | Envio auxiliar, vínculo pelo nome de grupo vizinho, comportamento de link declarado como menu de comandos. |
+| E026 e E028 | Em caixa mista distinguir exibição e valor de envio. No interruptor verificar curso e área efetiva com bordas ampliadas. | Confundir misto com terceiro valor enviado ou posição com confirmação. |
+| B007 e A041 | Selecionar texto, copiar por comando, escolher arquivo, solicitar captura e controlar fluxo são operações distintas. | Declarar automação pela alternativa manual ou sucesso após recusa. |
+| E015, A033 e A035 | Leitura, edição, filtro, seleção, ordenação, posição da janela e retorno após mudança de dimensão. | Encobrir perda de edição com tabela estática, perder chave ou movimentar dados por decisão visual. |
+| B032, A053 e A055 | Indicadores adjacentes em foco, valor nulo, paleta substituída, legenda e cores forçadas. | Contraste aprovado apenas contra fundo vazio ou ausência confundida com zero. |
+| A022, A045 e A046 | Distinguir leitura, edição, reprodução, transcrição, posição, pausa e avanço. | Tratar texto disponível como edição ou lista de fontes como operação de mídia. |
+
+Manter o inventário completo por função, inclusive equivalentes comerciais. Aplicar G3 a cada escopo documentado e registrar a classe agregada somente com provas suficientes. Não somar variações de um ID como novos componentes. Uma alternativa nativa útil permanece exigida mesmo quando uma operação especializada exigir integração. O isolamento do legado e a retirada só podem ser aceitos após executar os percursos no consumidor sem dependência obrigatória do layout.
