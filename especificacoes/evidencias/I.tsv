@@ -1,0 +1,936 @@
+ID	entrada	grupo	identificador	tipo ou padrão observado
+A002	action-sheet	campo	activeRadioId	string
+A002	action-sheet	campo	animated	boolean
+A002	action-sheet	campo	animation	any
+A002	action-sheet	campo	backdropDismiss	boolean
+A002	action-sheet	campo	buttons	—
+A002	action-sheet	campo	cssClass	—
+A002	action-sheet	campo	delegate	FrameworkDelegate
+A002	action-sheet	campo	enterAnimation	AnimationBuilder
+A002	action-sheet	campo	hasController	boolean
+A002	action-sheet	campo	header	string
+A002	action-sheet	campo	htmlAttributes	—
+A002	action-sheet	campo	isOpen	boolean
+A002	action-sheet	campo	keyboardClose	boolean
+A002	action-sheet	campo	lastFocus	HTMLElement
+A002	action-sheet	campo	leaveAnimation	AnimationBuilder
+A002	action-sheet	campo	overlayIndex	number
+A002	action-sheet	campo	presented	boolean
+A002	action-sheet	campo	subHeader	string
+A002	action-sheet	campo	translucent	boolean
+A002	action-sheet	campo	trigger	string | undefined
+A002	action-sheet	evento	didDismiss	—
+A002	action-sheet	evento	didDismissShorthand	—
+A002	action-sheet	evento	didPresent	—
+A002	action-sheet	evento	didPresentShorthand	—
+A002	action-sheet	evento	onDidDismiss	—
+A002	action-sheet	evento	onIsOpenChange	void
+A002	action-sheet	evento	onKeydown	void
+A002	action-sheet	evento	onWillDismiss	—
+A002	action-sheet	evento	willDismiss	—
+A002	action-sheet	evento	willDismissShorthand	—
+A002	action-sheet	evento	willPresent	—
+A002	action-sheet	evento	willPresentShorthand	—
+A002	action-sheet	método	dismiss	—
+A002	action-sheet	método	present	—
+A029	picker	evento	ionInputModeChange	—
+A029	picker	método	exitInputMode	—
+A029	picker	método	preventTouchStartPropagation	void
+A029	picker-column	campo	activeItem	HTMLIonPickerColumnOptionElement | undefined
+A029	picker-column	campo	ariaLabel	string | null
+A029	picker-column	campo	color	Color
+A029	picker-column	campo	disabled	boolean
+A029	picker-column	campo	isActive	boolean
+A029	picker-column	campo	numericInput	boolean
+A029	picker-column	campo	value	string | number
+A029	picker-column	evento	ionChange	—
+A029	picker-column	método	scrollActiveItemIntoView	—
+A029	picker-column	método	setFocus	—
+A029	picker-column	método	setValue	—
+A029	picker-column	método	valueChange	void
+A029	picker-column-option	campo	ariaLabel	string | null
+A029	picker-column-option	campo	color	Color
+A029	picker-column-option	campo	disabled	boolean
+A029	picker-column-option	campo	value	any | null
+A029	picker-column-option	evento	onAriaLabelChange	void
+A029	picker-column-option	evento	onClick	void
+A030	datetime	campo	activeParts	—
+A030	datetime	campo	cancelText	string
+A030	datetime	campo	clearText	string
+A030	datetime	campo	color	Color
+A030	datetime	campo	dayValues	—
+A030	datetime	campo	disabled	boolean
+A030	datetime	campo	doneText	string
+A030	datetime	campo	firstDayOfWeek	number
+A030	datetime	campo	forceRenderDate	DatetimeParts
+A030	datetime	campo	formatOptions	FormatOptions
+A030	datetime	campo	highlightedDates	—
+A030	datetime	campo	hourCycle	DatetimeHourCycle
+A030	datetime	campo	hourValues	—
+A030	datetime	campo	isDateEnabled	—
+A030	datetime	campo	isTimePopoverOpen	boolean
+A030	datetime	campo	locale	string
+A030	datetime	campo	max	string
+A030	datetime	campo	min	string
+A030	datetime	campo	minuteValues	—
+A030	datetime	campo	monthValues	—
+A030	datetime	campo	multiple	boolean
+A030	datetime	campo	name	string
+A030	datetime	campo	preferWheel	boolean
+A030	datetime	campo	presentation	DatetimePresentation
+A030	datetime	campo	readonly	boolean
+A030	datetime	campo	showAdjacentDays	boolean
+A030	datetime	campo	showClearButton	boolean
+A030	datetime	campo	showDefaultButtons	boolean
+A030	datetime	campo	showDefaultTimeLabel	boolean
+A030	datetime	campo	showDefaultTitle	boolean
+A030	datetime	campo	showMonthAndYear	boolean
+A030	datetime	campo	size	'cover' | 'fixed'
+A030	datetime	campo	titleSelectedDatesFormatter	TitleSelectedDatesFormatter
+A030	datetime	campo	value	—
+A030	datetime	campo	workingParts	DatetimeParts
+A030	datetime	campo	yearValues	—
+A030	datetime	evento	ionBlur	—
+A030	datetime	evento	ionCancel	—
+A030	datetime	evento	ionChange	—
+A030	datetime	evento	ionFocus	—
+A030	datetime	evento	ionRender	—
+A030	datetime	evento	ionStyle	—
+A030	datetime	evento	ionValueChange	—
+A030	datetime	método	cancel	—
+A030	datetime	método	confirm	—
+A030	datetime	método	getDefaultPart	—
+A030	datetime	método	reset	—
+A030	datetime-button	campo	color	Color
+A030	datetime-button	campo	dateText	string
+A030	datetime-button	campo	datetime	string
+A030	datetime-button	campo	datetimeActive	boolean
+A030	datetime-button	campo	datetimePresentation	DatetimePresentation
+A030	datetime-button	campo	disabled	boolean
+A030	datetime-button	campo	selectedButton	'date' | 'time'
+A030	datetime-button	campo	timeText	string
+A036	infinite-scroll	campo	disabled	boolean
+A036	infinite-scroll	campo	isLoading	boolean
+A036	infinite-scroll	campo	position	'top' | 'bottom'
+A036	infinite-scroll	campo	threshold	string
+A036	infinite-scroll	evento	ionInfinite	—
+A036	infinite-scroll	método	complete	—
+A036	infinite-scroll-content	campo	loadingSpinner	SpinnerTypes | null
+A036	infinite-scroll-content	campo	loadingText	string | IonicSafeString
+A037	refresher	campo	closeDuration	string
+A037	refresher	campo	disabled	boolean
+A037	refresher	campo	pullFactor	number
+A037	refresher	campo	pullMax	number
+A037	refresher	campo	pullMin	number
+A037	refresher	campo	snapbackDuration	string
+A037	refresher	evento	ionPull	—
+A037	refresher	evento	ionPullEnd	—
+A037	refresher	evento	ionPullStart	—
+A037	refresher	evento	ionRefresh	—
+A037	refresher	evento	ionStart	—
+A037	refresher	método	cancel	—
+A037	refresher	método	complete	—
+A037	refresher	método	getProgress	—
+A037	refresher-content	campo	pullingIcon	SpinnerTypes | string | null
+A037	refresher-content	campo	pullingText	string | IonicSafeString
+A037	refresher-content	campo	refreshingSpinner	SpinnerTypes | null
+A037	refresher-content	campo	refreshingText	string | IonicSafeString
+A038	reorder	evento	onClick	void
+A038	reorder-group	campo	disabled	boolean
+A038	reorder-group	campo	state	ReorderGroupState
+A038	reorder-group	evento	ionItemReorder	—
+A038	reorder-group	evento	ionReorderEnd	—
+A038	reorder-group	evento	ionReorderMove	—
+A038	reorder-group	evento	ionReorderStart	—
+A038	reorder-group	método	complete	—
+A039	item-option	campo	color	Color
+A039	item-option	campo	disabled	boolean
+A039	item-option	campo	download	string | undefined
+A039	item-option	campo	expandable	boolean
+A039	item-option	campo	href	string | undefined
+A039	item-option	campo	rel	string | undefined
+A039	item-option	campo	target	string | undefined
+A039	item-option	campo	type	'submit' | 'reset' | 'button'
+A039	item-options	campo	side	Side
+A039	item-options	evento	ionSwipe	—
+A039	item-options	método	fireSwipeEvent	—
+A039	item-sliding	campo	disabled	boolean
+A039	item-sliding	campo	state	SlidingState
+A039	item-sliding	evento	ionDrag	EventEmitter
+A039	item-sliding	método	close	—
+A039	item-sliding	método	closeOpened	—
+A039	item-sliding	método	getOpenAmount	—
+A039	item-sliding	método	getSlidingRatio	—
+A039	item-sliding	método	open	—
+B001	buttons	campo	collapse	boolean
+B004	segment	campo	activated	boolean
+B004	segment	campo	color	Color
+B004	segment	campo	disabled	boolean
+B004	segment	campo	scrollable	boolean
+B004	segment	campo	selectOnFocus	boolean
+B004	segment	campo	swipeGesture	boolean
+B004	segment	campo	value	SegmentValue
+B004	segment	evento	ionChange	—
+B004	segment	evento	ionSelect	—
+B004	segment	evento	ionStyle	—
+B004	segment	evento	onEnd	void
+B004	segment	evento	onKeyDown	void
+B004	segment	evento	onMove	void
+B004	segment	evento	onStart	void
+B004	segment-button	campo	checked	boolean
+B004	segment-button	campo	contentId	string
+B004	segment-button	campo	disabled	boolean
+B004	segment-button	campo	layout	SegmentButtonLayout
+B004	segment-button	campo	type	'submit' | 'reset' | 'button'
+B004	segment-button	campo	value	SegmentValue
+B004	segment-button	método	setFocus	—
+B004	segment-content	atributo	id	—
+B004	segment-content	encaixe	principal	—
+B004	segment-view	campo	disabled	boolean
+B004	segment-view	campo	isManualScroll	boolean
+B004	segment-view	campo	swipeGesture	boolean
+B004	segment-view	evento	ionSegmentViewScroll	—
+B004	segment-view	método	setContent	—
+B005	toolbar	campo	color	Color
+B005	toolbar	método	childrenStyle	void
+B006	fab	campo	activated	boolean
+B006	fab	campo	edge	boolean
+B006	fab	campo	horizontal	'start' | 'end' | 'center'
+B006	fab	campo	vertical	'top' | 'bottom' | 'center'
+B006	fab	método	close	—
+B006	fab	método	toggle	—
+B006	fab-button	campo	activated	boolean
+B006	fab-button	campo	animated	boolean
+B006	fab-button	campo	closeIcon	string
+B006	fab-button	campo	color	Color
+B006	fab-button	campo	disabled	boolean
+B006	fab-button	campo	download	string | undefined
+B006	fab-button	campo	form	string | HTMLFormElement
+B006	fab-button	campo	href	string | undefined
+B006	fab-button	campo	rel	string | undefined
+B006	fab-button	campo	routerAnimation	AnimationBuilder | undefined
+B006	fab-button	campo	routerDirection	RouterDirection
+B006	fab-button	campo	show	boolean
+B006	fab-button	campo	size	'small'
+B006	fab-button	campo	target	string | undefined
+B006	fab-button	campo	translucent	boolean
+B006	fab-button	campo	type	'submit' | 'reset' | 'button'
+B006	fab-button	evento	ionBlur	—
+B006	fab-button	evento	ionFocus	—
+B006	fab-list	campo	activated	boolean
+B006	fab-list	campo	animated	boolean
+B006	fab-list	campo	side	'start' | 'end' | 'top' | 'bottom'
+B011	accordion	campo	disabled	boolean
+B011	accordion	campo	hasInteracted	boolean
+B011	accordion	campo	isNext	boolean
+B011	accordion	campo	isPrevious	boolean
+B011	accordion	campo	readonly	boolean
+B011	accordion	campo	state	AccordionState
+B011	accordion	campo	toggleIcon	string
+B011	accordion	campo	toggleIconSlot	'start' | 'end'
+B011	accordion	campo	value	string
+B011	accordion-group	campo	animated	boolean
+B011	accordion-group	campo	disabled	boolean
+B011	accordion-group	campo	expand	'compact' | 'inset'
+B011	accordion-group	campo	headingLevel	1 | 2 | 3 | 4 | 5 | 6
+B011	accordion-group	campo	multiple	boolean
+B011	accordion-group	campo	readonly	boolean
+B011	accordion-group	campo	value	—
+B011	accordion-group	evento	ionChange	—
+B011	accordion-group	evento	ionHeadingLevelChange	—
+B011	accordion-group	evento	ionValueChange	—
+B011	accordion-group	evento	onKeydown	—
+B011	accordion-group	método	getAccordions	—
+B011	accordion-group	método	requestAccordionToggle	—
+B013	popover	campo	alignment	PositionAlign
+B013	popover	campo	animated	boolean
+B013	popover	campo	arrow	boolean
+B013	popover	campo	backdropDismiss	boolean
+B013	popover	campo	component	ComponentRef
+B013	popover	campo	componentProps	ComponentProps
+B013	popover	campo	cssClass	—
+B013	popover	campo	delegate	FrameworkDelegate
+B013	popover	campo	dismissOnSelect	boolean
+B013	popover	campo	enterAnimation	AnimationBuilder
+B013	popover	campo	event	any
+B013	popover	campo	focusTrap	boolean
+B013	popover	campo	hasController	boolean
+B013	popover	campo	htmlAttributes	—
+B013	popover	campo	isOpen	boolean
+B013	popover	campo	keepContentsMounted	boolean
+B013	popover	campo	keyboardClose	boolean
+B013	popover	campo	keyboardEvents	boolean
+B013	popover	campo	lastFocus	HTMLElement
+B013	popover	campo	leaveAnimation	AnimationBuilder
+B013	popover	campo	overlayIndex	number
+B013	popover	campo	presented	boolean
+B013	popover	campo	reference	PositionReference
+B013	popover	campo	showBackdrop	boolean
+B013	popover	campo	side	PositionSide
+B013	popover	campo	size	PopoverSize
+B013	popover	campo	translucent	boolean
+B013	popover	campo	trigger	string | undefined
+B013	popover	campo	triggerAction	TriggerAction
+B013	popover	evento	didDismiss	—
+B013	popover	evento	didDismissShorthand	—
+B013	popover	evento	didPresent	—
+B013	popover	evento	didPresentShorthand	—
+B013	popover	evento	ionMount	—
+B013	popover	evento	onDidDismiss	—
+B013	popover	evento	onIsOpenChange	void
+B013	popover	evento	onTriggerChange	void
+B013	popover	evento	onWillDismiss	—
+B013	popover	evento	willDismiss	—
+B013	popover	evento	willDismissShorthand	—
+B013	popover	evento	willPresent	—
+B013	popover	evento	willPresentShorthand	—
+B013	popover	método	dismiss	—
+B013	popover	método	getParentPopover	—
+B013	popover	método	present	—
+B013	popover	método	presentFromTrigger	—
+B015	alert	campo	animated	boolean
+B015	alert	campo	backdropDismiss	boolean
+B015	alert	campo	buttons	—
+B015	alert	campo	cssClass	—
+B015	alert	campo	delegate	FrameworkDelegate
+B015	alert	campo	enterAnimation	AnimationBuilder
+B015	alert	campo	hasController	boolean
+B015	alert	campo	header	string
+B015	alert	campo	htmlAttributes	—
+B015	alert	campo	inputs	—
+B015	alert	campo	isOpen	boolean
+B015	alert	campo	keyboardClose	boolean
+B015	alert	campo	lastFocus	HTMLElement
+B015	alert	campo	leaveAnimation	AnimationBuilder
+B015	alert	campo	message	string | IonicSafeString
+B015	alert	campo	overlayIndex	number
+B015	alert	campo	presented	boolean
+B015	alert	campo	subHeader	string
+B015	alert	campo	translucent	boolean
+B015	alert	campo	trigger	string | undefined
+B015	alert	evento	didDismiss	—
+B015	alert	evento	didDismissShorthand	—
+B015	alert	evento	didPresent	—
+B015	alert	evento	didPresentShorthand	—
+B015	alert	evento	onDidDismiss	—
+B015	alert	evento	onIsOpenChange	void
+B015	alert	evento	onKeydown	void
+B015	alert	evento	onWillDismiss	—
+B015	alert	evento	willDismiss	—
+B015	alert	evento	willDismissShorthand	—
+B015	alert	evento	willPresent	—
+B015	alert	evento	willPresentShorthand	—
+B015	alert	método	dismiss	—
+B015	alert	método	present	—
+B023	chip	campo	color	Color
+B023	chip	campo	disabled	boolean
+B023	chip	campo	outline	boolean
+B027	input-otp	campo	autocapitalize	string
+B027	input-otp	campo	color	Color
+B027	input-otp	campo	disabled	boolean
+B027	input-otp	campo	errorText	string
+B027	input-otp	campo	fill	'outline' | 'solid'
+B027	input-otp	campo	hasFocus	boolean
+B027	input-otp	campo	helperText	string
+B027	input-otp	campo	inputLabelFormatter	InputOtpLabelFormatter
+B027	input-otp	campo	inputmode	'none' | 'text' | 'tel' | 'url' | 'email' | 'numeric' | 'decimal' | 'search'
+B027	input-otp	campo	isInvalid	boolean
+B027	input-otp	campo	length	number
+B027	input-otp	campo	pattern	string
+B027	input-otp	campo	readonly	boolean
+B027	input-otp	campo	separators	—
+B027	input-otp	campo	shape	'round' | 'rectangular' | 'soft'
+B027	input-otp	campo	size	'small' | 'medium' | 'large'
+B027	input-otp	campo	type	'text' | 'number'
+B027	input-otp	campo	value	string | number | null
+B027	input-otp	evento	ionBlur	—
+B027	input-otp	evento	ionChange	—
+B027	input-otp	evento	ionComplete	—
+B027	input-otp	evento	ionFocus	—
+B027	input-otp	evento	ionInput	—
+B027	input-otp	evento	onHostAriaChange	void
+B027	input-otp	método	setFocus	—
+B031	range	campo	activeBarStart	number
+B031	range	campo	color	Color
+B031	range	campo	debounce	number
+B031	range	campo	disabled	boolean
+B031	range	campo	dualKnobs	boolean
+B031	range	campo	label	string
+B031	range	campo	labelPlacement	'start' | 'end' | 'fixed' | 'stacked'
+B031	range	campo	max	number
+B031	range	campo	min	number
+B031	range	campo	name	string
+B031	range	campo	pin	boolean
+B031	range	campo	pinFormatter	PinFormatter
+B031	range	campo	snaps	boolean
+B031	range	campo	step	number
+B031	range	campo	ticks	boolean
+B031	range	campo	value	RangeValue
+B031	range	evento	ionBlur	—
+B031	range	evento	ionChange	—
+B031	range	evento	ionFocus	—
+B031	range	evento	ionInput	—
+B031	range	evento	ionKnobMoveEnd	—
+B031	range	evento	ionKnobMoveStart	—
+B045	slides	histórico	IonSlides	—
+B066	back-button	campo	backButtonIcon	any
+B066	back-button	campo	backButtonText	any
+B066	back-button	campo	color	Color
+B066	back-button	campo	defaultHref	string
+B066	back-button	campo	disabled	boolean
+B066	back-button	campo	hasIconOnly	any
+B066	back-button	campo	icon	string | null
+B066	back-button	campo	rippleType	"bounded" | "unbounded"
+B066	back-button	campo	routerAnimation	AnimationBuilder | undefined
+B066	back-button	campo	text	string | null
+B066	back-button	campo	type	'submit' | 'reset' | 'button'
+E001	button	campo	buttonType	string
+E001	button	campo	color	Color
+E001	button	campo	disabled	boolean
+E001	button	campo	download	string | undefined
+E001	button	campo	expand	'full' | 'block'
+E001	button	campo	fill	'clear' | 'outline' | 'solid' | 'default'
+E001	button	campo	form	string | HTMLFormElement
+E001	button	campo	href	string | undefined
+E001	button	campo	isCircle	boolean
+E001	button	campo	rel	string | undefined
+E001	button	campo	routerAnimation	AnimationBuilder | undefined
+E001	button	campo	routerDirection	RouterDirection
+E001	button	campo	shape	'round'
+E001	button	campo	size	'small' | 'default' | 'large'
+E001	button	campo	strong	boolean
+E001	button	campo	target	string | undefined
+E001	button	campo	type	'submit' | 'reset' | 'button'
+E001	button	evento	ionBlur	—
+E001	button	evento	ionFocus	—
+E002	router-link	campo	color	Color
+E002	router-link	campo	href	string | undefined
+E002	router-link	campo	rel	string | undefined
+E002	router-link	campo	routerAnimation	AnimationBuilder | undefined
+E002	router-link	campo	routerDirection	RouterDirection
+E002	router-link	campo	target	string | undefined
+E004	menu	campo	backdropEl	HTMLIonBackdropElement
+E004	menu	campo	contentEl	HTMLElement
+E004	menu	campo	contentId	string
+E004	menu	campo	disabled	boolean
+E004	menu	campo	isAnimating	boolean
+E004	menu	campo	isEndSide	boolean
+E004	menu	campo	isPaneVisible	boolean
+E004	menu	campo	lastFocus	HTMLElement
+E004	menu	campo	maxEdgeStart	number
+E004	menu	campo	menuId	string
+E004	menu	campo	menuInnerEl	HTMLElement
+E004	menu	campo	side	Side
+E004	menu	campo	swipeGesture	boolean
+E004	menu	campo	type	MenuType
+E004	menu	campo	visible	boolean
+E004	menu	campo	width	number
+E004	menu	evento	ionDidClose	—
+E004	menu	evento	ionDidOpen	—
+E004	menu	evento	ionWillClose	—
+E004	menu	evento	ionWillOpen	—
+E004	menu	evento	onBackdropClick	void
+E004	menu	evento	onKeydown	void
+E004	menu	evento	onSplitPaneChanged	void
+E004	menu	método	close	—
+E004	menu	método	isActive	—
+E004	menu	método	isOpen	—
+E004	menu	método	open	—
+E004	menu	método	setOpen	—
+E004	menu	método	toggle	—
+E004	menu-button	campo	autoHide	boolean
+E004	menu-button	campo	color	Color
+E004	menu-button	campo	disabled	boolean
+E004	menu-button	campo	menu	string
+E004	menu-button	campo	type	'submit' | 'reset' | 'button'
+E004	menu-button	campo	visible	boolean
+E004	menu-toggle	campo	autoHide	boolean
+E004	menu-toggle	campo	menu	string
+E004	menu-toggle	campo	visible	boolean
+E005	breadcrumb	campo	active	boolean
+E005	breadcrumb	campo	collapsed	boolean
+E005	breadcrumb	campo	color	Color
+E005	breadcrumb	campo	disabled	boolean
+E005	breadcrumb	campo	download	string | undefined
+E005	breadcrumb	campo	href	string | undefined
+E005	breadcrumb	campo	last	boolean
+E005	breadcrumb	campo	rel	string | undefined
+E005	breadcrumb	campo	routerAnimation	AnimationBuilder | undefined
+E005	breadcrumb	campo	routerDirection	RouterDirection
+E005	breadcrumb	campo	separator	boolean | undefined
+E005	breadcrumb	campo	showCollapsedIndicator	boolean
+E005	breadcrumb	campo	target	string | undefined
+E005	breadcrumb	evento	collapsedClick	—
+E005	breadcrumb	evento	ionBlur	—
+E005	breadcrumb	evento	ionFocus	—
+E005	breadcrumbs	campo	activeChanged	boolean
+E005	breadcrumbs	campo	collapsed	boolean
+E005	breadcrumbs	campo	color	Color
+E005	breadcrumbs	campo	itemsAfterCollapse	number
+E005	breadcrumbs	campo	itemsBeforeCollapse	number
+E005	breadcrumbs	campo	maxItems	number
+E005	breadcrumbs	evento	ionCollapsedClick	—
+E005	breadcrumbs	evento	onCollapsedClick	void
+E006	tab	campo	active	boolean
+E006	tab	campo	component	ComponentRef
+E006	tab	campo	delegate	FrameworkDelegate
+E006	tab	campo	tab	string
+E006	tab	método	changeActive	void
+E006	tab	método	setActive	—
+E006	tab-bar	campo	color	Color
+E006	tab-bar	campo	keyboardVisible	boolean
+E006	tab-bar	campo	selectedTab	string
+E006	tab-bar	campo	translucent	boolean
+E006	tab-bar	evento	ionTabBarChanged	—
+E006	tab-bar	evento	ionTabBarLoaded	—
+E006	tab-button	campo	disabled	boolean
+E006	tab-button	campo	download	string | undefined
+E006	tab-button	campo	href	string | undefined
+E006	tab-button	campo	layout	TabButtonLayout
+E006	tab-button	campo	rel	string | undefined
+E006	tab-button	campo	selected	boolean
+E006	tab-button	campo	tab	string
+E006	tab-button	campo	target	string | undefined
+E006	tab-button	evento	ionTabButtonClick	—
+E006	tab-button	evento	onTabBarChanged	void
+E006	tabs	campo	selectedTab	HTMLIonTabElement
+E006	tabs	campo	tab	string
+E006	tabs	campo	useRouter	boolean
+E006	tabs	evento	ionNavWillLoad	—
+E006	tabs	evento	ionTabsDidChange	—
+E006	tabs	evento	ionTabsWillChange	—
+E006	tabs	método	getRouteId	—
+E006	tabs	método	getSelected	—
+E006	tabs	método	getTab	—
+E006	tabs	método	select	—
+E006	tabs	método	setRouteId	—
+E008	icon	atributo	aria-hidden	—
+E008	icon	atributo	aria-label	—
+E009	note	campo	color	Color
+E009	text	campo	color	Color
+E009	title	campo	color	Color
+E009	title	campo	size	'large' | 'small'
+E009	title	evento	ionStyle	—
+E010	img	campo	alt	string
+E010	img	campo	loadError	—
+E010	img	campo	loadSrc	string
+E010	img	campo	src	string
+E010	img	evento	ionError	—
+E010	img	evento	ionImgDidLoad	—
+E010	img	evento	ionImgWillLoad	—
+E010	thumbnail	encaixe	principal	—
+E010	thumbnail	estilo	--border-radius	—
+E010	thumbnail	estilo	--size	—
+E011	avatar	encaixe	principal	—
+E011	avatar	estilo	--border-radius	—
+E013	card	campo	button	boolean
+E013	card	campo	color	Color
+E013	card	campo	disabled	boolean
+E013	card	campo	download	string | undefined
+E013	card	campo	href	string | undefined
+E013	card	campo	rel	string | undefined
+E013	card	campo	routerAnimation	AnimationBuilder | undefined
+E013	card	campo	routerDirection	RouterDirection
+E013	card	campo	target	string | undefined
+E013	card	campo	type	'submit' | 'reset' | 'button'
+E013	card-content	campo	mode	—
+E013	card-header	campo	color	Color
+E013	card-header	campo	translucent	boolean
+E013	card-subtitle	campo	color	Color
+E013	card-title	campo	color	Color
+E014	item	campo	button	boolean
+E014	item	campo	color	Color
+E014	item	campo	detail	boolean
+E014	item	campo	detailIcon	string
+E014	item	campo	disabled	boolean
+E014	item	campo	download	string | undefined
+E014	item	campo	focusable	boolean
+E014	item	campo	hasSlottedIndicatorControl	boolean
+E014	item	campo	href	string | undefined
+E014	item	campo	isInteractive	boolean
+E014	item	campo	lines	'full' | 'inset' | 'none'
+E014	item	campo	multipleInputs	boolean
+E014	item	campo	rel	string | undefined
+E014	item	campo	routerAnimation	AnimationBuilder | undefined
+E014	item	campo	routerDirection	RouterDirection
+E014	item	campo	target	string | undefined
+E014	item	campo	type	'submit' | 'reset' | 'button'
+E014	item	método	itemStyle	void
+E014	item-divider	campo	color	Color
+E014	item-divider	campo	sticky	boolean
+E014	item-group	agrupamento	ion-item-group	—
+E014	list	campo	inset	boolean
+E014	list	campo	lines	'full' | 'inset' | 'none'
+E014	list	método	closeSlidingItems	—
+E014	list-header	campo	color	Color
+E014	list-header	campo	lines	'full' | 'inset' | 'none'
+E017	label	campo	color	Color
+E017	label	campo	noAnimate	boolean
+E017	label	campo	position	'fixed' | 'stacked' | 'floating'
+E017	label	evento	ionColor	—
+E017	label	evento	ionStyle	—
+E019	input	campo	autocapitalize	string
+E019	input	campo	autocomplete	AutocompleteTypes
+E019	input	campo	autocorrect	boolean
+E019	input	campo	autofocus	boolean
+E019	input	campo	clearInput	boolean
+E019	input	campo	clearInputIcon	string
+E019	input	campo	clearOnEdit	boolean
+E019	input	campo	color	Color
+E019	input	campo	counter	boolean
+E019	input	campo	counterFormatter	—
+E019	input	campo	debounce	number
+E019	input	campo	disabled	boolean
+E019	input	campo	enterkeyhint	'enter' | 'done' | 'go' | 'next' | 'previous' | 'search' | 'send'
+E019	input	campo	errorText	string
+E019	input	campo	fill	'outline' | 'solid'
+E019	input	campo	hasFocus	boolean
+E019	input	campo	helperText	string
+E019	input	campo	inputmode	'none' | 'text' | 'tel' | 'url' | 'email' | 'numeric' | 'decimal' | 'search'
+E019	input	campo	isInvalid	boolean
+E019	input	campo	label	string
+E019	input	campo	labelPlacement	'start' | 'end' | 'floating' | 'stacked' | 'fixed'
+E019	input	campo	max	string | number
+E019	input	campo	maxlength	number
+E019	input	campo	min	string | number
+E019	input	campo	minlength	number
+E019	input	campo	multiple	boolean
+E019	input	campo	name	string
+E019	input	campo	pattern	string
+E019	input	campo	placeholder	string
+E019	input	campo	readonly	boolean
+E019	input	campo	required	boolean
+E019	input	campo	shape	'round'
+E019	input	campo	spellcheck	boolean
+E019	input	campo	step	string
+E019	input	campo	type	TextFieldTypes
+E019	input	campo	value	string | number | null
+E019	input	evento	ionBlur	—
+E019	input	evento	ionChange	—
+E019	input	evento	ionFocus	—
+E019	input	evento	ionInput	—
+E019	input	evento	onClickCapture	void
+E019	input	evento	onDirChanged	void
+E019	input	evento	onPageShow	void
+E019	input	evento	onTypeChange	void
+E019	input	método	getInputElement	—
+E019	input	método	setFocus	—
+E020	textarea	campo	autoGrow	boolean
+E020	textarea	campo	autocapitalize	string
+E020	textarea	campo	autofocus	boolean
+E020	textarea	campo	clearOnEdit	boolean
+E020	textarea	campo	color	Color
+E020	textarea	campo	cols	number
+E020	textarea	campo	counter	boolean
+E020	textarea	campo	counterFormatter	—
+E020	textarea	campo	debounce	number
+E020	textarea	campo	disabled	boolean
+E020	textarea	campo	enterkeyhint	'enter' | 'done' | 'go' | 'next' | 'previous' | 'search' | 'send'
+E020	textarea	campo	errorText	string
+E020	textarea	campo	fill	'outline' | 'solid'
+E020	textarea	campo	hasFocus	boolean
+E020	textarea	campo	helperText	string
+E020	textarea	campo	inputmode	'none' | 'text' | 'tel' | 'url' | 'email' | 'numeric' | 'decimal' | 'search'
+E020	textarea	campo	isInvalid	boolean
+E020	textarea	campo	label	string
+E020	textarea	campo	labelPlacement	'start' | 'end' | 'floating' | 'stacked' | 'fixed'
+E020	textarea	campo	maxlength	number
+E020	textarea	campo	minlength	number
+E020	textarea	campo	name	string
+E020	textarea	campo	placeholder	string
+E020	textarea	campo	readonly	boolean
+E020	textarea	campo	required	boolean
+E020	textarea	campo	rows	number
+E020	textarea	campo	shape	'round'
+E020	textarea	campo	spellcheck	boolean
+E020	textarea	campo	value	string | null
+E020	textarea	campo	wrap	'hard' | 'soft' | 'off'
+E020	textarea	evento	ionBlur	—
+E020	textarea	evento	ionChange	—
+E020	textarea	evento	ionFocus	—
+E020	textarea	evento	ionInput	—
+E020	textarea	evento	onClickCapture	void
+E020	textarea	evento	onDirChanged	void
+E020	textarea	método	getInputElement	—
+E020	textarea	método	setFocus	—
+E021	searchbar	campo	animated	boolean
+E021	searchbar	campo	autocapitalize	string
+E021	searchbar	campo	autocomplete	AutocompleteTypes
+E021	searchbar	campo	autocorrect	boolean
+E021	searchbar	campo	cancelButtonIcon	string
+E021	searchbar	campo	cancelButtonText	string
+E021	searchbar	campo	clearIcon	string
+E021	searchbar	campo	color	Color
+E021	searchbar	campo	debounce	number
+E021	searchbar	campo	disabled	boolean
+E021	searchbar	campo	enterkeyhint	'enter' | 'done' | 'go' | 'next' | 'previous' | 'search' | 'send'
+E021	searchbar	campo	focused	boolean
+E021	searchbar	campo	inputmode	'none' | 'text' | 'tel' | 'url' | 'email' | 'numeric' | 'decimal' | 'search'
+E021	searchbar	campo	maxlength	number
+E021	searchbar	campo	minlength	number
+E021	searchbar	campo	name	string
+E021	searchbar	campo	noAnimate	boolean
+E021	searchbar	campo	placeholder	string
+E021	searchbar	campo	searchIcon	string
+E021	searchbar	campo	showCancelButton	'never' | 'focus' | 'always'
+E021	searchbar	campo	showClearButton	'never' | 'focus' | 'always'
+E021	searchbar	campo	spellcheck	boolean
+E021	searchbar	campo	type	'text' | 'password' | 'email' | 'number' | 'search' | 'tel' | 'url'
+E021	searchbar	campo	value	string | null
+E021	searchbar	evento	ionBlur	—
+E021	searchbar	evento	ionCancel	—
+E021	searchbar	evento	ionChange	—
+E021	searchbar	evento	ionClear	—
+E021	searchbar	evento	ionFocus	—
+E021	searchbar	evento	ionInput	—
+E021	searchbar	evento	ionStyle	—
+E021	searchbar	evento	onDirChanged	void
+E021	searchbar	evento	onLangChanged	void
+E021	searchbar	evento	onPageShow	void
+E021	searchbar	método	getInputElement	—
+E021	searchbar	método	setFocus	—
+E022	input-password-toggle	campo	color	Color
+E022	input-password-toggle	campo	hideIcon	string
+E022	input-password-toggle	campo	showIcon	string
+E022	input-password-toggle	campo	type	TextFieldTypes
+E022	input-password-toggle	evento	onTypeChange	void
+E024	select	campo	cancelText	string
+E024	select	campo	color	Color
+E024	select	campo	compareWith	string | SelectCompareFn | null
+E024	select	campo	disabled	boolean
+E024	select	campo	errorText	string
+E024	select	campo	expandedIcon	string
+E024	select	campo	fill	'outline' | 'solid'
+E024	select	campo	hasFocus	boolean
+E024	select	campo	helperText	string
+E024	select	campo	interface	SelectInterface
+E024	select	campo	interfaceOptions	any
+E024	select	campo	isExpanded	boolean
+E024	select	campo	isInvalid	boolean
+E024	select	campo	justify	'start' | 'end' | 'space-between'
+E024	select	campo	label	string
+E024	select	campo	labelPlacement	'start' | 'end' | 'floating' | 'stacked' | 'fixed'
+E024	select	campo	multiple	boolean
+E024	select	campo	name	string
+E024	select	campo	okText	string
+E024	select	campo	placeholder	string
+E024	select	campo	required	boolean
+E024	select	campo	selectedText	string | null
+E024	select	campo	shape	'round'
+E024	select	campo	toggleIcon	string
+E024	select	campo	value	any | null
+E024	select	evento	ionBlur	—
+E024	select	evento	ionCancel	—
+E024	select	evento	ionChange	—
+E024	select	evento	ionDismiss	—
+E024	select	evento	ionFocus	—
+E024	select	evento	ionStyle	—
+E024	select	evento	onClickCapture	void
+E024	select	método	open	—
+E024	select-modal	campo	cancelText	string
+E024	select-modal	campo	header	string
+E024	select-modal	campo	multiple	boolean
+E024	select-modal	campo	options	—
+E024	select-option	campo	description	string
+E024	select-option	campo	disabled	boolean
+E024	select-option	campo	justify	'start' | 'end' | 'space-between'
+E024	select-option	campo	labelPlacement	'start' | 'end'
+E024	select-option	campo	value	any | null
+E024	select-popover	campo	header	string
+E024	select-popover	campo	message	string
+E024	select-popover	campo	multiple	boolean
+E024	select-popover	campo	options	—
+E024	select-popover	campo	subHeader	string
+E024	select-popover	método	renderCheckboxOptions	—
+E024	select-popover	método	renderOptions	any
+E024	select-popover	método	renderRadioOptions	any
+E026	checkbox	campo	alignment	'start' | 'center'
+E026	checkbox	campo	checked	boolean
+E026	checkbox	campo	color	Color
+E026	checkbox	campo	disabled	boolean
+E026	checkbox	campo	errorText	string
+E026	checkbox	campo	helperText	string
+E026	checkbox	campo	indeterminate	boolean
+E026	checkbox	campo	isInvalid	boolean
+E026	checkbox	campo	justify	'start' | 'end' | 'space-between'
+E026	checkbox	campo	labelPlacement	'start' | 'end' | 'fixed' | 'stacked'
+E026	checkbox	campo	name	string
+E026	checkbox	campo	required	boolean
+E026	checkbox	campo	value	any | null
+E026	checkbox	evento	ionBlur	—
+E026	checkbox	evento	ionChange	—
+E026	checkbox	evento	ionFocus	—
+E026	checkbox	método	setFocus	—
+E027	radio	campo	alignment	'start' | 'center'
+E027	radio	campo	buttonTabindex	number
+E027	radio	campo	checked	boolean
+E027	radio	campo	color	Color
+E027	radio	campo	disabled	boolean
+E027	radio	campo	justify	'start' | 'end' | 'space-between'
+E027	radio	campo	labelPlacement	'start' | 'end' | 'fixed' | 'stacked'
+E027	radio	campo	name	string
+E027	radio	campo	value	any | null
+E027	radio	evento	ionBlur	—
+E027	radio	evento	ionFocus	—
+E027	radio	método	setButtonTabindex	—
+E027	radio	método	setFocus	—
+E027	radio-group	campo	allowEmptySelection	boolean
+E027	radio-group	campo	compareWith	string | RadioGroupCompareFn | null
+E027	radio-group	campo	errorText	string
+E027	radio-group	campo	helperText	string
+E027	radio-group	campo	isInvalid	boolean
+E027	radio-group	campo	name	string
+E027	radio-group	campo	value	any | null
+E027	radio-group	evento	ionChange	—
+E027	radio-group	evento	ionValueChange	—
+E027	radio-group	evento	onKeydown	void
+E027	radio-group	método	setFocus	—
+E028	toggle	campo	activated	boolean
+E028	toggle	campo	alignment	'start' | 'center'
+E028	toggle	campo	checked	boolean
+E028	toggle	campo	checkedIcon	string
+E028	toggle	campo	color	Color
+E028	toggle	campo	disabled	boolean
+E028	toggle	campo	enableOnOffLabels	boolean | undefined
+E028	toggle	campo	errorText	string
+E028	toggle	campo	helperText	string
+E028	toggle	campo	isInvalid	boolean
+E028	toggle	campo	justify	'start' | 'end' | 'space-between'
+E028	toggle	campo	labelPlacement	'start' | 'end' | 'fixed' | 'stacked'
+E028	toggle	campo	name	string
+E028	toggle	campo	required	boolean
+E028	toggle	campo	uncheckedIcon	string
+E028	toggle	campo	value	string | null
+E028	toggle	evento	ionBlur	—
+E028	toggle	evento	ionChange	—
+E028	toggle	evento	ionFocus	—
+E032	modal	campo	animated	boolean
+E032	modal	campo	animation	Animation
+E032	modal	campo	backdropBreakpoint	number
+E032	modal	campo	backdropDismiss	boolean
+E032	modal	campo	breakpoints	—
+E032	modal	campo	canDismiss	—
+E032	modal	campo	component	ComponentRef
+E032	modal	campo	componentProps	ComponentProps
+E032	modal	campo	cssClass	—
+E032	modal	campo	delegate	FrameworkDelegate
+E032	modal	campo	enterAnimation	AnimationBuilder
+E032	modal	campo	expandToScroll	boolean
+E032	modal	campo	focusTrap	boolean
+E032	modal	campo	handle	boolean
+E032	modal	campo	hasController	boolean
+E032	modal	campo	htmlAttributes	—
+E032	modal	campo	initialBreakpoint	number
+E032	modal	campo	isOpen	boolean
+E032	modal	campo	keepContentsMounted	boolean
+E032	modal	campo	keyboardClose	boolean
+E032	modal	campo	lastFocus	HTMLElement
+E032	modal	campo	leaveAnimation	AnimationBuilder
+E032	modal	campo	overlayIndex	number
+E032	modal	campo	presented	boolean
+E032	modal	campo	presentingElement	HTMLElement
+E032	modal	campo	showBackdrop	boolean
+E032	modal	campo	trigger	string | undefined
+E032	modal	evento	didDismiss	—
+E032	modal	evento	didDismissShorthand	—
+E032	modal	evento	didPresent	—
+E032	modal	evento	didPresentShorthand	—
+E032	modal	evento	ionBreakpointDidChange	—
+E032	modal	evento	ionDragEnd	—
+E032	modal	evento	ionDragMove	—
+E032	modal	evento	ionDragStart	—
+E032	modal	evento	ionMount	—
+E032	modal	evento	onDidDismiss	—
+E032	modal	evento	onIsOpenChange	void
+E032	modal	evento	onWillDismiss	—
+E032	modal	evento	onWindowResize	void
+E032	modal	evento	willDismiss	—
+E032	modal	evento	willDismissShorthand	—
+E032	modal	evento	willPresent	—
+E032	modal	evento	willPresentShorthand	—
+E032	modal	método	dismiss	—
+E032	modal	método	getCurrentBreakpoint	—
+E032	modal	método	present	—
+E032	modal	método	setCurrentBreakpoint	—
+E036	toast	campo	animated	boolean
+E036	toast	campo	buttons	—
+E036	toast	campo	color	Color
+E036	toast	campo	cssClass	—
+E036	toast	campo	delegate	FrameworkDelegate
+E036	toast	campo	duration	number
+E036	toast	campo	enterAnimation	AnimationBuilder
+E036	toast	campo	hasController	boolean
+E036	toast	campo	header	string
+E036	toast	campo	htmlAttributes	—
+E036	toast	campo	icon	string
+E036	toast	campo	isOpen	boolean
+E036	toast	campo	keyboardClose	boolean
+E036	toast	campo	layout	ToastLayout
+E036	toast	campo	leaveAnimation	AnimationBuilder
+E036	toast	campo	message	string | IonicSafeString
+E036	toast	campo	overlayIndex	number
+E036	toast	campo	position	ToastPosition
+E036	toast	campo	positionAnchor	HTMLElement | string
+E036	toast	campo	presented	boolean
+E036	toast	campo	revealContentToScreenReader	boolean
+E036	toast	campo	swipeGesture	ToastSwipeGestureDirection
+E036	toast	campo	translucent	boolean
+E036	toast	campo	trigger	string | undefined
+E036	toast	evento	didDismiss	—
+E036	toast	evento	didDismissShorthand	—
+E036	toast	evento	didPresent	—
+E036	toast	evento	didPresentShorthand	—
+E036	toast	evento	onDidDismiss	—
+E036	toast	evento	onIsOpenChange	void
+E036	toast	evento	onWillDismiss	—
+E036	toast	evento	willDismiss	—
+E036	toast	evento	willDismissShorthand	—
+E036	toast	evento	willPresent	—
+E036	toast	evento	willPresentShorthand	—
+E036	toast	método	dismiss	—
+E036	toast	método	present	—
+E036	toast	método	renderButtons	any
+E037	badge	campo	color	Color
+E038	loading	campo	animated	boolean
+E038	loading	campo	backdropDismiss	boolean
+E038	loading	campo	cssClass	—
+E038	loading	campo	delegate	FrameworkDelegate
+E038	loading	campo	duration	number
+E038	loading	campo	enterAnimation	AnimationBuilder
+E038	loading	campo	hasController	boolean
+E038	loading	campo	htmlAttributes	—
+E038	loading	campo	isOpen	boolean
+E038	loading	campo	keyboardClose	boolean
+E038	loading	campo	lastFocus	HTMLElement
+E038	loading	campo	leaveAnimation	AnimationBuilder
+E038	loading	campo	message	string | IonicSafeString
+E038	loading	campo	overlayIndex	number
+E038	loading	campo	presented	boolean
+E038	loading	campo	showBackdrop	boolean
+E038	loading	campo	spinner	SpinnerTypes | null
+E038	loading	campo	translucent	boolean
+E038	loading	campo	trigger	string | undefined
+E038	loading	evento	didDismiss	—
+E038	loading	evento	didDismissShorthand	—
+E038	loading	evento	didPresent	—
+E038	loading	evento	didPresentShorthand	—
+E038	loading	evento	onDidDismiss	—
+E038	loading	evento	onIsOpenChange	void
+E038	loading	evento	onWillDismiss	—
+E038	loading	evento	willDismiss	—
+E038	loading	evento	willDismissShorthand	—
+E038	loading	evento	willPresent	—
+E038	loading	evento	willPresentShorthand	—
+E038	loading	método	dismiss	—
+E038	loading	método	present	—
+E038	spinner	campo	color	Color
+E038	spinner	campo	duration	number
+E038	spinner	campo	name	SpinnerTypes
+E038	spinner	campo	paused	boolean
+E039	progress-bar	campo	buffer	number
+E039	progress-bar	campo	color	Color
+E039	progress-bar	campo	reversed	boolean
+E039	progress-bar	campo	type	'determinate' | 'indeterminate'
+E039	progress-bar	campo	value	number
+E040	skeleton-text	campo	animated	boolean
+E040	skeleton-text	evento	ionStyle	—

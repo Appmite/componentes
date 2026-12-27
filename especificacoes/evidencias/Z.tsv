@@ -1,0 +1,2549 @@
+ID	entrada	grupo	identificador	tipo ou padrão observado
+A004	Context Menu	API	addItemListener	—
+A004	Context Menu	API	getItemState	—
+A004	Context Menu	API	getOptionItemState	—
+A004	Context Menu	API	highlightedValue	string | null
+A004	Context Menu	API	open	boolean
+A004	Context Menu	API	reposition	—
+A004	Context Menu	API	setChild	—
+A004	Context Menu	API	setHighlightedValue	—
+A004	Context Menu	API	setOpen	—
+A004	Context Menu	API	setParent	—
+A004	Context Menu	API	setTriggerValue	—
+A004	Context Menu	API	triggerValue	string | null
+A004	Context Menu	campo	action	string
+A004	Context Menu	campo	addItemListener	—
+A004	Context Menu	campo	anchorPoint	Point | null | undefined
+A004	Context Menu	campo	aria-label	string | undefined
+A004	Context Menu	campo	arrow	string | undefined
+A004	Context Menu	campo	checked	boolean | undefined
+A004	Context Menu	campo	children	—
+A004	Context Menu	campo	closeOnSelect	boolean | undefined
+A004	Context Menu	campo	composite	boolean | undefined
+A004	Context Menu	campo	computed	—
+A004	Context Menu	campo	content	string | undefined
+A004	Context Menu	campo	context	—
+A004	Context Menu	campo	contextTrigger	—
+A004	Context Menu	campo	currentPlacement	Placement | undefined
+A004	Context Menu	campo	defaultHighlightedValue	string | null | undefined
+A004	Context Menu	campo	defaultOpen	boolean | undefined
+A004	Context Menu	campo	defaultTriggerValue	string | null | undefined
+A004	Context Menu	campo	dir	—
+A004	Context Menu	campo	disabled	boolean | undefined
+A004	Context Menu	campo	effect	string
+A004	Context Menu	campo	event	EventObject
+A004	Context Menu	campo	finalFocusEl	—
+A004	Context Menu	campo	focusMenuFrame	AnimationFrame
+A004	Context Menu	campo	getArrowProps	—
+A004	Context Menu	campo	getArrowTipProps	—
+A004	Context Menu	campo	getContentProps	—
+A004	Context Menu	campo	getContextTriggerProps	—
+A004	Context Menu	campo	getIndicatorProps	—
+A004	Context Menu	campo	getItemGroupLabelProps	—
+A004	Context Menu	campo	getItemGroupProps	—
+A004	Context Menu	campo	getItemIndicatorProps	—
+A004	Context Menu	campo	getItemProps	—
+A004	Context Menu	campo	getItemState	—
+A004	Context Menu	campo	getItemTextProps	—
+A004	Context Menu	campo	getOptionItemProps	—
+A004	Context Menu	campo	getOptionItemState	—
+A004	Context Menu	campo	getPositionerProps	—
+A004	Context Menu	campo	getRootNode	—
+A004	Context Menu	campo	getSeparatorProps	—
+A004	Context Menu	campo	getTriggerItemProps	—
+A004	Context Menu	campo	getTriggerProps	—
+A004	Context Menu	campo	group	—
+A004	Context Menu	campo	groupLabel	—
+A004	Context Menu	campo	guard	string
+A004	Context Menu	campo	highlighted	boolean
+A004	Context Menu	campo	highlightedId	string | null
+A004	Context Menu	campo	highlightedValue	string | null | undefined
+A004	Context Menu	campo	href	string
+A004	Context Menu	campo	htmlFor	string
+A004	Context Menu	campo	id	string
+A004	Context Menu	campo	ids	ElementIds | undefined
+A004	Context Menu	campo	initialFocusEl	—
+A004	Context Menu	campo	intentPolygon	—
+A004	Context Menu	campo	isRtl	boolean
+A004	Context Menu	campo	isSubmenu	boolean
+A004	Context Menu	campo	isTypingAhead	boolean
+A004	Context Menu	campo	key	string
+A004	Context Menu	campo	lastHighlightedValue	string | null
+A004	Context Menu	campo	loop	boolean | undefined
+A004	Context Menu	campo	loopFocus	boolean | undefined
+A004	Context Menu	campo	modifiers	ModifierKeys
+A004	Context Menu	campo	name	string | undefined
+A004	Context Menu	campo	navigate	—
+A004	Context Menu	campo	node	HTMLAnchorElement
+A004	Context Menu	campo	open	boolean | undefined
+A004	Context Menu	campo	parent	MenuService | null | undefined
+A004	Context Menu	campo	pointerRoutingLocked	boolean
+A004	Context Menu	campo	pointerRoutingMode	"interactive" | "locked"
+A004	Context Menu	campo	positioner	string | undefined
+A004	Context Menu	campo	positioning	PositioningOptions | undefined
+A004	Context Menu	campo	positioningOverride	—
+A004	Context Menu	campo	refs	—
+A004	Context Menu	campo	reposition	—
+A004	Context Menu	campo	returnFocusEl	HTMLElement | null
+A004	Context Menu	campo	returnFocusFrame	AnimationFrame
+A004	Context Menu	campo	setChild	—
+A004	Context Menu	campo	setHighlightedValue	—
+A004	Context Menu	campo	setOpen	—
+A004	Context Menu	campo	setParent	—
+A004	Context Menu	campo	setTriggerValue	—
+A004	Context Menu	campo	state	"idle" | "open" | "closed" | "opening" | "closing" | "opening:contextmenu" | "opening:requested"
+A004	Context Menu	campo	tag	"open" | "closed"
+A004	Context Menu	campo	trigger	—
+A004	Context Menu	campo	triggerElement	HTMLElement | null
+A004	Context Menu	campo	triggerValue	string | null | undefined
+A004	Context Menu	campo	type	"radio" | "checkbox"
+A004	Context Menu	campo	typeahead	boolean | undefined
+A004	Context Menu	campo	typeaheadState	TypeaheadState
+A004	Context Menu	campo	value	string | undefined
+A004	Context Menu	campo	valueText	string | undefined
+A004	Context Menu	estado	data-current	—
+A004	Context Menu	estado	data-disabled	—
+A004	Context Menu	estado	data-has-nested	—
+A004	Context Menu	estado	data-highlighted	—
+A004	Context Menu	estado	data-nested	—
+A004	Context Menu	estado	data-part	—
+A004	Context Menu	estado	data-placement	—
+A004	Context Menu	estado	data-scope	—
+A004	Context Menu	estado	data-side	—
+A004	Context Menu	estado	data-state	—
+A004	Context Menu	estado	data-type	—
+A004	Context Menu	estado	data-value	—
+A004	Context Menu	estado	data-valuetext	—
+A004	Context Menu	estilo	--arrow-background	—
+A004	Context Menu	estilo	--arrow-offset	—
+A004	Context Menu	estilo	--arrow-size	—
+A004	Context Menu	estilo	--arrow-size-half	—
+A004	Context Menu	estilo	--available-height	—
+A004	Context Menu	estilo	--available-width	—
+A004	Context Menu	estilo	--layer-index	—
+A004	Context Menu	estilo	--nested-layer-count	—
+A004	Context Menu	estilo	--reference-height	—
+A004	Context Menu	estilo	--reference-width	—
+A004	Context Menu	estilo	--transform-origin	—
+A004	Context Menu	estilo	--x	—
+A004	Context Menu	estilo	--y	—
+A004	Context Menu	estilo	--z-index	—
+A004	Context Menu	evento	onCheckedChange	—
+A004	Context Menu	evento	onHighlightChange	—
+A004	Context Menu	evento	onOpenChange	—
+A004	Context Menu	evento	onSelect	VoidFunction | undefined
+A004	Context Menu	evento	onTriggerValueChange	—
+A010	Hover Card	API	open	boolean
+A010	Hover Card	API	reposition	—
+A010	Hover Card	API	setOpen	—
+A010	Hover Card	API	setTriggerValue	—
+A010	Hover Card	API	triggerValue	string | null
+A010	Hover Card	campo	closeDelay	number | undefined
+A010	Hover Card	campo	defaultOpen	boolean | undefined
+A010	Hover Card	campo	defaultTriggerValue	string | null | undefined
+A010	Hover Card	campo	dir	—
+A010	Hover Card	campo	disabled	boolean | undefined
+A010	Hover Card	campo	getRootNode	—
+A010	Hover Card	campo	id	string
+A010	Hover Card	campo	ids	ElementIds | undefined
+A010	Hover Card	campo	open	boolean | undefined
+A010	Hover Card	campo	openDelay	number | undefined
+A010	Hover Card	campo	positioning	PositioningOptions | undefined
+A010	Hover Card	campo	triggerValue	string | null | undefined
+A010	Hover Card	estado	data-current	—
+A010	Hover Card	estado	data-has-nested	—
+A010	Hover Card	estado	data-nested	—
+A010	Hover Card	estado	data-part	—
+A010	Hover Card	estado	data-placement	—
+A010	Hover Card	estado	data-scope	—
+A010	Hover Card	estado	data-side	—
+A010	Hover Card	estado	data-state	—
+A010	Hover Card	estado	data-value	—
+A010	Hover Card	estilo	--arrow-background	—
+A010	Hover Card	estilo	--arrow-offset	—
+A010	Hover Card	estilo	--arrow-size	—
+A010	Hover Card	estilo	--arrow-size-half	—
+A010	Hover Card	estilo	--available-height	—
+A010	Hover Card	estilo	--available-width	—
+A010	Hover Card	estilo	--layer-index	—
+A010	Hover Card	estilo	--nested-layer-count	—
+A010	Hover Card	estilo	--reference-height	—
+A010	Hover Card	estilo	--reference-width	—
+A010	Hover Card	estilo	--transform-origin	—
+A010	Hover Card	estilo	--x	—
+A010	Hover Card	estilo	--y	—
+A010	Hover Card	estilo	--z-index	—
+A010	Hover Card	evento	onFocusOutside	—
+A010	Hover Card	evento	onInteractOutside	—
+A010	Hover Card	evento	onOpenChange	—
+A010	Hover Card	evento	onPointerDownOutside	—
+A010	Hover Card	evento	onTriggerValueChange	—
+A011	Tour	API	addStep	—
+A011	Tour	API	firstStep	boolean
+A011	Tour	API	getProgressPercent	—
+A011	Tour	API	getProgressText	—
+A011	Tour	API	hasNextStep	boolean
+A011	Tour	API	hasPrevStep	boolean
+A011	Tour	API	isCurrentStep	—
+A011	Tour	API	isValidStep	—
+A011	Tour	API	lastStep	boolean
+A011	Tour	API	next	VoidFunction
+A011	Tour	API	open	boolean
+A011	Tour	API	prev	VoidFunction
+A011	Tour	API	removeStep	—
+A011	Tour	API	setStep	—
+A011	Tour	API	setSteps	—
+A011	Tour	API	start	—
+A011	Tour	API	step	StepDetails | null
+A011	Tour	API	stepIndex	number
+A011	Tour	API	totalSteps	number
+A011	Tour	API	updateStep	—
+A011	Tour	campo	closeOnEscape	boolean | undefined
+A011	Tour	campo	closeOnInteractOutside	boolean | undefined
+A011	Tour	campo	dir	—
+A011	Tour	campo	getRootNode	—
+A011	Tour	campo	id	string
+A011	Tour	campo	ids	ElementIds | undefined
+A011	Tour	campo	keyboardNavigation	boolean | undefined
+A011	Tour	campo	preventInteraction	boolean | undefined
+A011	Tour	campo	spotlightOffset	Point | undefined
+A011	Tour	campo	spotlightRadius	number | undefined
+A011	Tour	campo	stepId	string | null | undefined
+A011	Tour	campo	steps	StepDetails[] | undefined
+A011	Tour	campo	translations	IntlTranslations | undefined
+A011	Tour	evento	onFocusOutside	—
+A011	Tour	evento	onInteractOutside	—
+A011	Tour	evento	onPointerDownOutside	—
+A011	Tour	evento	onStatusChange	—
+A011	Tour	evento	onStepChange	—
+A011	Tour	evento	onStepsChange	—
+A014	Floating Panel	API	draggable	boolean
+A014	Floating Panel	API	dragging	boolean
+A014	Floating Panel	API	maximize	VoidFunction
+A014	Floating Panel	API	minimize	VoidFunction
+A014	Floating Panel	API	open	boolean
+A014	Floating Panel	API	position	Point
+A014	Floating Panel	API	resizable	boolean
+A014	Floating Panel	API	resizing	boolean
+A014	Floating Panel	API	restore	VoidFunction
+A014	Floating Panel	API	setOpen	—
+A014	Floating Panel	API	setPosition	—
+A014	Floating Panel	API	setSize	—
+A014	Floating Panel	API	size	Size
+A014	Floating Panel	campo	allowOverflow	boolean | undefined
+A014	Floating Panel	campo	closeOnEscape	boolean | undefined
+A014	Floating Panel	campo	defaultOpen	boolean | undefined
+A014	Floating Panel	campo	defaultPosition	Point | undefined
+A014	Floating Panel	campo	defaultSize	Size | undefined
+A014	Floating Panel	campo	dir	—
+A014	Floating Panel	campo	disabled	boolean | undefined
+A014	Floating Panel	campo	draggable	boolean | undefined
+A014	Floating Panel	campo	finalFocusEl	—
+A014	Floating Panel	campo	getAnchorPosition	—
+A014	Floating Panel	campo	getBoundaryEl	—
+A014	Floating Panel	campo	getRootNode	—
+A014	Floating Panel	campo	gridSize	number | undefined
+A014	Floating Panel	campo	id	string
+A014	Floating Panel	campo	ids	ElementIds | undefined
+A014	Floating Panel	campo	initialFocusEl	—
+A014	Floating Panel	campo	lockAspectRatio	boolean | undefined
+A014	Floating Panel	campo	maxSize	Size | undefined
+A014	Floating Panel	campo	minSize	Size | undefined
+A014	Floating Panel	campo	open	boolean | undefined
+A014	Floating Panel	campo	persistRect	boolean | undefined
+A014	Floating Panel	campo	position	Point | undefined
+A014	Floating Panel	campo	resizable	boolean | undefined
+A014	Floating Panel	campo	restoreFocus	boolean | undefined
+A014	Floating Panel	campo	size	Size | undefined
+A014	Floating Panel	campo	strategy	—
+A014	Floating Panel	campo	translations	IntlTranslations | undefined
+A014	Floating Panel	estado	data-axis	—
+A014	Floating Panel	estado	data-behind	—
+A014	Floating Panel	estado	data-disabled	—
+A014	Floating Panel	estado	data-dragging	—
+A014	Floating Panel	estado	data-maximized	—
+A014	Floating Panel	estado	data-minimized	—
+A014	Floating Panel	estado	data-part	—
+A014	Floating Panel	estado	data-scope	—
+A014	Floating Panel	estado	data-stage	—
+A014	Floating Panel	estado	data-staged	—
+A014	Floating Panel	estado	data-state	—
+A014	Floating Panel	estado	data-topmost	—
+A014	Floating Panel	estilo	--height	—
+A014	Floating Panel	estilo	--width	—
+A014	Floating Panel	estilo	--x	—
+A014	Floating Panel	estilo	--y	—
+A014	Floating Panel	estilo	--z-index	—
+A014	Floating Panel	evento	onOpenChange	—
+A014	Floating Panel	evento	onPositionChange	—
+A014	Floating Panel	evento	onPositionChangeEnd	—
+A014	Floating Panel	evento	onSizeChange	—
+A014	Floating Panel	evento	onSizeChangeEnd	—
+A014	Floating Panel	evento	onStageChange	—
+A015	Splitter	API	collapsePanel	—
+A015	Splitter	API	dragging	boolean
+A015	Splitter	API	expandPanel	—
+A015	Splitter	API	getItems	—
+A015	Splitter	API	getLayout	—
+A015	Splitter	API	getPanelById	—
+A015	Splitter	API	getPanelSize	—
+A015	Splitter	API	getPanels	—
+A015	Splitter	API	getResizeTriggerState	—
+A015	Splitter	API	getSizes	—
+A015	Splitter	API	isPanelCollapsed	—
+A015	Splitter	API	isPanelExpanded	—
+A015	Splitter	API	orientation	—
+A015	Splitter	API	resetSizes	VoidFunction
+A015	Splitter	API	resizePanel	—
+A015	Splitter	API	setSizes	—
+A015	Splitter	campo	defaultSize	PanelSize[] | undefined
+A015	Splitter	campo	dir	—
+A015	Splitter	campo	getRootNode	—
+A015	Splitter	campo	id	string
+A015	Splitter	campo	ids	ElementIds | undefined
+A015	Splitter	campo	keyboardResizeBy	number | null | undefined
+A015	Splitter	campo	nonce	string | undefined
+A015	Splitter	campo	orientation	—
+A015	Splitter	campo	panels	PanelData[]
+A015	Splitter	campo	registry	SplitterRegistry | undefined
+A015	Splitter	campo	size	PanelSize[] | undefined
+A015	Splitter	estado	data-disabled	—
+A015	Splitter	estado	data-dragging	—
+A015	Splitter	estado	data-focus	—
+A015	Splitter	estado	data-index	—
+A015	Splitter	estado	data-orientation	—
+A015	Splitter	estado	data-part	—
+A015	Splitter	estado	data-scope	—
+A015	Splitter	evento	onCollapse	—
+A015	Splitter	evento	onExpand	—
+A015	Splitter	evento	onResize	—
+A015	Splitter	evento	onResizeEnd	—
+A015	Splitter	evento	onResizeStart	—
+A016	Cascade Select Beta	API	clearHighlightValue	—
+A016	Cascade Select Beta	API	clearValue	—
+A016	Cascade Select Beta	API	collection	—
+A016	Cascade Select Beta	API	disabled	boolean
+A016	Cascade Select Beta	API	empty	boolean
+A016	Cascade Select Beta	API	focus	—
+A016	Cascade Select Beta	API	focused	boolean
+A016	Cascade Select Beta	API	getItemState	—
+A016	Cascade Select Beta	API	hasSelectedItems	boolean
+A016	Cascade Select Beta	API	highlightedItems	V[]
+A016	Cascade Select Beta	API	highlightedValue	string[]
+A016	Cascade Select Beta	API	multiple	boolean
+A016	Cascade Select Beta	API	open	boolean
+A016	Cascade Select Beta	API	reposition	—
+A016	Cascade Select Beta	API	selectValue	—
+A016	Cascade Select Beta	API	selectedItems	V[][]
+A016	Cascade Select Beta	API	setHighlightValue	—
+A016	Cascade Select Beta	API	setOpen	—
+A016	Cascade Select Beta	API	setValue	—
+A016	Cascade Select Beta	API	value	string[][]
+A016	Cascade Select Beta	API	valueAsString	string
+A016	Cascade Select Beta	campo	allowParentSelection	boolean | undefined
+A016	Cascade Select Beta	campo	closeOnSelect	boolean | undefined
+A016	Cascade Select Beta	campo	collection	—
+A016	Cascade Select Beta	campo	defaultHighlightedValue	string[] | undefined
+A016	Cascade Select Beta	campo	defaultOpen	boolean | undefined
+A016	Cascade Select Beta	campo	defaultValue	string[][] | undefined
+A016	Cascade Select Beta	campo	dir	—
+A016	Cascade Select Beta	campo	disabled	boolean | undefined
+A016	Cascade Select Beta	campo	form	string | undefined
+A016	Cascade Select Beta	campo	formatValue	—
+A016	Cascade Select Beta	campo	getRootNode	—
+A016	Cascade Select Beta	campo	highlightTrigger	—
+A016	Cascade Select Beta	campo	highlightedValue	string[] | undefined
+A016	Cascade Select Beta	campo	id	string
+A016	Cascade Select Beta	campo	ids	ElementIds | undefined
+A016	Cascade Select Beta	campo	invalid	boolean | undefined
+A016	Cascade Select Beta	campo	loopFocus	boolean | undefined
+A016	Cascade Select Beta	campo	multiple	boolean | undefined
+A016	Cascade Select Beta	campo	name	string | undefined
+A016	Cascade Select Beta	campo	open	boolean | undefined
+A016	Cascade Select Beta	campo	positioning	PositioningOptions | undefined
+A016	Cascade Select Beta	campo	readOnly	boolean | undefined
+A016	Cascade Select Beta	campo	required	boolean | undefined
+A016	Cascade Select Beta	campo	scrollToIndexFn	—
+A016	Cascade Select Beta	campo	value	string[][] | undefined
+A016	Cascade Select Beta	estado	data-activedescendant	—
+A016	Cascade Select Beta	estado	data-depth	—
+A016	Cascade Select Beta	estado	data-disabled	—
+A016	Cascade Select Beta	estado	data-focus	—
+A016	Cascade Select Beta	estado	data-highlighted	—
+A016	Cascade Select Beta	estado	data-invalid	—
+A016	Cascade Select Beta	estado	data-part	—
+A016	Cascade Select Beta	estado	data-placeholder-shown	—
+A016	Cascade Select Beta	estado	data-placement	—
+A016	Cascade Select Beta	estado	data-readonly	—
+A016	Cascade Select Beta	estado	data-scope	—
+A016	Cascade Select Beta	estado	data-selected	—
+A016	Cascade Select Beta	estado	data-side	—
+A016	Cascade Select Beta	estado	data-state	—
+A016	Cascade Select Beta	estado	data-type	—
+A016	Cascade Select Beta	estado	data-value	—
+A016	Cascade Select Beta	estilo	--arrow-background	—
+A016	Cascade Select Beta	estilo	--arrow-offset	—
+A016	Cascade Select Beta	estilo	--arrow-size	—
+A016	Cascade Select Beta	estilo	--arrow-size-half	—
+A016	Cascade Select Beta	estilo	--available-height	—
+A016	Cascade Select Beta	estilo	--available-width	—
+A016	Cascade Select Beta	estilo	--layer-index	—
+A016	Cascade Select Beta	estilo	--nested-layer-count	—
+A016	Cascade Select Beta	estilo	--reference-height	—
+A016	Cascade Select Beta	estilo	--reference-width	—
+A016	Cascade Select Beta	estilo	--transform-origin	—
+A016	Cascade Select Beta	estilo	--x	—
+A016	Cascade Select Beta	estilo	--y	—
+A016	Cascade Select Beta	estilo	--z-index	—
+A016	Cascade Select Beta	evento	onFocusOutside	—
+A016	Cascade Select Beta	evento	onHighlightChange	—
+A016	Cascade Select Beta	evento	onInteractOutside	—
+A016	Cascade Select Beta	evento	onOpenChange	—
+A016	Cascade Select Beta	evento	onPointerDownOutside	—
+A016	Cascade Select Beta	evento	onValueChange	—
+A020	Editable	API	cancel	VoidFunction
+A020	Editable	API	clearValue	VoidFunction
+A020	Editable	API	edit	VoidFunction
+A020	Editable	API	editing	boolean
+A020	Editable	API	empty	boolean
+A020	Editable	API	setValue	—
+A020	Editable	API	submit	VoidFunction
+A020	Editable	API	value	string
+A020	Editable	API	valueText	string
+A020	Editable	campo	activationMode	ActivationMode | undefined
+A020	Editable	campo	autoResize	boolean | undefined
+A020	Editable	campo	defaultEdit	boolean | undefined
+A020	Editable	campo	defaultValue	string | undefined
+A020	Editable	campo	dir	—
+A020	Editable	campo	disabled	boolean | undefined
+A020	Editable	campo	edit	boolean | undefined
+A020	Editable	campo	finalFocusEl	—
+A020	Editable	campo	form	string | undefined
+A020	Editable	campo	getRootNode	—
+A020	Editable	campo	id	string
+A020	Editable	campo	ids	ElementIds | undefined
+A020	Editable	campo	invalid	boolean | undefined
+A020	Editable	campo	maxLength	number | undefined
+A020	Editable	campo	name	string | undefined
+A020	Editable	campo	placeholder	—
+A020	Editable	campo	readOnly	boolean | undefined
+A020	Editable	campo	required	boolean | undefined
+A020	Editable	campo	selectOnFocus	boolean | undefined
+A020	Editable	campo	submitMode	SubmitMode | undefined
+A020	Editable	campo	translations	IntlTranslations | undefined
+A020	Editable	campo	value	string | undefined
+A020	Editable	estado	data-disabled	—
+A020	Editable	estado	data-focus	—
+A020	Editable	estado	data-invalid	—
+A020	Editable	estado	data-part	—
+A020	Editable	estado	data-placeholder-shown	—
+A020	Editable	estado	data-readonly	—
+A020	Editable	estado	data-required	—
+A020	Editable	estado	data-scope	—
+A020	Editable	evento	onEditChange	—
+A020	Editable	evento	onFocusOutside	—
+A020	Editable	evento	onInteractOutside	—
+A020	Editable	evento	onPointerDownOutside	—
+A020	Editable	evento	onValueChange	—
+A020	Editable	evento	onValueCommit	—
+A020	Editable	evento	onValueRevert	—
+A024	Signature Pad	API	clear	VoidFunction
+A024	Signature Pad	API	currentPath	string | null
+A024	Signature Pad	API	drawing	boolean
+A024	Signature Pad	API	empty	boolean
+A024	Signature Pad	API	getDataUrl	—
+A024	Signature Pad	API	paths	string[]
+A024	Signature Pad	campo	defaultPaths	string[] | undefined
+A024	Signature Pad	campo	dir	—
+A024	Signature Pad	campo	disabled	boolean | undefined
+A024	Signature Pad	campo	drawing	DrawingOptions | undefined
+A024	Signature Pad	campo	getRootNode	—
+A024	Signature Pad	campo	id	string
+A024	Signature Pad	campo	ids	ElementIds | undefined
+A024	Signature Pad	campo	name	string | undefined
+A024	Signature Pad	campo	paths	string[] | undefined
+A024	Signature Pad	campo	readOnly	boolean | undefined
+A024	Signature Pad	campo	required	boolean | undefined
+A024	Signature Pad	campo	translations	IntlTranslations | undefined
+A024	Signature Pad	estado	data-disabled	—
+A024	Signature Pad	estado	data-part	—
+A024	Signature Pad	estado	data-required	—
+A024	Signature Pad	estado	data-scope	—
+A024	Signature Pad	evento	onDraw	—
+A024	Signature Pad	evento	onDrawEnd	—
+A025	Angle Slider	API	dragging	boolean
+A025	Angle Slider	API	setValue	—
+A025	Angle Slider	API	value	number
+A025	Angle Slider	API	valueAsDegree	string
+A025	Angle Slider	campo	aria-label	string | undefined
+A025	Angle Slider	campo	aria-labelledby	string | undefined
+A025	Angle Slider	campo	defaultValue	number | undefined
+A025	Angle Slider	campo	dir	—
+A025	Angle Slider	campo	disabled	boolean | undefined
+A025	Angle Slider	campo	getRootNode	—
+A025	Angle Slider	campo	id	string
+A025	Angle Slider	campo	ids	ElementIds | undefined
+A025	Angle Slider	campo	invalid	boolean | undefined
+A025	Angle Slider	campo	name	string | undefined
+A025	Angle Slider	campo	readOnly	boolean | undefined
+A025	Angle Slider	campo	step	number | undefined
+A025	Angle Slider	campo	value	number | undefined
+A025	Angle Slider	estado	data-disabled	—
+A025	Angle Slider	estado	data-invalid	—
+A025	Angle Slider	estado	data-part	—
+A025	Angle Slider	estado	data-readonly	—
+A025	Angle Slider	estado	data-scope	—
+A025	Angle Slider	estado	data-value	—
+A025	Angle Slider	estilo	--angle	—
+A025	Angle Slider	estilo	--marker-display-value	—
+A025	Angle Slider	estilo	--marker-value	—
+A025	Angle Slider	estilo	--value	—
+A025	Angle Slider	evento	onValueChange	—
+A025	Angle Slider	evento	onValueChangeEnd	—
+A042	Image Cropper	API	crop	Rect
+A042	Image Cropper	API	dragging	boolean
+A042	Image Cropper	API	flip	FlipState
+A042	Image Cropper	API	flipHorizontally	—
+A042	Image Cropper	API	flipVertically	—
+A042	Image Cropper	API	getCropData	—
+A042	Image Cropper	API	getCroppedImage	—
+A042	Image Cropper	API	naturalSize	Size
+A042	Image Cropper	API	offset	Point
+A042	Image Cropper	API	panning	boolean
+A042	Image Cropper	API	reset	—
+A042	Image Cropper	API	resize	—
+A042	Image Cropper	API	rotateBy	—
+A042	Image Cropper	API	rotation	number
+A042	Image Cropper	API	setCrop	—
+A042	Image Cropper	API	setFlip	—
+A042	Image Cropper	API	setRotation	—
+A042	Image Cropper	API	setZoom	—
+A042	Image Cropper	API	viewportRect	BoundingRect
+A042	Image Cropper	API	zoom	number
+A042	Image Cropper	API	zoomBy	—
+A042	Image Cropper	campo	aspectRatio	number | undefined
+A042	Image Cropper	campo	cropShape	—
+A042	Image Cropper	campo	defaultFlip	FlipState | undefined
+A042	Image Cropper	campo	defaultRotation	number | undefined
+A042	Image Cropper	campo	defaultZoom	number | undefined
+A042	Image Cropper	campo	dir	—
+A042	Image Cropper	campo	fixedCropArea	boolean | undefined
+A042	Image Cropper	campo	flip	FlipState | undefined
+A042	Image Cropper	campo	getRootNode	—
+A042	Image Cropper	campo	id	string
+A042	Image Cropper	campo	ids	ElementIds | undefined
+A042	Image Cropper	campo	initialCrop	Rect | undefined
+A042	Image Cropper	campo	maxHeight	number | undefined
+A042	Image Cropper	campo	maxWidth	number | undefined
+A042	Image Cropper	campo	maxZoom	number | undefined
+A042	Image Cropper	campo	minHeight	number | undefined
+A042	Image Cropper	campo	minWidth	number | undefined
+A042	Image Cropper	campo	minZoom	number | undefined
+A042	Image Cropper	campo	nudgeStep	number | undefined
+A042	Image Cropper	campo	nudgeStepCtrl	number | undefined
+A042	Image Cropper	campo	nudgeStepShift	number | undefined
+A042	Image Cropper	campo	rotation	number | undefined
+A042	Image Cropper	campo	translations	IntlTranslations | undefined
+A042	Image Cropper	campo	zoom	number | undefined
+A042	Image Cropper	campo	zoomSensitivity	number | undefined
+A042	Image Cropper	campo	zoomStep	number | undefined
+A042	Image Cropper	estado	data-axis	—
+A042	Image Cropper	estado	data-disabled	—
+A042	Image Cropper	estado	data-dragging	—
+A042	Image Cropper	estado	data-part	—
+A042	Image Cropper	estado	data-scope	—
+A042	Image Cropper	estilo	--crop-height	—
+A042	Image Cropper	estilo	--crop-width	—
+A042	Image Cropper	estilo	--crop-x	—
+A042	Image Cropper	estilo	--crop-y	—
+A042	Image Cropper	estilo	--image-offset-x	—
+A042	Image Cropper	estilo	--image-offset-y	—
+A042	Image Cropper	estilo	--image-rotation	—
+A042	Image Cropper	estilo	--image-zoom	—
+A042	Image Cropper	evento	onCropChange	—
+A042	Image Cropper	evento	onFlipChange	—
+A042	Image Cropper	evento	onRotationChange	—
+A042	Image Cropper	evento	onZoomChange	—
+A059	Marquee	API	contentCount	number
+A059	Marquee	API	multiplier	number
+A059	Marquee	API	orientation	—
+A059	Marquee	API	pause	VoidFunction
+A059	Marquee	API	paused	boolean
+A059	Marquee	API	restart	VoidFunction
+A059	Marquee	API	resume	VoidFunction
+A059	Marquee	API	side	Side
+A059	Marquee	API	togglePause	VoidFunction
+A059	Marquee	campo	autoFill	boolean | undefined
+A059	Marquee	campo	defaultPaused	boolean | undefined
+A059	Marquee	campo	delay	number | undefined
+A059	Marquee	campo	dir	—
+A059	Marquee	campo	getRootNode	—
+A059	Marquee	campo	id	string
+A059	Marquee	campo	ids	ElementIds | undefined
+A059	Marquee	campo	loopCount	number | undefined
+A059	Marquee	campo	pauseOnInteraction	boolean | undefined
+A059	Marquee	campo	paused	boolean | undefined
+A059	Marquee	campo	reverse	boolean | undefined
+A059	Marquee	campo	side	Side | undefined
+A059	Marquee	campo	spacing	string | undefined
+A059	Marquee	campo	speed	number | undefined
+A059	Marquee	campo	translations	IntlTranslations | undefined
+A059	Marquee	estado	data-index	—
+A059	Marquee	estado	data-orientation	—
+A059	Marquee	estado	data-part	—
+A059	Marquee	estado	data-paused	—
+A059	Marquee	estado	data-scope	—
+A059	Marquee	estado	data-side	—
+A059	Marquee	estado	data-state	—
+A059	Marquee	estilo	--marquee-delay	—
+A059	Marquee	estilo	--marquee-duration	—
+A059	Marquee	estilo	--marquee-loop-count	—
+A059	Marquee	estilo	--marquee-spacing	—
+A059	Marquee	estilo	--marquee-translate	—
+A059	Marquee	evento	onComplete	—
+A059	Marquee	evento	onLoopComplete	—
+A059	Marquee	evento	onPauseChange	—
+B002	Toggle	API	disabled	boolean
+B002	Toggle	API	getIndicatorProps	—
+B002	Toggle	API	getRootProps	—
+B002	Toggle	API	pressed	boolean
+B002	Toggle	API	setPressed	—
+B002	Toggle	campo	defaultPressed	boolean | undefined
+B002	Toggle	campo	disabled	boolean | undefined
+B002	Toggle	campo	pressed	boolean | undefined
+B002	Toggle	estado	data-disabled	—
+B002	Toggle	estado	data-part	—
+B002	Toggle	estado	data-pressed	—
+B002	Toggle	estado	data-scope	—
+B002	Toggle	estado	data-state	—
+B002	Toggle	evento	onPressedChange	—
+B003	Toggle Group	API	getItemState	—
+B003	Toggle Group	API	setValue	—
+B003	Toggle Group	API	value	string[]
+B003	Toggle Group	campo	defaultValue	string[] | undefined
+B003	Toggle Group	campo	deselectable	boolean | undefined
+B003	Toggle Group	campo	dir	—
+B003	Toggle Group	campo	disabled	boolean | undefined
+B003	Toggle Group	campo	getRootNode	—
+B003	Toggle Group	campo	id	string
+B003	Toggle Group	campo	ids	ElementIds | undefined
+B003	Toggle Group	campo	loopFocus	boolean | undefined
+B003	Toggle Group	campo	multiple	boolean | undefined
+B003	Toggle Group	campo	orientation	Orientation | undefined
+B003	Toggle Group	campo	rovingFocus	boolean | undefined
+B003	Toggle Group	campo	value	string[] | undefined
+B003	Toggle Group	estado	data-disabled	—
+B003	Toggle Group	estado	data-focus	—
+B003	Toggle Group	estado	data-orientation	—
+B003	Toggle Group	estado	data-part	—
+B003	Toggle Group	estado	data-scope	—
+B003	Toggle Group	estado	data-state	—
+B003	Toggle Group	evento	onValueChange	—
+B004	Segmented Control	API	clearValue	VoidFunction
+B004	Segmented Control	API	focus	VoidFunction
+B004	Segmented Control	API	getItemState	—
+B004	Segmented Control	API	setValue	—
+B004	Segmented Control	API	value	string | null
+B004	Segmented Control	campo	defaultValue	string | null | undefined
+B004	Segmented Control	campo	dir	—
+B004	Segmented Control	campo	disabled	boolean | undefined
+B004	Segmented Control	campo	form	string | undefined
+B004	Segmented Control	campo	getRootNode	—
+B004	Segmented Control	campo	id	string
+B004	Segmented Control	campo	ids	ElementIds | undefined
+B004	Segmented Control	campo	invalid	boolean | undefined
+B004	Segmented Control	campo	name	string | undefined
+B004	Segmented Control	campo	orientation	—
+B004	Segmented Control	campo	readOnly	boolean | undefined
+B004	Segmented Control	campo	required	boolean | undefined
+B004	Segmented Control	campo	value	string | null | undefined
+B004	Segmented Control	estado	data-active	—
+B004	Segmented Control	estado	data-disabled	—
+B004	Segmented Control	estado	data-invalid	—
+B004	Segmented Control	estado	data-orientation	—
+B004	Segmented Control	estado	data-part	—
+B004	Segmented Control	estado	data-required	—
+B004	Segmented Control	estado	data-scope	—
+B004	Segmented Control	evento	onValueChange	—
+B007	Clipboard	API	copied	boolean
+B007	Clipboard	API	copy	VoidFunction
+B007	Clipboard	API	setValue	—
+B007	Clipboard	API	value	string
+B007	Clipboard	campo	defaultValue	string | undefined
+B007	Clipboard	campo	getRootNode	—
+B007	Clipboard	campo	id	string
+B007	Clipboard	campo	ids	ElementIds | undefined
+B007	Clipboard	campo	timeout	number | undefined
+B007	Clipboard	campo	translations	IntlTranslations | undefined
+B007	Clipboard	campo	value	string | undefined
+B007	Clipboard	estado	data-copied	—
+B007	Clipboard	estado	data-part	—
+B007	Clipboard	estado	data-readonly	—
+B007	Clipboard	estado	data-scope	—
+B007	Clipboard	evento	onStatusChange	—
+B007	Clipboard	evento	onValueChange	—
+B011	Accordion	API	focusedValue	string | null
+B011	Accordion	API	getItemState	—
+B011	Accordion	API	setValue	—
+B011	Accordion	API	value	string[]
+B011	Accordion	campo	collapsible	boolean | undefined
+B011	Accordion	campo	defaultValue	string[] | undefined
+B011	Accordion	campo	dir	—
+B011	Accordion	campo	disabled	boolean | undefined
+B011	Accordion	campo	getRootNode	—
+B011	Accordion	campo	id	string
+B011	Accordion	campo	ids	ElementIds | undefined
+B011	Accordion	campo	multiple	boolean | undefined
+B011	Accordion	campo	orientation	—
+B011	Accordion	campo	value	string[] | undefined
+B011	Accordion	estado	data-disabled	—
+B011	Accordion	estado	data-focus	—
+B011	Accordion	estado	data-orientation	—
+B011	Accordion	estado	data-part	—
+B011	Accordion	estado	data-scope	—
+B011	Accordion	estado	data-state	—
+B011	Accordion	evento	onFocusChange	—
+B011	Accordion	evento	onValueChange	—
+B012	Drawer Beta	API	dragging	boolean
+B012	Drawer Beta	API	getContentSize	—
+B012	Drawer Beta	API	getOpenPercentage	—
+B012	Drawer Beta	API	getSnapPointIndex	—
+B012	Drawer Beta	API	open	boolean
+B012	Drawer Beta	API	setOpen	—
+B012	Drawer Beta	API	setSnapPoint	—
+B012	Drawer Beta	API	setTriggerValue	—
+B012	Drawer Beta	API	snapPoint	SnapPoint | null
+B012	Drawer Beta	API	snapPoints	SnapPoint[]
+B012	Drawer Beta	API	swipeDirection	SwipeDirection
+B012	Drawer Beta	API	triggerValue	string | null
+B012	Drawer Beta	campo	closeOnEscape	boolean | undefined
+B012	Drawer Beta	campo	closeOnInteractOutside	boolean | undefined
+B012	Drawer Beta	campo	closeThreshold	number | undefined
+B012	Drawer Beta	campo	defaultOpen	boolean | undefined
+B012	Drawer Beta	campo	defaultSnapPoint	SnapPoint | null | undefined
+B012	Drawer Beta	campo	defaultTriggerValue	string | null | undefined
+B012	Drawer Beta	campo	dir	—
+B012	Drawer Beta	campo	finalFocusEl	—
+B012	Drawer Beta	campo	getRootNode	—
+B012	Drawer Beta	campo	id	string
+B012	Drawer Beta	campo	ids	ElementIds | undefined
+B012	Drawer Beta	campo	initialFocusEl	—
+B012	Drawer Beta	campo	modal	boolean | undefined
+B012	Drawer Beta	campo	open	boolean | undefined
+B012	Drawer Beta	campo	preventDragOnScroll	boolean | undefined
+B012	Drawer Beta	campo	preventScroll	boolean | undefined
+B012	Drawer Beta	campo	restoreFocus	boolean | undefined
+B012	Drawer Beta	campo	role	—
+B012	Drawer Beta	campo	snapPoint	SnapPoint | null | undefined
+B012	Drawer Beta	campo	snapPoints	SnapPoint[] | undefined
+B012	Drawer Beta	campo	snapToSequentialPoints	boolean | undefined
+B012	Drawer Beta	campo	stack	DrawerStack | undefined
+B012	Drawer Beta	campo	swipeDirection	SwipeDirection | undefined
+B012	Drawer Beta	campo	swipeVelocityThreshold	number | undefined
+B012	Drawer Beta	campo	trapFocus	boolean | undefined
+B012	Drawer Beta	campo	triggerValue	string | null | undefined
+B012	Drawer Beta	estado	data-current	—
+B012	Drawer Beta	estado	data-disabled	—
+B012	Drawer Beta	estado	data-dragging	—
+B012	Drawer Beta	estado	data-expanded	—
+B012	Drawer Beta	estado	data-part	—
+B012	Drawer Beta	estado	data-scope	—
+B012	Drawer Beta	estado	data-state	—
+B012	Drawer Beta	estado	data-value	—
+B012	Drawer Beta	estilo	--drawer-frontmost-height	—
+B012	Drawer Beta	estilo	--drawer-height	—
+B012	Drawer Beta	estilo	--drawer-snap-point-offset-x	—
+B012	Drawer Beta	estilo	--drawer-snap-point-offset-y	—
+B012	Drawer Beta	estilo	--drawer-swipe-movement-x	—
+B012	Drawer Beta	estilo	--drawer-swipe-movement-y	—
+B012	Drawer Beta	estilo	--drawer-swipe-progress	—
+B012	Drawer Beta	estilo	--drawer-swipe-strength	—
+B012	Drawer Beta	estilo	--drawer-translate	—
+B012	Drawer Beta	estilo	--drawer-translate-x	—
+B012	Drawer Beta	estilo	--drawer-translate-y	—
+B012	Drawer Beta	estilo	--layer-index	—
+B012	Drawer Beta	estilo	--nested-drawers	—
+B012	Drawer Beta	estilo	--nested-layer-count	—
+B012	Drawer Beta	evento	onOpenChange	—
+B012	Drawer Beta	evento	onSnapPointChange	—
+B012	Drawer Beta	evento	onTriggerValueChange	—
+B013	Popover	API	open	boolean
+B013	Popover	API	portalled	boolean
+B013	Popover	API	reposition	—
+B013	Popover	API	setOpen	—
+B013	Popover	API	setTriggerValue	—
+B013	Popover	API	triggerValue	string | null
+B013	Popover	campo	autoFocus	boolean | undefined
+B013	Popover	campo	closeOnEscape	boolean | undefined
+B013	Popover	campo	closeOnInteractOutside	boolean | undefined
+B013	Popover	campo	defaultOpen	boolean | undefined
+B013	Popover	campo	defaultTriggerValue	string | null | undefined
+B013	Popover	campo	dir	—
+B013	Popover	campo	finalFocusEl	—
+B013	Popover	campo	getRootNode	—
+B013	Popover	campo	id	string
+B013	Popover	campo	ids	ElementIds | undefined
+B013	Popover	campo	initialFocusEl	—
+B013	Popover	campo	modal	boolean | undefined
+B013	Popover	campo	open	boolean | undefined
+B013	Popover	campo	portalled	boolean | undefined
+B013	Popover	campo	positioning	PositioningOptions | undefined
+B013	Popover	campo	restoreFocus	boolean | undefined
+B013	Popover	campo	translations	IntlTranslations | undefined
+B013	Popover	campo	triggerValue	string | null | undefined
+B013	Popover	estado	data-current	—
+B013	Popover	estado	data-expanded	—
+B013	Popover	estado	data-has-nested	—
+B013	Popover	estado	data-nested	—
+B013	Popover	estado	data-part	—
+B013	Popover	estado	data-placement	—
+B013	Popover	estado	data-scope	—
+B013	Popover	estado	data-side	—
+B013	Popover	estado	data-state	—
+B013	Popover	estado	data-value	—
+B013	Popover	estilo	--arrow-background	—
+B013	Popover	estilo	--arrow-offset	—
+B013	Popover	estilo	--arrow-size	—
+B013	Popover	estilo	--arrow-size-half	—
+B013	Popover	estilo	--available-height	—
+B013	Popover	estilo	--available-width	—
+B013	Popover	estilo	--layer-index	—
+B013	Popover	estilo	--nested-layer-count	—
+B013	Popover	estilo	--reference-height	—
+B013	Popover	estilo	--reference-width	—
+B013	Popover	estilo	--transform-origin	—
+B013	Popover	estilo	--x	—
+B013	Popover	estilo	--y	—
+B013	Popover	estilo	--z-index	—
+B013	Popover	evento	onOpenChange	—
+B013	Popover	evento	onTriggerValueChange	—
+B016	Steps	API	count	number
+B016	Steps	API	getItemState	—
+B016	Steps	API	goToNextStep	VoidFunction
+B016	Steps	API	goToPrevStep	VoidFunction
+B016	Steps	API	hasNextStep	boolean
+B016	Steps	API	hasPrevStep	boolean
+B016	Steps	API	isCompleted	boolean
+B016	Steps	API	isStepSkippable	—
+B016	Steps	API	isStepValid	—
+B016	Steps	API	percent	number
+B016	Steps	API	resetStep	VoidFunction
+B016	Steps	API	setStep	—
+B016	Steps	API	value	number
+B016	Steps	campo	count	number | undefined
+B016	Steps	campo	defaultStep	number | undefined
+B016	Steps	campo	dir	—
+B016	Steps	campo	getRootNode	—
+B016	Steps	campo	id	string
+B016	Steps	campo	ids	ElementIds | undefined
+B016	Steps	campo	isStepSkippable	—
+B016	Steps	campo	isStepValid	—
+B016	Steps	campo	linear	boolean | undefined
+B016	Steps	campo	orientation	—
+B016	Steps	campo	step	number | undefined
+B016	Steps	estado	data-complete	—
+B016	Steps	estado	data-current	—
+B016	Steps	estado	data-orientation	—
+B016	Steps	estado	data-part	—
+B016	Steps	estado	data-scope	—
+B016	Steps	estado	data-state	—
+B016	Steps	estilo	--percent	—
+B016	Steps	evento	onStepChange	—
+B016	Steps	evento	onStepComplete	VoidFunction | undefined
+B016	Steps	evento	onStepInvalid	—
+B018	Listbox	API	clearHighlightedValue	VoidFunction
+B018	Listbox	API	clearValue	—
+B018	Listbox	API	collection	—
+B018	Listbox	API	disabled	boolean
+B018	Listbox	API	empty	boolean
+B018	Listbox	API	getItemState	—
+B018	Listbox	API	hasSelectedItems	boolean
+B018	Listbox	API	highlightFirst	VoidFunction
+B018	Listbox	API	highlightLast	VoidFunction
+B018	Listbox	API	highlightNext	VoidFunction
+B018	Listbox	API	highlightPrevious	VoidFunction
+B018	Listbox	API	highlightValue	—
+B018	Listbox	API	highlightedItem	V | null
+B018	Listbox	API	highlightedValue	string | null
+B018	Listbox	API	selectAll	VoidFunction
+B018	Listbox	API	selectValue	—
+B018	Listbox	API	selectedItems	V[]
+B018	Listbox	API	setValue	—
+B018	Listbox	API	value	string[]
+B018	Listbox	API	valueAsString	string
+B018	Listbox	campo	collection	—
+B018	Listbox	campo	defaultHighlightedValue	string | null | undefined
+B018	Listbox	campo	defaultValue	string[] | undefined
+B018	Listbox	campo	deselectable	boolean | undefined
+B018	Listbox	campo	dir	—
+B018	Listbox	campo	disabled	boolean | undefined
+B018	Listbox	campo	disallowSelectAll	boolean | undefined
+B018	Listbox	campo	getRootNode	—
+B018	Listbox	campo	highlightedValue	string | null | undefined
+B018	Listbox	campo	id	string
+B018	Listbox	campo	ids	ElementIds | undefined
+B018	Listbox	campo	loopFocus	boolean | undefined
+B018	Listbox	campo	orientation	—
+B018	Listbox	campo	scrollToIndexFn	—
+B018	Listbox	campo	selectOnHighlight	boolean | undefined
+B018	Listbox	campo	selectionMode	SelectionMode | undefined
+B018	Listbox	campo	typeahead	boolean | undefined
+B018	Listbox	campo	value	string[] | undefined
+B018	Listbox	estado	data-activedescendant	—
+B018	Listbox	estado	data-disabled	—
+B018	Listbox	estado	data-empty	—
+B018	Listbox	estado	data-highlighted	—
+B018	Listbox	estado	data-orientation	—
+B018	Listbox	estado	data-part	—
+B018	Listbox	estado	data-scope	—
+B018	Listbox	estado	data-selected	—
+B018	Listbox	estado	data-state	—
+B018	Listbox	estado	data-value	—
+B018	Listbox	estilo	--column-count	—
+B018	Listbox	evento	onHighlightChange	—
+B018	Listbox	evento	onSelect	—
+B018	Listbox	evento	onValueChange	—
+B022	Tags Input	API	addValue	—
+B022	Tags Input	API	atMax	boolean
+B022	Tags Input	API	clearInputValue	VoidFunction
+B022	Tags Input	API	clearValue	—
+B022	Tags Input	API	count	number
+B022	Tags Input	API	empty	boolean
+B022	Tags Input	API	focus	VoidFunction
+B022	Tags Input	API	getItemState	—
+B022	Tags Input	API	inputValue	string
+B022	Tags Input	API	setInputValue	—
+B022	Tags Input	API	setValue	—
+B022	Tags Input	API	setValueAtIndex	—
+B022	Tags Input	API	value	string[]
+B022	Tags Input	API	valueAsString	string
+B022	Tags Input	campo	addOnPaste	boolean | undefined
+B022	Tags Input	campo	allowDuplicates	boolean | undefined
+B022	Tags Input	campo	allowOverflow	boolean | undefined
+B022	Tags Input	campo	autoFocus	boolean | undefined
+B022	Tags Input	campo	blurBehavior	—
+B022	Tags Input	campo	defaultInputValue	string | undefined
+B022	Tags Input	campo	defaultValue	string[] | undefined
+B022	Tags Input	campo	delimiter	string | RegExp | undefined
+B022	Tags Input	campo	dir	—
+B022	Tags Input	campo	disabled	boolean | undefined
+B022	Tags Input	campo	editable	boolean | undefined
+B022	Tags Input	campo	form	string | undefined
+B022	Tags Input	campo	getRootNode	—
+B022	Tags Input	campo	id	string
+B022	Tags Input	campo	ids	ElementIds | undefined
+B022	Tags Input	campo	inputValue	string | undefined
+B022	Tags Input	campo	invalid	boolean | undefined
+B022	Tags Input	campo	max	number | undefined
+B022	Tags Input	campo	maxLength	number | undefined
+B022	Tags Input	campo	name	string | undefined
+B022	Tags Input	campo	placeholder	string | undefined
+B022	Tags Input	campo	readOnly	boolean | undefined
+B022	Tags Input	campo	required	boolean | undefined
+B022	Tags Input	campo	sanitizeValue	—
+B022	Tags Input	campo	translations	IntlTranslations | undefined
+B022	Tags Input	campo	validate	—
+B022	Tags Input	campo	value	string[] | undefined
+B022	Tags Input	estado	data-disabled	—
+B022	Tags Input	estado	data-empty	—
+B022	Tags Input	estado	data-focus	—
+B022	Tags Input	estado	data-highlighted	—
+B022	Tags Input	estado	data-invalid	—
+B022	Tags Input	estado	data-part	—
+B022	Tags Input	estado	data-readonly	—
+B022	Tags Input	estado	data-required	—
+B022	Tags Input	estado	data-scope	—
+B022	Tags Input	estado	data-value	—
+B022	Tags Input	evento	onFocusOutside	—
+B022	Tags Input	evento	onHighlightChange	—
+B022	Tags Input	evento	onInputValueChange	—
+B022	Tags Input	evento	onInteractOutside	—
+B022	Tags Input	evento	onPointerDownOutside	—
+B022	Tags Input	evento	onValueChange	—
+B022	Tags Input	evento	onValueInvalid	—
+B027	Pin Input	API	clearValue	VoidFunction
+B027	Pin Input	API	complete	boolean
+B027	Pin Input	API	count	number
+B027	Pin Input	API	focus	VoidFunction
+B027	Pin Input	API	items	number[]
+B027	Pin Input	API	setValue	—
+B027	Pin Input	API	setValueAtIndex	—
+B027	Pin Input	API	value	string[]
+B027	Pin Input	API	valueAsString	string
+B027	Pin Input	campo	autoFocus	boolean | undefined
+B027	Pin Input	campo	autoSubmit	boolean | undefined
+B027	Pin Input	campo	blurOnComplete	boolean | undefined
+B027	Pin Input	campo	count	number | undefined
+B027	Pin Input	campo	defaultValue	string[] | undefined
+B027	Pin Input	campo	dir	—
+B027	Pin Input	campo	disabled	boolean | undefined
+B027	Pin Input	campo	form	string | undefined
+B027	Pin Input	campo	getRootNode	—
+B027	Pin Input	campo	id	string
+B027	Pin Input	campo	ids	ElementIds | undefined
+B027	Pin Input	campo	invalid	boolean | undefined
+B027	Pin Input	campo	mask	boolean | undefined
+B027	Pin Input	campo	name	string | undefined
+B027	Pin Input	campo	otp	boolean | undefined
+B027	Pin Input	campo	pattern	string | undefined
+B027	Pin Input	campo	placeholder	string | undefined
+B027	Pin Input	campo	readOnly	boolean | undefined
+B027	Pin Input	campo	required	boolean | undefined
+B027	Pin Input	campo	sanitizeValue	—
+B027	Pin Input	campo	selectOnFocus	boolean | undefined
+B027	Pin Input	campo	translations	IntlTranslations | undefined
+B027	Pin Input	campo	type	—
+B027	Pin Input	campo	value	string[] | undefined
+B027	Pin Input	estado	data-complete	—
+B027	Pin Input	estado	data-disabled	—
+B027	Pin Input	estado	data-index	—
+B027	Pin Input	estado	data-invalid	—
+B027	Pin Input	estado	data-part	—
+B027	Pin Input	estado	data-readonly	—
+B027	Pin Input	estado	data-required	—
+B027	Pin Input	estado	data-scope	—
+B027	Pin Input	evento	onValueChange	—
+B027	Pin Input	evento	onValueComplete	—
+B027	Pin Input	evento	onValueInvalid	—
+B031	Slider	API	decrement	—
+B031	Slider	API	dragging	boolean
+B031	Slider	API	focus	VoidFunction
+B031	Slider	API	focused	boolean
+B031	Slider	API	getPercentValue	—
+B031	Slider	API	getThumbMax	—
+B031	Slider	API	getThumbMin	—
+B031	Slider	API	getThumbPercent	—
+B031	Slider	API	getThumbValue	—
+B031	Slider	API	getValuePercent	—
+B031	Slider	API	increment	—
+B031	Slider	API	setThumbPercent	—
+B031	Slider	API	setThumbValue	—
+B031	Slider	API	setValue	—
+B031	Slider	API	value	number[]
+B031	Slider	campo	aria-label	string[] | undefined
+B031	Slider	campo	aria-labelledby	string[] | undefined
+B031	Slider	campo	defaultValue	number[] | undefined
+B031	Slider	campo	dir	—
+B031	Slider	campo	disabled	boolean | undefined
+B031	Slider	campo	form	string | undefined
+B031	Slider	campo	getAriaValueText	—
+B031	Slider	campo	getRootNode	—
+B031	Slider	campo	id	string
+B031	Slider	campo	ids	ElementIds | undefined
+B031	Slider	campo	invalid	boolean | undefined
+B031	Slider	campo	largeStep	number | undefined
+B031	Slider	campo	max	number | undefined
+B031	Slider	campo	min	number | undefined
+B031	Slider	campo	minStepsBetweenThumbs	number | undefined
+B031	Slider	campo	name	string | undefined
+B031	Slider	campo	orientation	—
+B031	Slider	campo	origin	—
+B031	Slider	campo	readOnly	boolean | undefined
+B031	Slider	campo	step	number | undefined
+B031	Slider	campo	thumbAlignment	—
+B031	Slider	campo	thumbCollisionBehavior	—
+B031	Slider	campo	thumbSize	—
+B031	Slider	campo	value	number[] | undefined
+B031	Slider	estado	data-disabled	—
+B031	Slider	estado	data-dragging	—
+B031	Slider	estado	data-focus	—
+B031	Slider	estado	data-index	—
+B031	Slider	estado	data-invalid	—
+B031	Slider	estado	data-orientation	—
+B031	Slider	estado	data-part	—
+B031	Slider	estado	data-scope	—
+B031	Slider	estado	data-state	—
+B031	Slider	estado	data-value	—
+B031	Slider	estilo	--slider-range-end	—
+B031	Slider	estilo	--slider-range-start	—
+B031	Slider	estilo	--slider-thumb-height	—
+B031	Slider	estilo	--slider-thumb-transform	—
+B031	Slider	estilo	--slider-thumb-width	—
+B031	Slider	estilo	--translate-x	—
+B031	Slider	estilo	--translate-y	—
+B031	Slider	evento	onFocusChange	—
+B031	Slider	evento	onValueChange	—
+B031	Slider	evento	onValueChangeEnd	—
+B032	Slider (Range)	API	decrement	—
+B032	Slider (Range)	API	dragging	boolean
+B032	Slider (Range)	API	focus	VoidFunction
+B032	Slider (Range)	API	focused	boolean
+B032	Slider (Range)	API	getPercentValue	—
+B032	Slider (Range)	API	getThumbMax	—
+B032	Slider (Range)	API	getThumbMin	—
+B032	Slider (Range)	API	getThumbPercent	—
+B032	Slider (Range)	API	getThumbValue	—
+B032	Slider (Range)	API	getValuePercent	—
+B032	Slider (Range)	API	increment	—
+B032	Slider (Range)	API	setThumbPercent	—
+B032	Slider (Range)	API	setThumbValue	—
+B032	Slider (Range)	API	setValue	—
+B032	Slider (Range)	API	value	number[]
+B032	Slider (Range)	campo	aria-label	string[] | undefined
+B032	Slider (Range)	campo	aria-labelledby	string[] | undefined
+B032	Slider (Range)	campo	defaultValue	number[] | undefined
+B032	Slider (Range)	campo	dir	—
+B032	Slider (Range)	campo	disabled	boolean | undefined
+B032	Slider (Range)	campo	form	string | undefined
+B032	Slider (Range)	campo	getAriaValueText	—
+B032	Slider (Range)	campo	getRootNode	—
+B032	Slider (Range)	campo	id	string
+B032	Slider (Range)	campo	ids	ElementIds | undefined
+B032	Slider (Range)	campo	invalid	boolean | undefined
+B032	Slider (Range)	campo	largeStep	number | undefined
+B032	Slider (Range)	campo	max	number | undefined
+B032	Slider (Range)	campo	min	number | undefined
+B032	Slider (Range)	campo	minStepsBetweenThumbs	number | undefined
+B032	Slider (Range)	campo	name	string | undefined
+B032	Slider (Range)	campo	orientation	—
+B032	Slider (Range)	campo	origin	—
+B032	Slider (Range)	campo	readOnly	boolean | undefined
+B032	Slider (Range)	campo	step	number | undefined
+B032	Slider (Range)	campo	thumbAlignment	—
+B032	Slider (Range)	campo	thumbCollisionBehavior	—
+B032	Slider (Range)	campo	thumbSize	—
+B032	Slider (Range)	campo	value	number[] | undefined
+B032	Slider (Range)	estado	data-disabled	—
+B032	Slider (Range)	estado	data-dragging	—
+B032	Slider (Range)	estado	data-focus	—
+B032	Slider (Range)	estado	data-index	—
+B032	Slider (Range)	estado	data-invalid	—
+B032	Slider (Range)	estado	data-orientation	—
+B032	Slider (Range)	estado	data-part	—
+B032	Slider (Range)	estado	data-scope	—
+B032	Slider (Range)	estado	data-state	—
+B032	Slider (Range)	estado	data-value	—
+B032	Slider (Range)	evento	onFocusChange	—
+B032	Slider (Range)	evento	onValueChange	—
+B032	Slider (Range)	evento	onValueChangeEnd	—
+B033	Rating Group	API	clearValue	VoidFunction
+B033	Rating Group	API	count	number
+B033	Rating Group	API	getItemState	—
+B033	Rating Group	API	hoveredValue	number
+B033	Rating Group	API	hovering	boolean
+B033	Rating Group	API	items	number[]
+B033	Rating Group	API	setValue	—
+B033	Rating Group	API	value	number
+B033	Rating Group	campo	allowHalf	boolean | undefined
+B033	Rating Group	campo	autoFocus	boolean | undefined
+B033	Rating Group	campo	count	number | undefined
+B033	Rating Group	campo	defaultValue	number | undefined
+B033	Rating Group	campo	dir	—
+B033	Rating Group	campo	disabled	boolean | undefined
+B033	Rating Group	campo	form	string | undefined
+B033	Rating Group	campo	getRootNode	—
+B033	Rating Group	campo	id	string
+B033	Rating Group	campo	ids	ElementIds | undefined
+B033	Rating Group	campo	name	string | undefined
+B033	Rating Group	campo	readOnly	boolean | undefined
+B033	Rating Group	campo	required	boolean | undefined
+B033	Rating Group	campo	translations	IntlTranslations | undefined
+B033	Rating Group	campo	value	number | undefined
+B033	Rating Group	estado	data-checked	—
+B033	Rating Group	estado	data-disabled	—
+B033	Rating Group	estado	data-highlighted	—
+B033	Rating Group	estado	data-part	—
+B033	Rating Group	estado	data-readonly	—
+B033	Rating Group	estado	data-required	—
+B033	Rating Group	estado	data-scope	—
+B033	Rating Group	evento	onHoverChange	—
+B033	Rating Group	evento	onValueChange	—
+B034	ColorPicker	API	alpha	number
+B034	ColorPicker	API	dragging	boolean
+B034	ColorPicker	API	format	ColorFormat
+B034	ColorPicker	API	getChannelValue	—
+B034	ColorPicker	API	getChannelValueText	—
+B034	ColorPicker	API	inline	boolean
+B034	ColorPicker	API	open	boolean
+B034	ColorPicker	API	setAlpha	—
+B034	ColorPicker	API	setChannelValue	—
+B034	ColorPicker	API	setFormat	—
+B034	ColorPicker	API	setOpen	—
+B034	ColorPicker	API	setValue	—
+B034	ColorPicker	API	value	Color
+B034	ColorPicker	API	valueAsString	string
+B034	ColorPicker	campo	closeOnSelect	boolean | undefined
+B034	ColorPicker	campo	defaultFormat	ColorFormat | undefined
+B034	ColorPicker	campo	defaultOpen	boolean | undefined
+B034	ColorPicker	campo	defaultValue	Color | undefined
+B034	ColorPicker	campo	dir	—
+B034	ColorPicker	campo	disabled	boolean | undefined
+B034	ColorPicker	campo	format	ColorFormat | undefined
+B034	ColorPicker	campo	getRootNode	—
+B034	ColorPicker	campo	id	string
+B034	ColorPicker	campo	ids	ElementIds | undefined
+B034	ColorPicker	campo	initialFocusEl	—
+B034	ColorPicker	campo	inline	boolean | undefined
+B034	ColorPicker	campo	invalid	boolean | undefined
+B034	ColorPicker	campo	name	string | undefined
+B034	ColorPicker	campo	open	boolean | undefined
+B034	ColorPicker	campo	openAutoFocus	boolean | undefined
+B034	ColorPicker	campo	positioning	PositioningOptions | undefined
+B034	ColorPicker	campo	readOnly	boolean | undefined
+B034	ColorPicker	campo	required	boolean | undefined
+B034	ColorPicker	campo	value	Color | undefined
+B034	ColorPicker	estado	data-channel	—
+B034	ColorPicker	estado	data-disabled	—
+B034	ColorPicker	estado	data-focus	—
+B034	ColorPicker	estado	data-has-nested	—
+B034	ColorPicker	estado	data-invalid	—
+B034	ColorPicker	estado	data-nested	—
+B034	ColorPicker	estado	data-orientation	—
+B034	ColorPicker	estado	data-part	—
+B034	ColorPicker	estado	data-placement	—
+B034	ColorPicker	estado	data-readonly	—
+B034	ColorPicker	estado	data-required	—
+B034	ColorPicker	estado	data-scope	—
+B034	ColorPicker	estado	data-side	—
+B034	ColorPicker	estado	data-state	—
+B034	ColorPicker	estado	data-value	—
+B034	ColorPicker	estilo	--arrow-background	—
+B034	ColorPicker	estilo	--arrow-offset	—
+B034	ColorPicker	estilo	--arrow-size	—
+B034	ColorPicker	estilo	--arrow-size-half	—
+B034	ColorPicker	estilo	--available-height	—
+B034	ColorPicker	estilo	--available-width	—
+B034	ColorPicker	estilo	--color	—
+B034	ColorPicker	estilo	--layer-index	—
+B034	ColorPicker	estilo	--nested-layer-count	—
+B034	ColorPicker	estilo	--reference-height	—
+B034	ColorPicker	estilo	--reference-width	—
+B034	ColorPicker	estilo	--size	—
+B034	ColorPicker	estilo	--transform-origin	—
+B034	ColorPicker	estilo	--value	—
+B034	ColorPicker	estilo	--x	—
+B034	ColorPicker	estilo	--y	—
+B034	ColorPicker	estilo	--z-index	—
+B034	ColorPicker	evento	onFocusOutside	—
+B034	ColorPicker	evento	onFormatChange	—
+B034	ColorPicker	evento	onInteractOutside	—
+B034	ColorPicker	evento	onOpenChange	—
+B034	ColorPicker	evento	onPointerDownOutside	—
+B034	ColorPicker	evento	onValueChange	—
+B034	ColorPicker	evento	onValueChangeEnd	—
+B037	File Upload	API	acceptedFiles	File[]
+B037	File Upload	API	clearFiles	VoidFunction
+B037	File Upload	API	clearRejectedFiles	VoidFunction
+B037	File Upload	API	createFileUrl	—
+B037	File Upload	API	deleteFile	—
+B037	File Upload	API	disabled	boolean
+B037	File Upload	API	dragging	boolean
+B037	File Upload	API	focused	boolean
+B037	File Upload	API	getFileSize	—
+B037	File Upload	API	maxFilesReached	boolean
+B037	File Upload	API	openFilePicker	VoidFunction
+B037	File Upload	API	readOnly	boolean
+B037	File Upload	API	rejectedFiles	FileRejection[]
+B037	File Upload	API	remainingFiles	number
+B037	File Upload	API	setClipboardFiles	—
+B037	File Upload	API	setFiles	—
+B037	File Upload	API	transforming	boolean
+B037	File Upload	campo	accept	—
+B037	File Upload	campo	acceptedFiles	File[] | undefined
+B037	File Upload	campo	allowDrop	boolean | undefined
+B037	File Upload	campo	capture	—
+B037	File Upload	campo	defaultAcceptedFiles	File[] | undefined
+B037	File Upload	campo	dir	—
+B037	File Upload	campo	directory	boolean | undefined
+B037	File Upload	campo	disabled	boolean | undefined
+B037	File Upload	campo	getRootNode	—
+B037	File Upload	campo	id	string
+B037	File Upload	campo	ids	ElementIds | undefined
+B037	File Upload	campo	invalid	boolean | undefined
+B037	File Upload	campo	locale	string | undefined
+B037	File Upload	campo	maxFileSize	number | undefined
+B037	File Upload	campo	maxFiles	number | undefined
+B037	File Upload	campo	minFileSize	number | undefined
+B037	File Upload	campo	name	string | undefined
+B037	File Upload	campo	preventDocumentDrop	boolean | undefined
+B037	File Upload	campo	readOnly	boolean | undefined
+B037	File Upload	campo	required	boolean | undefined
+B037	File Upload	campo	transformFiles	—
+B037	File Upload	campo	translations	IntlTranslations | undefined
+B037	File Upload	campo	validate	—
+B037	File Upload	estado	data-disabled	—
+B037	File Upload	estado	data-dragging	—
+B037	File Upload	estado	data-invalid	—
+B037	File Upload	estado	data-part	—
+B037	File Upload	estado	data-readonly	—
+B037	File Upload	estado	data-required	—
+B037	File Upload	estado	data-scope	—
+B037	File Upload	estado	data-type	—
+B037	File Upload	evento	onFileAccept	—
+B037	File Upload	evento	onFileChange	—
+B037	File Upload	evento	onFileReject	—
+B043	Tree View	API	cancelRenaming	—
+B043	Tree View	API	checkedValue	string[]
+B043	Tree View	API	clearChecked	VoidFunction
+B043	Tree View	API	collapse	—
+B043	Tree View	API	collection	—
+B043	Tree View	API	deselect	—
+B043	Tree View	API	expand	—
+B043	Tree View	API	expandParent	—
+B043	Tree View	API	expandedValue	string[]
+B043	Tree View	API	focus	—
+B043	Tree View	API	getCheckedMap	—
+B043	Tree View	API	getVisibleNodes	—
+B043	Tree View	API	select	—
+B043	Tree View	API	selectParent	—
+B043	Tree View	API	selectedValue	string[]
+B043	Tree View	API	setChecked	—
+B043	Tree View	API	setExpandedValue	—
+B043	Tree View	API	setSelectedValue	—
+B043	Tree View	API	startRenaming	—
+B043	Tree View	API	submitRenaming	—
+B043	Tree View	API	toggleChecked	—
+B043	Tree View	campo	canRename	—
+B043	Tree View	campo	checkedValue	string[] | undefined
+B043	Tree View	campo	collection	—
+B043	Tree View	campo	defaultCheckedValue	string[] | undefined
+B043	Tree View	campo	defaultExpandedValue	string[] | undefined
+B043	Tree View	campo	defaultFocusedValue	string | null | undefined
+B043	Tree View	campo	defaultSelectedValue	string[] | undefined
+B043	Tree View	campo	dir	—
+B043	Tree View	campo	expandOnClick	boolean | undefined
+B043	Tree View	campo	expandedValue	string[] | undefined
+B043	Tree View	campo	focusedValue	string | null | undefined
+B043	Tree View	campo	getRootNode	—
+B043	Tree View	campo	id	string
+B043	Tree View	campo	ids	ElementIds | undefined
+B043	Tree View	campo	loadChildren	—
+B043	Tree View	campo	scrollToIndexFn	—
+B043	Tree View	campo	selectedValue	string[] | undefined
+B043	Tree View	campo	selectionMode	—
+B043	Tree View	campo	translations	IntlTranslations | undefined
+B043	Tree View	campo	typeahead	boolean | undefined
+B043	Tree View	estado	data-checked	—
+B043	Tree View	estado	data-depth	—
+B043	Tree View	estado	data-disabled	—
+B043	Tree View	estado	data-focus	—
+B043	Tree View	estado	data-loading	—
+B043	Tree View	estado	data-part	—
+B043	Tree View	estado	data-path	—
+B043	Tree View	estado	data-scope	—
+B043	Tree View	estado	data-selected	—
+B043	Tree View	estado	data-state	—
+B043	Tree View	estado	data-value	—
+B043	Tree View	estilo	--depth	—
+B043	Tree View	evento	onBeforeRename	—
+B043	Tree View	evento	onCheckedChange	—
+B043	Tree View	evento	onExpandedChange	—
+B043	Tree View	evento	onFocusChange	—
+B043	Tree View	evento	onLoadChildrenComplete	—
+B043	Tree View	evento	onLoadChildrenError	—
+B043	Tree View	evento	onRenameComplete	—
+B043	Tree View	evento	onRenameStart	—
+B043	Tree View	evento	onSelectionChange	—
+B044	Scroll Area	API	getScrollProgress	—
+B044	Scroll Area	API	getScrollbarState	—
+B044	Scroll Area	API	hasOverflowX	boolean
+B044	Scroll Area	API	hasOverflowY	boolean
+B044	Scroll Area	API	isAtBottom	boolean
+B044	Scroll Area	API	isAtLeft	boolean
+B044	Scroll Area	API	isAtRight	boolean
+B044	Scroll Area	API	isAtTop	boolean
+B044	Scroll Area	API	scrollTo	—
+B044	Scroll Area	API	scrollToEdge	—
+B044	Scroll Area	campo	dir	—
+B044	Scroll Area	campo	getRootNode	—
+B044	Scroll Area	campo	id	string
+B044	Scroll Area	campo	ids	ElementIds | undefined
+B044	Scroll Area	estado	data-at-bottom	—
+B044	Scroll Area	estado	data-at-left	—
+B044	Scroll Area	estado	data-at-right	—
+B044	Scroll Area	estado	data-at-top	—
+B044	Scroll Area	estado	data-dragging	—
+B044	Scroll Area	estado	data-hover	—
+B044	Scroll Area	estado	data-orientation	—
+B044	Scroll Area	estado	data-overflow-x	—
+B044	Scroll Area	estado	data-overflow-y	—
+B044	Scroll Area	estado	data-part	—
+B044	Scroll Area	estado	data-scope	—
+B044	Scroll Area	estado	data-scrolling	—
+B044	Scroll Area	estado	data-state	—
+B044	Scroll Area	estilo	--corner-height	—
+B044	Scroll Area	estilo	--corner-width	—
+B044	Scroll Area	estilo	--scroll-area-overflow-x-end	—
+B044	Scroll Area	estilo	--scroll-area-overflow-x-start	—
+B044	Scroll Area	estilo	--scroll-area-overflow-y-end	—
+B044	Scroll Area	estilo	--scroll-area-overflow-y-start	—
+B044	Scroll Area	estilo	--thumb-height	—
+B044	Scroll Area	estilo	--thumb-width	—
+B045	Carousel	API	canScrollNext	boolean
+B045	Carousel	API	canScrollPrev	boolean
+B045	Carousel	API	getProgress	—
+B045	Carousel	API	getProgressText	—
+B045	Carousel	API	isDragging	boolean
+B045	Carousel	API	isInView	—
+B045	Carousel	API	isPlaying	boolean
+B045	Carousel	API	page	number
+B045	Carousel	API	pageSnapPoints	number[]
+B045	Carousel	API	pause	VoidFunction
+B045	Carousel	API	play	VoidFunction
+B045	Carousel	API	refresh	VoidFunction
+B045	Carousel	API	scrollNext	—
+B045	Carousel	API	scrollPrev	—
+B045	Carousel	API	scrollTo	—
+B045	Carousel	API	scrollToIndex	—
+B045	Carousel	campo	allowMouseDrag	boolean | undefined
+B045	Carousel	campo	autoSize	boolean | undefined
+B045	Carousel	campo	autoplay	—
+B045	Carousel	campo	defaultPage	number | undefined
+B045	Carousel	campo	dir	—
+B045	Carousel	campo	getRootNode	—
+B045	Carousel	campo	id	string
+B045	Carousel	campo	ids	ElementIds | undefined
+B045	Carousel	campo	inViewThreshold	number | number[] | undefined
+B045	Carousel	campo	loop	boolean | undefined
+B045	Carousel	campo	orientation	—
+B045	Carousel	campo	padding	string | undefined
+B045	Carousel	campo	page	number | undefined
+B045	Carousel	campo	slideCount	number
+B045	Carousel	campo	slidesPerMove	—
+B045	Carousel	campo	slidesPerPage	number | undefined
+B045	Carousel	campo	snapType	—
+B045	Carousel	campo	spacing	string | undefined
+B045	Carousel	campo	translations	IntlTranslations | undefined
+B045	Carousel	estado	data-current	—
+B045	Carousel	estado	data-dragging	—
+B045	Carousel	estado	data-index	—
+B045	Carousel	estado	data-inview	—
+B045	Carousel	estado	data-orientation	—
+B045	Carousel	estado	data-part	—
+B045	Carousel	estado	data-pressed	—
+B045	Carousel	estado	data-readonly	—
+B045	Carousel	estado	data-scope	—
+B045	Carousel	estilo	--slide-item-size	—
+B045	Carousel	estilo	--slide-spacing	—
+B045	Carousel	estilo	--slides-per-page	—
+B045	Carousel	evento	onAutoplayStatusChange	—
+B045	Carousel	evento	onDragStatusChange	—
+B045	Carousel	evento	onPageChange	—
+B058	Timer	API	formattedTime	—
+B058	Timer	API	pause	VoidFunction
+B058	Timer	API	paused	boolean
+B058	Timer	API	progressPercent	number
+B058	Timer	API	reset	VoidFunction
+B058	Timer	API	restart	VoidFunction
+B058	Timer	API	resume	VoidFunction
+B058	Timer	API	running	boolean
+B058	Timer	API	start	VoidFunction
+B058	Timer	API	time	Time
+B058	Timer	campo	autoStart	boolean | undefined
+B058	Timer	campo	countdown	boolean | undefined
+B058	Timer	campo	getRootNode	—
+B058	Timer	campo	id	string
+B058	Timer	campo	ids	ElementIds | undefined
+B058	Timer	campo	interval	number | undefined
+B058	Timer	campo	startMs	number | undefined
+B058	Timer	campo	targetMs	number | undefined
+B058	Timer	campo	translations	IntlTranslations | undefined
+B058	Timer	evento	onComplete	—
+B058	Timer	evento	onTick	—
+B059	QR Code	API	getDataUrl	—
+B059	QR Code	API	setValue	—
+B059	QR Code	API	value	string
+B059	QR Code	campo	defaultValue	string | undefined
+B059	QR Code	campo	dir	—
+B059	QR Code	campo	encoding	QrCodeGenerateOptions | undefined
+B059	QR Code	campo	getRootNode	—
+B059	QR Code	campo	id	string
+B059	QR Code	campo	ids	ElementIds | undefined
+B059	QR Code	campo	pixelSize	number | undefined
+B059	QR Code	campo	value	string | undefined
+B059	QR Code	evento	onValueChange	—
+E003	Menu	API	addItemListener	—
+E003	Menu	API	getItemState	—
+E003	Menu	API	getOptionItemState	—
+E003	Menu	API	highlightedValue	string | null
+E003	Menu	API	open	boolean
+E003	Menu	API	reposition	—
+E003	Menu	API	setChild	—
+E003	Menu	API	setHighlightedValue	—
+E003	Menu	API	setOpen	—
+E003	Menu	API	setParent	—
+E003	Menu	API	setTriggerValue	—
+E003	Menu	API	triggerValue	string | null
+E003	Menu	campo	action	string
+E003	Menu	campo	addItemListener	—
+E003	Menu	campo	anchorPoint	Point | null | undefined
+E003	Menu	campo	aria-label	string | undefined
+E003	Menu	campo	arrow	string | undefined
+E003	Menu	campo	checked	boolean | undefined
+E003	Menu	campo	children	—
+E003	Menu	campo	closeOnSelect	boolean | undefined
+E003	Menu	campo	composite	boolean | undefined
+E003	Menu	campo	computed	—
+E003	Menu	campo	content	string | undefined
+E003	Menu	campo	context	—
+E003	Menu	campo	contextTrigger	—
+E003	Menu	campo	currentPlacement	Placement | undefined
+E003	Menu	campo	defaultHighlightedValue	string | null | undefined
+E003	Menu	campo	defaultOpen	boolean | undefined
+E003	Menu	campo	defaultTriggerValue	string | null | undefined
+E003	Menu	campo	dir	—
+E003	Menu	campo	disabled	boolean | undefined
+E003	Menu	campo	effect	string
+E003	Menu	campo	event	EventObject
+E003	Menu	campo	finalFocusEl	—
+E003	Menu	campo	focusMenuFrame	AnimationFrame
+E003	Menu	campo	getArrowProps	—
+E003	Menu	campo	getArrowTipProps	—
+E003	Menu	campo	getContentProps	—
+E003	Menu	campo	getContextTriggerProps	—
+E003	Menu	campo	getIndicatorProps	—
+E003	Menu	campo	getItemGroupLabelProps	—
+E003	Menu	campo	getItemGroupProps	—
+E003	Menu	campo	getItemIndicatorProps	—
+E003	Menu	campo	getItemProps	—
+E003	Menu	campo	getItemState	—
+E003	Menu	campo	getItemTextProps	—
+E003	Menu	campo	getOptionItemProps	—
+E003	Menu	campo	getOptionItemState	—
+E003	Menu	campo	getPositionerProps	—
+E003	Menu	campo	getRootNode	—
+E003	Menu	campo	getSeparatorProps	—
+E003	Menu	campo	getTriggerItemProps	—
+E003	Menu	campo	getTriggerProps	—
+E003	Menu	campo	group	—
+E003	Menu	campo	groupLabel	—
+E003	Menu	campo	guard	string
+E003	Menu	campo	highlighted	boolean
+E003	Menu	campo	highlightedId	string | null
+E003	Menu	campo	highlightedValue	string | null | undefined
+E003	Menu	campo	href	string
+E003	Menu	campo	htmlFor	string
+E003	Menu	campo	id	string
+E003	Menu	campo	ids	ElementIds | undefined
+E003	Menu	campo	initialFocusEl	—
+E003	Menu	campo	intentPolygon	—
+E003	Menu	campo	isRtl	boolean
+E003	Menu	campo	isSubmenu	boolean
+E003	Menu	campo	isTypingAhead	boolean
+E003	Menu	campo	key	string
+E003	Menu	campo	lastHighlightedValue	string | null
+E003	Menu	campo	loop	boolean | undefined
+E003	Menu	campo	loopFocus	boolean | undefined
+E003	Menu	campo	modifiers	ModifierKeys
+E003	Menu	campo	name	string | undefined
+E003	Menu	campo	navigate	—
+E003	Menu	campo	node	HTMLAnchorElement
+E003	Menu	campo	open	boolean | undefined
+E003	Menu	campo	parent	MenuService | null | undefined
+E003	Menu	campo	pointerRoutingLocked	boolean
+E003	Menu	campo	pointerRoutingMode	"interactive" | "locked"
+E003	Menu	campo	positioner	string | undefined
+E003	Menu	campo	positioning	PositioningOptions | undefined
+E003	Menu	campo	positioningOverride	—
+E003	Menu	campo	refs	—
+E003	Menu	campo	reposition	—
+E003	Menu	campo	returnFocusEl	HTMLElement | null
+E003	Menu	campo	returnFocusFrame	AnimationFrame
+E003	Menu	campo	setChild	—
+E003	Menu	campo	setHighlightedValue	—
+E003	Menu	campo	setOpen	—
+E003	Menu	campo	setParent	—
+E003	Menu	campo	setTriggerValue	—
+E003	Menu	campo	state	"idle" | "open" | "closed" | "opening" | "closing" | "opening:contextmenu" | "opening:requested"
+E003	Menu	campo	tag	"open" | "closed"
+E003	Menu	campo	trigger	—
+E003	Menu	campo	triggerElement	HTMLElement | null
+E003	Menu	campo	triggerValue	string | null | undefined
+E003	Menu	campo	type	"radio" | "checkbox"
+E003	Menu	campo	typeahead	boolean | undefined
+E003	Menu	campo	typeaheadState	TypeaheadState
+E003	Menu	campo	value	string | undefined
+E003	Menu	campo	valueText	string | undefined
+E003	Menu	estado	data-current	—
+E003	Menu	estado	data-disabled	—
+E003	Menu	estado	data-has-nested	—
+E003	Menu	estado	data-highlighted	—
+E003	Menu	estado	data-nested	—
+E003	Menu	estado	data-part	—
+E003	Menu	estado	data-placement	—
+E003	Menu	estado	data-scope	—
+E003	Menu	estado	data-side	—
+E003	Menu	estado	data-state	—
+E003	Menu	estado	data-type	—
+E003	Menu	estado	data-value	—
+E003	Menu	estado	data-valuetext	—
+E003	Menu	estilo	--arrow-background	—
+E003	Menu	estilo	--arrow-offset	—
+E003	Menu	estilo	--arrow-size	—
+E003	Menu	estilo	--arrow-size-half	—
+E003	Menu	estilo	--available-height	—
+E003	Menu	estilo	--available-width	—
+E003	Menu	estilo	--layer-index	—
+E003	Menu	estilo	--nested-layer-count	—
+E003	Menu	estilo	--reference-height	—
+E003	Menu	estilo	--reference-width	—
+E003	Menu	estilo	--transform-origin	—
+E003	Menu	estilo	--x	—
+E003	Menu	estilo	--y	—
+E003	Menu	estilo	--z-index	—
+E003	Menu	evento	onCheckedChange	—
+E003	Menu	evento	onHighlightChange	—
+E003	Menu	evento	onOpenChange	—
+E003	Menu	evento	onSelect	VoidFunction | undefined
+E003	Menu	evento	onTriggerValueChange	—
+E003	Menu (Nested)	API	addItemListener	—
+E003	Menu (Nested)	API	getItemState	—
+E003	Menu (Nested)	API	getOptionItemState	—
+E003	Menu (Nested)	API	highlightedValue	string | null
+E003	Menu (Nested)	API	open	boolean
+E003	Menu (Nested)	API	reposition	—
+E003	Menu (Nested)	API	setChild	—
+E003	Menu (Nested)	API	setHighlightedValue	—
+E003	Menu (Nested)	API	setOpen	—
+E003	Menu (Nested)	API	setParent	—
+E003	Menu (Nested)	API	setTriggerValue	—
+E003	Menu (Nested)	API	triggerValue	string | null
+E003	Menu (Nested)	campo	action	string
+E003	Menu (Nested)	campo	addItemListener	—
+E003	Menu (Nested)	campo	anchorPoint	Point | null | undefined
+E003	Menu (Nested)	campo	aria-label	string | undefined
+E003	Menu (Nested)	campo	arrow	string | undefined
+E003	Menu (Nested)	campo	checked	boolean | undefined
+E003	Menu (Nested)	campo	children	—
+E003	Menu (Nested)	campo	closeOnSelect	boolean | undefined
+E003	Menu (Nested)	campo	composite	boolean | undefined
+E003	Menu (Nested)	campo	computed	—
+E003	Menu (Nested)	campo	content	string | undefined
+E003	Menu (Nested)	campo	context	—
+E003	Menu (Nested)	campo	contextTrigger	—
+E003	Menu (Nested)	campo	currentPlacement	Placement | undefined
+E003	Menu (Nested)	campo	defaultHighlightedValue	string | null | undefined
+E003	Menu (Nested)	campo	defaultOpen	boolean | undefined
+E003	Menu (Nested)	campo	defaultTriggerValue	string | null | undefined
+E003	Menu (Nested)	campo	dir	—
+E003	Menu (Nested)	campo	disabled	boolean | undefined
+E003	Menu (Nested)	campo	effect	string
+E003	Menu (Nested)	campo	event	EventObject
+E003	Menu (Nested)	campo	finalFocusEl	—
+E003	Menu (Nested)	campo	focusMenuFrame	AnimationFrame
+E003	Menu (Nested)	campo	getArrowProps	—
+E003	Menu (Nested)	campo	getArrowTipProps	—
+E003	Menu (Nested)	campo	getContentProps	—
+E003	Menu (Nested)	campo	getContextTriggerProps	—
+E003	Menu (Nested)	campo	getIndicatorProps	—
+E003	Menu (Nested)	campo	getItemGroupLabelProps	—
+E003	Menu (Nested)	campo	getItemGroupProps	—
+E003	Menu (Nested)	campo	getItemIndicatorProps	—
+E003	Menu (Nested)	campo	getItemProps	—
+E003	Menu (Nested)	campo	getItemState	—
+E003	Menu (Nested)	campo	getItemTextProps	—
+E003	Menu (Nested)	campo	getOptionItemProps	—
+E003	Menu (Nested)	campo	getOptionItemState	—
+E003	Menu (Nested)	campo	getPositionerProps	—
+E003	Menu (Nested)	campo	getRootNode	—
+E003	Menu (Nested)	campo	getSeparatorProps	—
+E003	Menu (Nested)	campo	getTriggerItemProps	—
+E003	Menu (Nested)	campo	getTriggerProps	—
+E003	Menu (Nested)	campo	group	—
+E003	Menu (Nested)	campo	groupLabel	—
+E003	Menu (Nested)	campo	guard	string
+E003	Menu (Nested)	campo	highlighted	boolean
+E003	Menu (Nested)	campo	highlightedId	string | null
+E003	Menu (Nested)	campo	highlightedValue	string | null | undefined
+E003	Menu (Nested)	campo	href	string
+E003	Menu (Nested)	campo	htmlFor	string
+E003	Menu (Nested)	campo	id	string
+E003	Menu (Nested)	campo	ids	ElementIds | undefined
+E003	Menu (Nested)	campo	initialFocusEl	—
+E003	Menu (Nested)	campo	intentPolygon	—
+E003	Menu (Nested)	campo	isRtl	boolean
+E003	Menu (Nested)	campo	isSubmenu	boolean
+E003	Menu (Nested)	campo	isTypingAhead	boolean
+E003	Menu (Nested)	campo	key	string
+E003	Menu (Nested)	campo	lastHighlightedValue	string | null
+E003	Menu (Nested)	campo	loop	boolean | undefined
+E003	Menu (Nested)	campo	loopFocus	boolean | undefined
+E003	Menu (Nested)	campo	modifiers	ModifierKeys
+E003	Menu (Nested)	campo	name	string | undefined
+E003	Menu (Nested)	campo	navigate	—
+E003	Menu (Nested)	campo	node	HTMLAnchorElement
+E003	Menu (Nested)	campo	open	boolean | undefined
+E003	Menu (Nested)	campo	parent	MenuService | null | undefined
+E003	Menu (Nested)	campo	pointerRoutingLocked	boolean
+E003	Menu (Nested)	campo	pointerRoutingMode	"interactive" | "locked"
+E003	Menu (Nested)	campo	positioner	string | undefined
+E003	Menu (Nested)	campo	positioning	PositioningOptions | undefined
+E003	Menu (Nested)	campo	positioningOverride	—
+E003	Menu (Nested)	campo	refs	—
+E003	Menu (Nested)	campo	reposition	—
+E003	Menu (Nested)	campo	returnFocusEl	HTMLElement | null
+E003	Menu (Nested)	campo	returnFocusFrame	AnimationFrame
+E003	Menu (Nested)	campo	setChild	—
+E003	Menu (Nested)	campo	setHighlightedValue	—
+E003	Menu (Nested)	campo	setOpen	—
+E003	Menu (Nested)	campo	setParent	—
+E003	Menu (Nested)	campo	setTriggerValue	—
+E003	Menu (Nested)	campo	state	"idle" | "open" | "closed" | "opening" | "closing" | "opening:contextmenu" | "opening:requested"
+E003	Menu (Nested)	campo	tag	"open" | "closed"
+E003	Menu (Nested)	campo	trigger	—
+E003	Menu (Nested)	campo	triggerElement	HTMLElement | null
+E003	Menu (Nested)	campo	triggerValue	string | null | undefined
+E003	Menu (Nested)	campo	type	"radio" | "checkbox"
+E003	Menu (Nested)	campo	typeahead	boolean | undefined
+E003	Menu (Nested)	campo	typeaheadState	TypeaheadState
+E003	Menu (Nested)	campo	value	string | undefined
+E003	Menu (Nested)	campo	valueText	string | undefined
+E003	Menu (Nested)	estado	data-current	—
+E003	Menu (Nested)	estado	data-disabled	—
+E003	Menu (Nested)	estado	data-has-nested	—
+E003	Menu (Nested)	estado	data-highlighted	—
+E003	Menu (Nested)	estado	data-nested	—
+E003	Menu (Nested)	estado	data-part	—
+E003	Menu (Nested)	estado	data-placement	—
+E003	Menu (Nested)	estado	data-scope	—
+E003	Menu (Nested)	estado	data-side	—
+E003	Menu (Nested)	estado	data-state	—
+E003	Menu (Nested)	estado	data-type	—
+E003	Menu (Nested)	estado	data-value	—
+E003	Menu (Nested)	estado	data-valuetext	—
+E003	Menu (Nested)	estilo	--arrow-background	—
+E003	Menu (Nested)	estilo	--arrow-offset	—
+E003	Menu (Nested)	estilo	--arrow-size	—
+E003	Menu (Nested)	estilo	--arrow-size-half	—
+E003	Menu (Nested)	estilo	--available-height	—
+E003	Menu (Nested)	estilo	--available-width	—
+E003	Menu (Nested)	estilo	--layer-index	—
+E003	Menu (Nested)	estilo	--nested-layer-count	—
+E003	Menu (Nested)	estilo	--reference-height	—
+E003	Menu (Nested)	estilo	--reference-width	—
+E003	Menu (Nested)	estilo	--transform-origin	—
+E003	Menu (Nested)	estilo	--x	—
+E003	Menu (Nested)	estilo	--y	—
+E003	Menu (Nested)	estilo	--z-index	—
+E003	Menu (Nested)	evento	onCheckedChange	—
+E003	Menu (Nested)	evento	onHighlightChange	—
+E003	Menu (Nested)	evento	onOpenChange	—
+E003	Menu (Nested)	evento	onSelect	VoidFunction | undefined
+E003	Menu (Nested)	evento	onTriggerValueChange	—
+E004	Navigation Menu	API	getViewportNode	—
+E004	Navigation Menu	API	isViewportRendered	boolean
+E004	Navigation Menu	API	open	boolean
+E004	Navigation Menu	API	orientation	Orientation
+E004	Navigation Menu	API	reposition	VoidFunction
+E004	Navigation Menu	API	setValue	—
+E004	Navigation Menu	API	value	string | null
+E004	Navigation Menu	campo	closeDelay	number | undefined
+E004	Navigation Menu	campo	defaultValue	string | undefined
+E004	Navigation Menu	campo	dir	—
+E004	Navigation Menu	campo	disableClickTrigger	boolean | undefined
+E004	Navigation Menu	campo	disableHoverTrigger	boolean | undefined
+E004	Navigation Menu	campo	disablePointerLeaveClose	boolean | undefined
+E004	Navigation Menu	campo	getRootNode	—
+E004	Navigation Menu	campo	id	string
+E004	Navigation Menu	campo	ids	ElementIds | undefined
+E004	Navigation Menu	campo	openDelay	number | undefined
+E004	Navigation Menu	campo	orientation	—
+E004	Navigation Menu	campo	translations	IntlTranslations | undefined
+E004	Navigation Menu	campo	value	string | undefined
+E004	Navigation Menu	estado	data-current	—
+E004	Navigation Menu	estado	data-disabled	—
+E004	Navigation Menu	estado	data-orientation	—
+E004	Navigation Menu	estado	data-part	—
+E004	Navigation Menu	estado	data-scope	—
+E004	Navigation Menu	estado	data-state	—
+E004	Navigation Menu	estado	data-value	—
+E004	Navigation Menu	estilo	--layer-index	—
+E004	Navigation Menu	estilo	--nested-layer-count	—
+E004	Navigation Menu	estilo	--trigger-height	—
+E004	Navigation Menu	estilo	--trigger-width	—
+E004	Navigation Menu	estilo	--trigger-x	—
+E004	Navigation Menu	estilo	--trigger-y	—
+E004	Navigation Menu	estilo	--viewport-height	—
+E004	Navigation Menu	estilo	--viewport-width	—
+E004	Navigation Menu	estilo	--viewport-x	—
+E004	Navigation Menu	estilo	--viewport-y	—
+E004	Navigation Menu	evento	onValueChange	—
+E006	Tabs	API	clearValue	VoidFunction
+E006	Tabs	API	focus	VoidFunction
+E006	Tabs	API	focusedValue	string | null
+E006	Tabs	API	getTriggerState	—
+E006	Tabs	API	selectNext	—
+E006	Tabs	API	selectPrev	—
+E006	Tabs	API	setIndicatorRect	—
+E006	Tabs	API	setValue	—
+E006	Tabs	API	syncTabIndex	VoidFunction
+E006	Tabs	API	value	string | null
+E006	Tabs	campo	activationMode	—
+E006	Tabs	campo	composite	boolean | undefined
+E006	Tabs	campo	defaultValue	string | null | undefined
+E006	Tabs	campo	deselectable	boolean | undefined
+E006	Tabs	campo	dir	—
+E006	Tabs	campo	getRootNode	—
+E006	Tabs	campo	id	string
+E006	Tabs	campo	ids	ElementIds | undefined
+E006	Tabs	campo	loopFocus	boolean | undefined
+E006	Tabs	campo	navigate	—
+E006	Tabs	campo	orientation	—
+E006	Tabs	campo	translations	IntlTranslations | undefined
+E006	Tabs	campo	value	string | null | undefined
+E006	Tabs	estado	data-disabled	—
+E006	Tabs	estado	data-focus	—
+E006	Tabs	estado	data-orientation	—
+E006	Tabs	estado	data-part	—
+E006	Tabs	estado	data-scope	—
+E006	Tabs	estado	data-selected	—
+E006	Tabs	estado	data-ssr	—
+E006	Tabs	estado	data-value	—
+E006	Tabs	estilo	--height	—
+E006	Tabs	estilo	--left	—
+E006	Tabs	estilo	--top	—
+E006	Tabs	estilo	--transition-property	—
+E006	Tabs	estilo	--width	—
+E006	Tabs	evento	onFocusChange	—
+E006	Tabs	evento	onValueChange	—
+E007	Pagination	API	count	number
+E007	Pagination	API	getPageUrl	—
+E007	Pagination	API	goToFirstPage	VoidFunction
+E007	Pagination	API	goToLastPage	VoidFunction
+E007	Pagination	API	goToNextPage	VoidFunction
+E007	Pagination	API	goToPrevPage	VoidFunction
+E007	Pagination	API	nextPage	number | null
+E007	Pagination	API	page	number
+E007	Pagination	API	pageRange	PageRange
+E007	Pagination	API	pageSize	number
+E007	Pagination	API	pages	Pages
+E007	Pagination	API	previousPage	number | null
+E007	Pagination	API	setPage	—
+E007	Pagination	API	setPageSize	—
+E007	Pagination	API	slice	—
+E007	Pagination	API	totalPages	number
+E007	Pagination	API	type	—
+E007	Pagination	campo	boundaryCount	number | undefined
+E007	Pagination	campo	count	number | undefined
+E007	Pagination	campo	defaultPage	number | undefined
+E007	Pagination	campo	defaultPageSize	number | undefined
+E007	Pagination	campo	dir	—
+E007	Pagination	campo	getPageUrl	—
+E007	Pagination	campo	getRootNode	—
+E007	Pagination	campo	id	string
+E007	Pagination	campo	ids	ElementIds | undefined
+E007	Pagination	campo	page	number | undefined
+E007	Pagination	campo	pageSize	number | undefined
+E007	Pagination	campo	siblingCount	number | undefined
+E007	Pagination	campo	translations	IntlTranslations | undefined
+E007	Pagination	campo	type	—
+E007	Pagination	estado	data-disabled	—
+E007	Pagination	estado	data-index	—
+E007	Pagination	estado	data-part	—
+E007	Pagination	estado	data-scope	—
+E007	Pagination	estado	data-selected	—
+E007	Pagination	evento	onPageChange	—
+E007	Pagination	evento	onPageSizeChange	—
+E011	Avatar	API	loaded	boolean
+E011	Avatar	API	setError	VoidFunction
+E011	Avatar	API	setLoaded	VoidFunction
+E011	Avatar	API	setSrc	—
+E011	Avatar	campo	dir	—
+E011	Avatar	campo	getRootNode	—
+E011	Avatar	campo	id	string
+E011	Avatar	campo	ids	ElementIds | undefined
+E011	Avatar	estado	data-part	—
+E011	Avatar	estado	data-scope	—
+E011	Avatar	estado	data-state	—
+E011	Avatar	evento	onStatusChange	—
+E022	Password Input	API	disabled	boolean
+E022	Password Input	API	focus	VoidFunction
+E022	Password Input	API	invalid	boolean
+E022	Password Input	API	setVisible	—
+E022	Password Input	API	toggleVisible	VoidFunction
+E022	Password Input	API	visible	boolean
+E022	Password Input	campo	autoComplete	—
+E022	Password Input	campo	defaultVisible	boolean | undefined
+E022	Password Input	campo	dir	—
+E022	Password Input	campo	disabled	boolean | undefined
+E022	Password Input	campo	getRootNode	—
+E022	Password Input	campo	id	string
+E022	Password Input	campo	ids	ElementIds | undefined
+E022	Password Input	campo	ignorePasswordManagers	boolean | undefined
+E022	Password Input	campo	invalid	boolean | undefined
+E022	Password Input	campo	name	string | undefined
+E022	Password Input	campo	readOnly	boolean | undefined
+E022	Password Input	campo	required	boolean | undefined
+E022	Password Input	campo	translations	IntlTranslations | undefined
+E022	Password Input	campo	visible	boolean | undefined
+E022	Password Input	evento	onVisibilityChange	—
+E023	Number Input	API	clearValue	VoidFunction
+E023	Number Input	API	decrement	VoidFunction
+E023	Number Input	API	empty	boolean
+E023	Number Input	API	focus	VoidFunction
+E023	Number Input	API	focused	boolean
+E023	Number Input	API	increment	VoidFunction
+E023	Number Input	API	invalid	boolean
+E023	Number Input	API	setToMax	VoidFunction
+E023	Number Input	API	setToMin	VoidFunction
+E023	Number Input	API	setValue	—
+E023	Number Input	API	value	string
+E023	Number Input	API	valueAsNumber	number
+E023	Number Input	campo	allowMouseWheel	boolean | undefined
+E023	Number Input	campo	allowOverflow	boolean | undefined
+E023	Number Input	campo	clampValueOnBlur	boolean | undefined
+E023	Number Input	campo	defaultValue	string | undefined
+E023	Number Input	campo	dir	—
+E023	Number Input	campo	disabled	boolean | undefined
+E023	Number Input	campo	focusInputOnChange	boolean | undefined
+E023	Number Input	campo	form	string | undefined
+E023	Number Input	campo	formatOptions	Intl.NumberFormatOptions | undefined
+E023	Number Input	campo	getRootNode	—
+E023	Number Input	campo	id	string
+E023	Number Input	campo	ids	ElementIds | undefined
+E023	Number Input	campo	inputMode	InputMode | undefined
+E023	Number Input	campo	invalid	boolean | undefined
+E023	Number Input	campo	largeStep	number | undefined
+E023	Number Input	campo	locale	string | undefined
+E023	Number Input	campo	max	number | undefined
+E023	Number Input	campo	min	number | undefined
+E023	Number Input	campo	name	string | undefined
+E023	Number Input	campo	pattern	string | undefined
+E023	Number Input	campo	readOnly	boolean | undefined
+E023	Number Input	campo	required	boolean | undefined
+E023	Number Input	campo	smallStep	number | undefined
+E023	Number Input	campo	spinOnPress	boolean | undefined
+E023	Number Input	campo	step	number | undefined
+E023	Number Input	campo	translations	IntlTranslations | undefined
+E023	Number Input	campo	value	string | undefined
+E023	Number Input	estado	data-disabled	—
+E023	Number Input	estado	data-focus	—
+E023	Number Input	estado	data-invalid	—
+E023	Number Input	estado	data-part	—
+E023	Number Input	estado	data-required	—
+E023	Number Input	estado	data-scope	—
+E023	Number Input	evento	onFocusChange	—
+E023	Number Input	evento	onValueChange	—
+E023	Number Input	evento	onValueCommit	—
+E023	Number Input	evento	onValueInvalid	—
+E024	Select	API	clearHighlightValue	VoidFunction
+E024	Select	API	clearValue	—
+E024	Select	API	collection	—
+E024	Select	API	disabled	boolean
+E024	Select	API	empty	boolean
+E024	Select	API	focus	VoidFunction
+E024	Select	API	focused	boolean
+E024	Select	API	getItemState	—
+E024	Select	API	hasSelectedItems	boolean
+E024	Select	API	highlightedItem	V | null
+E024	Select	API	highlightedValue	string | null
+E024	Select	API	multiple	boolean
+E024	Select	API	open	boolean
+E024	Select	API	reposition	—
+E024	Select	API	selectAll	VoidFunction
+E024	Select	API	selectValue	—
+E024	Select	API	selectedItems	V[]
+E024	Select	API	setHighlightValue	—
+E024	Select	API	setOpen	—
+E024	Select	API	setValue	—
+E024	Select	API	value	string[]
+E024	Select	API	valueAsString	string
+E024	Select	campo	autoComplete	string | undefined
+E024	Select	campo	closeOnSelect	boolean | undefined
+E024	Select	campo	collection	—
+E024	Select	campo	composite	boolean | undefined
+E024	Select	campo	defaultHighlightedValue	string | null | undefined
+E024	Select	campo	defaultOpen	boolean | undefined
+E024	Select	campo	defaultValue	string[] | undefined
+E024	Select	campo	deselectable	boolean | undefined
+E024	Select	campo	dir	—
+E024	Select	campo	disabled	boolean | undefined
+E024	Select	campo	form	string | undefined
+E024	Select	campo	getRootNode	—
+E024	Select	campo	highlightedValue	string | null | undefined
+E024	Select	campo	id	string
+E024	Select	campo	ids	ElementIds | undefined
+E024	Select	campo	invalid	boolean | undefined
+E024	Select	campo	loopFocus	boolean | undefined
+E024	Select	campo	multiple	boolean | undefined
+E024	Select	campo	name	string | undefined
+E024	Select	campo	open	boolean | undefined
+E024	Select	campo	positioning	PositioningOptions | undefined
+E024	Select	campo	readOnly	boolean | undefined
+E024	Select	campo	required	boolean | undefined
+E024	Select	campo	scrollToIndexFn	—
+E024	Select	campo	translations	IntlTranslations | undefined
+E024	Select	campo	value	string[] | undefined
+E024	Select	estado	data-activedescendant	—
+E024	Select	estado	data-disabled	—
+E024	Select	estado	data-focus	—
+E024	Select	estado	data-has-nested	—
+E024	Select	estado	data-highlighted	—
+E024	Select	estado	data-invalid	—
+E024	Select	estado	data-nested	—
+E024	Select	estado	data-part	—
+E024	Select	estado	data-placeholder-shown	—
+E024	Select	estado	data-placement	—
+E024	Select	estado	data-readonly	—
+E024	Select	estado	data-required	—
+E024	Select	estado	data-scope	—
+E024	Select	estado	data-side	—
+E024	Select	estado	data-state	—
+E024	Select	estado	data-value	—
+E024	Select	estilo	--arrow-background	—
+E024	Select	estilo	--arrow-offset	—
+E024	Select	estilo	--arrow-size	—
+E024	Select	estilo	--arrow-size-half	—
+E024	Select	estilo	--available-height	—
+E024	Select	estilo	--available-width	—
+E024	Select	estilo	--layer-index	—
+E024	Select	estilo	--nested-layer-count	—
+E024	Select	estilo	--reference-height	—
+E024	Select	estilo	--reference-width	—
+E024	Select	estilo	--transform-origin	—
+E024	Select	estilo	--x	—
+E024	Select	estilo	--y	—
+E024	Select	estilo	--z-index	—
+E024	Select	evento	onFocusOutside	—
+E024	Select	evento	onHighlightChange	—
+E024	Select	evento	onInteractOutside	—
+E024	Select	evento	onOpenChange	—
+E024	Select	evento	onPointerDownOutside	—
+E024	Select	evento	onSelect	—
+E024	Select	evento	onValueChange	—
+E025	Combobox	API	clearHighlightValue	VoidFunction
+E025	Combobox	API	clearValue	—
+E025	Combobox	API	collection	—
+E025	Combobox	API	disabled	boolean
+E025	Combobox	API	focus	VoidFunction
+E025	Combobox	API	focused	boolean
+E025	Combobox	API	getItemState	—
+E025	Combobox	API	hasSelectedItems	boolean
+E025	Combobox	API	highlightedItem	V | null
+E025	Combobox	API	highlightedValue	string | null
+E025	Combobox	API	inputValue	string
+E025	Combobox	API	multiple	boolean
+E025	Combobox	API	open	boolean
+E025	Combobox	API	reposition	—
+E025	Combobox	API	selectValue	—
+E025	Combobox	API	selectedItems	V[]
+E025	Combobox	API	setHighlightValue	—
+E025	Combobox	API	setInputValue	—
+E025	Combobox	API	setOpen	—
+E025	Combobox	API	setValue	—
+E025	Combobox	API	syncSelectedItems	VoidFunction
+E025	Combobox	API	value	string[]
+E025	Combobox	API	valueAsString	string
+E025	Combobox	campo	allowCustomValue	boolean | undefined
+E025	Combobox	campo	alwaysSubmitOnEnter	boolean | undefined
+E025	Combobox	campo	autoFocus	boolean | undefined
+E025	Combobox	campo	closeOnSelect	boolean | undefined
+E025	Combobox	campo	collection	—
+E025	Combobox	campo	composite	boolean | undefined
+E025	Combobox	campo	defaultHighlightedValue	string | null | undefined
+E025	Combobox	campo	defaultInputValue	string | undefined
+E025	Combobox	campo	defaultOpen	boolean | undefined
+E025	Combobox	campo	defaultValue	string[] | undefined
+E025	Combobox	campo	dir	—
+E025	Combobox	campo	disableLayer	boolean | undefined
+E025	Combobox	campo	disabled	boolean | undefined
+E025	Combobox	campo	form	string | undefined
+E025	Combobox	campo	getRootNode	—
+E025	Combobox	campo	highlightedValue	string | null | undefined
+E025	Combobox	campo	id	string
+E025	Combobox	campo	ids	ElementIds | undefined
+E025	Combobox	campo	inputBehavior	—
+E025	Combobox	campo	inputValue	string | undefined
+E025	Combobox	campo	invalid	boolean | undefined
+E025	Combobox	campo	loopFocus	boolean | undefined
+E025	Combobox	campo	multiple	boolean | undefined
+E025	Combobox	campo	name	string | undefined
+E025	Combobox	campo	navigate	—
+E025	Combobox	campo	open	boolean | undefined
+E025	Combobox	campo	openOnChange	—
+E025	Combobox	campo	openOnClick	boolean | undefined
+E025	Combobox	campo	openOnKeyPress	boolean | undefined
+E025	Combobox	campo	placeholder	string | undefined
+E025	Combobox	campo	positioning	PositioningOptions | undefined
+E025	Combobox	campo	readOnly	boolean | undefined
+E025	Combobox	campo	required	boolean | undefined
+E025	Combobox	campo	scrollToIndexFn	—
+E025	Combobox	campo	selectionBehavior	—
+E025	Combobox	campo	translations	IntlTranslations | undefined
+E025	Combobox	campo	value	string[] | undefined
+E025	Combobox	estado	data-disabled	—
+E025	Combobox	estado	data-empty	—
+E025	Combobox	estado	data-focus	—
+E025	Combobox	estado	data-has-nested	—
+E025	Combobox	estado	data-highlighted	—
+E025	Combobox	estado	data-invalid	—
+E025	Combobox	estado	data-nested	—
+E025	Combobox	estado	data-part	—
+E025	Combobox	estado	data-placement	—
+E025	Combobox	estado	data-readonly	—
+E025	Combobox	estado	data-required	—
+E025	Combobox	estado	data-scope	—
+E025	Combobox	estado	data-side	—
+E025	Combobox	estado	data-state	—
+E025	Combobox	estado	data-value	—
+E025	Combobox	estilo	--arrow-background	—
+E025	Combobox	estilo	--arrow-offset	—
+E025	Combobox	estilo	--arrow-size	—
+E025	Combobox	estilo	--arrow-size-half	—
+E025	Combobox	estilo	--available-height	—
+E025	Combobox	estilo	--available-width	—
+E025	Combobox	estilo	--layer-index	—
+E025	Combobox	estilo	--nested-layer-count	—
+E025	Combobox	estilo	--reference-height	—
+E025	Combobox	estilo	--reference-width	—
+E025	Combobox	estilo	--transform-origin	—
+E025	Combobox	estilo	--x	—
+E025	Combobox	estilo	--y	—
+E025	Combobox	estilo	--z-index	—
+E025	Combobox	evento	onFocusOutside	—
+E025	Combobox	evento	onHighlightChange	—
+E025	Combobox	evento	onInputValueChange	—
+E025	Combobox	evento	onInteractOutside	—
+E025	Combobox	evento	onOpenChange	—
+E025	Combobox	evento	onPointerDownOutside	—
+E025	Combobox	evento	onSelect	—
+E025	Combobox	evento	onValueChange	—
+E026	Checkbox	API	checked	boolean
+E026	Checkbox	API	checkedState	CheckedState
+E026	Checkbox	API	disabled	boolean | undefined
+E026	Checkbox	API	focused	boolean | undefined
+E026	Checkbox	API	indeterminate	boolean
+E026	Checkbox	API	setChecked	—
+E026	Checkbox	API	toggleChecked	VoidFunction
+E026	Checkbox	campo	checked	CheckedState | undefined
+E026	Checkbox	campo	defaultChecked	CheckedState | undefined
+E026	Checkbox	campo	dir	—
+E026	Checkbox	campo	disabled	boolean | undefined
+E026	Checkbox	campo	form	string | undefined
+E026	Checkbox	campo	getRootNode	—
+E026	Checkbox	campo	id	string
+E026	Checkbox	campo	ids	ElementIds | undefined
+E026	Checkbox	campo	invalid	boolean | undefined
+E026	Checkbox	campo	name	string | undefined
+E026	Checkbox	campo	readOnly	boolean | undefined
+E026	Checkbox	campo	required	boolean | undefined
+E026	Checkbox	campo	value	string | undefined
+E026	Checkbox	estado	data-active	—
+E026	Checkbox	estado	data-disabled	—
+E026	Checkbox	estado	data-focus	—
+E026	Checkbox	estado	data-focus-visible	—
+E026	Checkbox	estado	data-hover	—
+E026	Checkbox	estado	data-invalid	—
+E026	Checkbox	estado	data-readonly	—
+E026	Checkbox	estado	data-required	—
+E026	Checkbox	estado	data-state	—
+E026	Checkbox	evento	onCheckedChange	—
+E027	Radio Group	API	clearValue	VoidFunction
+E027	Radio Group	API	focus	VoidFunction
+E027	Radio Group	API	getItemState	—
+E027	Radio Group	API	setValue	—
+E027	Radio Group	API	value	string | null
+E027	Radio Group	campo	defaultValue	string | null | undefined
+E027	Radio Group	campo	dir	—
+E027	Radio Group	campo	disabled	boolean | undefined
+E027	Radio Group	campo	form	string | undefined
+E027	Radio Group	campo	getRootNode	—
+E027	Radio Group	campo	id	string
+E027	Radio Group	campo	ids	ElementIds | undefined
+E027	Radio Group	campo	invalid	boolean | undefined
+E027	Radio Group	campo	name	string | undefined
+E027	Radio Group	campo	orientation	—
+E027	Radio Group	campo	readOnly	boolean | undefined
+E027	Radio Group	campo	required	boolean | undefined
+E027	Radio Group	campo	value	string | null | undefined
+E027	Radio Group	evento	onValueChange	—
+E028	Switch	API	checked	boolean
+E028	Switch	API	disabled	boolean | undefined
+E028	Switch	API	focused	boolean | undefined
+E028	Switch	API	setChecked	—
+E028	Switch	API	toggleChecked	VoidFunction
+E028	Switch	campo	checked	boolean | undefined
+E028	Switch	campo	defaultChecked	boolean | undefined
+E028	Switch	campo	dir	—
+E028	Switch	campo	disabled	boolean | undefined
+E028	Switch	campo	form	string | undefined
+E028	Switch	campo	getRootNode	—
+E028	Switch	campo	id	string
+E028	Switch	campo	ids	ElementIds | undefined
+E028	Switch	campo	invalid	boolean | undefined
+E028	Switch	campo	label	string | undefined
+E028	Switch	campo	name	string | undefined
+E028	Switch	campo	readOnly	boolean | undefined
+E028	Switch	campo	required	boolean | undefined
+E028	Switch	campo	value	string | number | undefined
+E028	Switch	estado	data-active	—
+E028	Switch	estado	data-disabled	—
+E028	Switch	estado	data-focus	—
+E028	Switch	estado	data-focus-visible	—
+E028	Switch	estado	data-hover	—
+E028	Switch	estado	data-invalid	—
+E028	Switch	estado	data-readonly	—
+E028	Switch	estado	data-required	—
+E028	Switch	estado	data-state	—
+E028	Switch	evento	onCheckedChange	—
+E029	Date Input Beta	API	clearValue	VoidFunction
+E029	Date Input Beta	API	disabled	boolean
+E029	Date Input Beta	API	displayValues	IncompleteDate[]
+E029	Date Input Beta	API	focus	VoidFunction
+E029	Date Input Beta	API	focused	boolean
+E029	Date Input Beta	API	getSegmentState	—
+E029	Date Input Beta	API	getSegments	—
+E029	Date Input Beta	API	invalid	boolean
+E029	Date Input Beta	API	placeholderValue	DateValue
+E029	Date Input Beta	API	setValue	—
+E029	Date Input Beta	API	value	DateValue[]
+E029	Date Input Beta	API	valueAsDate	Date[]
+E029	Date Input Beta	API	valueAsString	string[]
+E029	Date Input Beta	campo	allSegments	Segments | undefined
+E029	Date Input Beta	campo	createCalendar	—
+E029	Date Input Beta	campo	defaultPlaceholderValue	DateValue | undefined
+E029	Date Input Beta	campo	defaultValue	DateValue[] | undefined
+E029	Date Input Beta	campo	dir	—
+E029	Date Input Beta	campo	disabled	boolean | undefined
+E029	Date Input Beta	campo	form	string | undefined
+E029	Date Input Beta	campo	format	—
+E029	Date Input Beta	campo	formatter	DateFormatter | undefined
+E029	Date Input Beta	campo	getRootNode	—
+E029	Date Input Beta	campo	granularity	DateGranularity | undefined
+E029	Date Input Beta	campo	hideTimeZone	boolean | undefined
+E029	Date Input Beta	campo	hourCycle	HourCycle | undefined
+E029	Date Input Beta	campo	id	string
+E029	Date Input Beta	campo	ids	ElementIds | undefined
+E029	Date Input Beta	campo	invalid	boolean | undefined
+E029	Date Input Beta	campo	isDateUnavailable	—
+E029	Date Input Beta	campo	locale	string | undefined
+E029	Date Input Beta	campo	max	DateValue | undefined
+E029	Date Input Beta	campo	min	DateValue | undefined
+E029	Date Input Beta	campo	name	string | undefined
+E029	Date Input Beta	campo	placeholderValue	DateValue | undefined
+E029	Date Input Beta	campo	readOnly	boolean | undefined
+E029	Date Input Beta	campo	required	boolean | undefined
+E029	Date Input Beta	campo	selectionMode	SelectionMode | undefined
+E029	Date Input Beta	campo	shouldForceLeadingZeros	boolean | undefined
+E029	Date Input Beta	campo	timeZone	string | undefined
+E029	Date Input Beta	campo	translations	IntlTranslations | undefined
+E029	Date Input Beta	campo	value	DateValue[] | undefined
+E029	Date Input Beta	estado	data-disabled	—
+E029	Date Input Beta	estado	data-focus	—
+E029	Date Input Beta	estado	data-invalid	—
+E029	Date Input Beta	estado	data-part	—
+E029	Date Input Beta	estado	data-placeholder-shown	—
+E029	Date Input Beta	estado	data-readonly	—
+E029	Date Input Beta	estado	data-scope	—
+E029	Date Input Beta	estado	data-type	—
+E029	Date Input Beta	estado	data-value	—
+E029	Date Input Beta	evento	onFocusChange	—
+E029	Date Input Beta	evento	onPlaceholderChange	—
+E029	Date Input Beta	evento	onValueChange	—
+E030	Date Picker	API	clearValue	—
+E030	Date Picker	API	disabled	boolean
+E030	Date Picker	API	focusMonth	—
+E030	Date Picker	API	focusYear	—
+E030	Date Picker	API	focused	boolean
+E030	Date Picker	API	focusedValue	DateValue
+E030	Date Picker	API	focusedValueAsDate	Date
+E030	Date Picker	API	focusedValueAsString	string
+E030	Date Picker	API	format	—
+E030	Date Picker	API	getDayTableCellState	—
+E030	Date Picker	API	getDaysInWeek	—
+E030	Date Picker	API	getDecade	—
+E030	Date Picker	API	getMonthTableCellState	—
+E030	Date Picker	API	getMonthWeeks	—
+E030	Date Picker	API	getMonths	—
+E030	Date Picker	API	getMonthsGrid	—
+E030	Date Picker	API	getOffset	—
+E030	Date Picker	API	getRangePresetValue	—
+E030	Date Picker	API	getWeekNumber	—
+E030	Date Picker	API	getYearTableCellState	—
+E030	Date Picker	API	getYears	—
+E030	Date Picker	API	getYearsGrid	—
+E030	Date Picker	API	goToNext	VoidFunction
+E030	Date Picker	API	goToPrev	VoidFunction
+E030	Date Picker	API	inline	boolean
+E030	Date Picker	API	invalid	boolean
+E030	Date Picker	API	isMaxSelected	boolean
+E030	Date Picker	API	isUnavailable	—
+E030	Date Picker	API	maxSelectedDates	number | undefined
+E030	Date Picker	API	numOfMonths	number
+E030	Date Picker	API	open	boolean
+E030	Date Picker	API	readOnly	boolean
+E030	Date Picker	API	selectToday	VoidFunction
+E030	Date Picker	API	selectionMode	SelectionMode
+E030	Date Picker	API	setFocusedValue	—
+E030	Date Picker	API	setOpen	—
+E030	Date Picker	API	setTime	—
+E030	Date Picker	API	setValue	—
+E030	Date Picker	API	setView	—
+E030	Date Picker	API	showWeekNumbers	boolean
+E030	Date Picker	API	value	DateValue[]
+E030	Date Picker	API	valueAsDate	Date[]
+E030	Date Picker	API	valueAsString	string[]
+E030	Date Picker	API	view	DateView
+E030	Date Picker	API	visibleRange	VisibleRange
+E030	Date Picker	API	visibleRangeText	VisibleRangeText
+E030	Date Picker	API	weekDays	WeekDay[]
+E030	Date Picker	API	weeks	DateValue[][]
+E030	Date Picker	campo	closeOnSelect	boolean | undefined
+E030	Date Picker	campo	createCalendar	—
+E030	Date Picker	campo	defaultFocusedValue	DateValue | undefined
+E030	Date Picker	campo	defaultOpen	boolean | undefined
+E030	Date Picker	campo	defaultValue	DateValue[] | undefined
+E030	Date Picker	campo	defaultView	DateView | undefined
+E030	Date Picker	campo	dir	—
+E030	Date Picker	campo	disabled	boolean | undefined
+E030	Date Picker	campo	fixedWeeks	boolean | undefined
+E030	Date Picker	campo	focusedValue	DateValue | undefined
+E030	Date Picker	campo	format	—
+E030	Date Picker	campo	getRootNode	—
+E030	Date Picker	campo	id	string
+E030	Date Picker	campo	ids	ElementIds | undefined
+E030	Date Picker	campo	inline	boolean | undefined
+E030	Date Picker	campo	invalid	boolean | undefined
+E030	Date Picker	campo	isDateUnavailable	—
+E030	Date Picker	campo	locale	string | undefined
+E030	Date Picker	campo	max	DateValue | undefined
+E030	Date Picker	campo	maxSelectedDates	number | undefined
+E030	Date Picker	campo	maxView	DateView | undefined
+E030	Date Picker	campo	min	DateValue | undefined
+E030	Date Picker	campo	minView	DateView | undefined
+E030	Date Picker	campo	name	string | undefined
+E030	Date Picker	campo	numOfMonths	number | undefined
+E030	Date Picker	campo	open	boolean | undefined
+E030	Date Picker	campo	openOnClick	boolean | undefined
+E030	Date Picker	campo	outsideDaySelectable	boolean | undefined
+E030	Date Picker	campo	parse	—
+E030	Date Picker	campo	placeholder	string | undefined
+E030	Date Picker	campo	positioning	PositioningOptions | undefined
+E030	Date Picker	campo	readOnly	boolean | undefined
+E030	Date Picker	campo	required	boolean | undefined
+E030	Date Picker	campo	selectionMode	SelectionMode | undefined
+E030	Date Picker	campo	showWeekNumbers	boolean | undefined
+E030	Date Picker	campo	startOfWeek	number | undefined
+E030	Date Picker	campo	timeZone	string | undefined
+E030	Date Picker	campo	translations	IntlTranslations | undefined
+E030	Date Picker	campo	value	DateValue[] | undefined
+E030	Date Picker	campo	view	DateView | undefined
+E030	Date Picker	estado	data-disabled	—
+E030	Date Picker	estado	data-empty	—
+E030	Date Picker	estado	data-focus	—
+E030	Date Picker	estado	data-has-nested	—
+E030	Date Picker	estado	data-hover-range-end	—
+E030	Date Picker	estado	data-hover-range-start	—
+E030	Date Picker	estado	data-in-hover-range	—
+E030	Date Picker	estado	data-in-range	—
+E030	Date Picker	estado	data-index	—
+E030	Date Picker	estado	data-inline	—
+E030	Date Picker	estado	data-invalid	—
+E030	Date Picker	estado	data-nested	—
+E030	Date Picker	estado	data-outside-range	—
+E030	Date Picker	estado	data-part	—
+E030	Date Picker	estado	data-placeholder-shown	—
+E030	Date Picker	estado	data-placement	—
+E030	Date Picker	estado	data-range-end	—
+E030	Date Picker	estado	data-range-start	—
+E030	Date Picker	estado	data-readonly	—
+E030	Date Picker	estado	data-scope	—
+E030	Date Picker	estado	data-selected	—
+E030	Date Picker	estado	data-side	—
+E030	Date Picker	estado	data-state	—
+E030	Date Picker	estado	data-today	—
+E030	Date Picker	estado	data-type	—
+E030	Date Picker	estado	data-unavailable	—
+E030	Date Picker	estado	data-value	—
+E030	Date Picker	estado	data-view	—
+E030	Date Picker	estado	data-weekend	—
+E030	Date Picker	estilo	--arrow-background	—
+E030	Date Picker	estilo	--arrow-offset	—
+E030	Date Picker	estilo	--arrow-size	—
+E030	Date Picker	estilo	--arrow-size-half	—
+E030	Date Picker	estilo	--available-height	—
+E030	Date Picker	estilo	--available-width	—
+E030	Date Picker	estilo	--layer-index	—
+E030	Date Picker	estilo	--nested-layer-count	—
+E030	Date Picker	estilo	--reference-height	—
+E030	Date Picker	estilo	--reference-width	—
+E030	Date Picker	estilo	--transform-origin	—
+E030	Date Picker	estilo	--x	—
+E030	Date Picker	estilo	--y	—
+E030	Date Picker	estilo	--z-index	—
+E030	Date Picker	evento	onFocusChange	—
+E030	Date Picker	evento	onOpenChange	—
+E030	Date Picker	evento	onValueChange	—
+E030	Date Picker	evento	onViewChange	—
+E030	Date Picker	evento	onVisibleRangeChange	—
+E032	Dialog	API	open	boolean
+E032	Dialog	API	setOpen	—
+E032	Dialog	API	setTriggerValue	—
+E032	Dialog	API	triggerValue	string | null
+E032	Dialog	campo	aria-label	string | undefined
+E032	Dialog	campo	closeOnEscape	boolean | undefined
+E032	Dialog	campo	closeOnInteractOutside	boolean | undefined
+E032	Dialog	campo	defaultOpen	boolean | undefined
+E032	Dialog	campo	defaultTriggerValue	string | null | undefined
+E032	Dialog	campo	dir	—
+E032	Dialog	campo	finalFocusEl	—
+E032	Dialog	campo	getRootNode	—
+E032	Dialog	campo	id	string
+E032	Dialog	campo	ids	ElementIds | undefined
+E032	Dialog	campo	initialFocusEl	—
+E032	Dialog	campo	modal	boolean | undefined
+E032	Dialog	campo	open	boolean | undefined
+E032	Dialog	campo	preventScroll	boolean | undefined
+E032	Dialog	campo	restoreFocus	boolean | undefined
+E032	Dialog	campo	role	—
+E032	Dialog	campo	trapFocus	boolean | undefined
+E032	Dialog	campo	triggerValue	string | null | undefined
+E032	Dialog	estado	data-current	—
+E032	Dialog	estado	data-has-nested	—
+E032	Dialog	estado	data-nested	—
+E032	Dialog	estado	data-part	—
+E032	Dialog	estado	data-scope	—
+E032	Dialog	estado	data-state	—
+E032	Dialog	estado	data-value	—
+E032	Dialog	estilo	--layer-index	—
+E032	Dialog	estilo	--nested-layer-count	—
+E032	Dialog	evento	onOpenChange	—
+E032	Dialog	evento	onTriggerValueChange	—
+E033	Collapsible	API	disabled	boolean
+E033	Collapsible	API	measureSize	VoidFunction
+E033	Collapsible	API	open	boolean
+E033	Collapsible	API	setOpen	—
+E033	Collapsible	API	visible	boolean
+E033	Collapsible	campo	collapsedHeight	number | string | undefined
+E033	Collapsible	campo	collapsedWidth	number | string | undefined
+E033	Collapsible	campo	defaultOpen	boolean | undefined
+E033	Collapsible	campo	dir	—
+E033	Collapsible	campo	disabled	boolean | undefined
+E033	Collapsible	campo	getRootNode	—
+E033	Collapsible	campo	id	string
+E033	Collapsible	campo	ids	ElementIds | undefined
+E033	Collapsible	campo	open	boolean | undefined
+E033	Collapsible	estado	data-disabled	—
+E033	Collapsible	estado	data-has-collapsed-size	—
+E033	Collapsible	estado	data-part	—
+E033	Collapsible	estado	data-scope	—
+E033	Collapsible	estado	data-state	—
+E033	Collapsible	estilo	--collapsed-height	—
+E033	Collapsible	estilo	--collapsed-width	—
+E033	Collapsible	estilo	--height	—
+E033	Collapsible	estilo	--width	—
+E033	Collapsible	evento	onExitComplete	VoidFunction | undefined
+E033	Collapsible	evento	onOpenChange	—
+E034	Tooltip	API	open	boolean
+E034	Tooltip	API	reposition	—
+E034	Tooltip	API	setOpen	—
+E034	Tooltip	API	setTriggerValue	—
+E034	Tooltip	API	triggerValue	string | null
+E034	Tooltip	campo	aria-label	string | undefined
+E034	Tooltip	campo	closeDelay	number | undefined
+E034	Tooltip	campo	closeOnClick	boolean | undefined
+E034	Tooltip	campo	closeOnEscape	boolean | undefined
+E034	Tooltip	campo	closeOnPointerDown	boolean | undefined
+E034	Tooltip	campo	closeOnScroll	boolean | undefined
+E034	Tooltip	campo	defaultOpen	boolean | undefined
+E034	Tooltip	campo	defaultTriggerValue	string | null | undefined
+E034	Tooltip	campo	dir	—
+E034	Tooltip	campo	disabled	boolean | undefined
+E034	Tooltip	campo	getRootNode	—
+E034	Tooltip	campo	id	string
+E034	Tooltip	campo	ids	ElementIds | undefined
+E034	Tooltip	campo	interactive	boolean | undefined
+E034	Tooltip	campo	open	boolean | undefined
+E034	Tooltip	campo	openDelay	number | undefined
+E034	Tooltip	campo	positioning	PositioningOptions | undefined
+E034	Tooltip	campo	triggerValue	string | null | undefined
+E034	Tooltip	estado	data-current	—
+E034	Tooltip	estado	data-expanded	—
+E034	Tooltip	estado	data-part	—
+E034	Tooltip	estado	data-placement	—
+E034	Tooltip	estado	data-scope	—
+E034	Tooltip	estado	data-side	—
+E034	Tooltip	estado	data-state	—
+E034	Tooltip	estado	data-value	—
+E034	Tooltip	estilo	--arrow-background	—
+E034	Tooltip	estilo	--arrow-offset	—
+E034	Tooltip	estilo	--arrow-size	—
+E034	Tooltip	estilo	--arrow-size-half	—
+E034	Tooltip	estilo	--available-height	—
+E034	Tooltip	estilo	--available-width	—
+E034	Tooltip	estilo	--reference-height	—
+E034	Tooltip	estilo	--reference-width	—
+E034	Tooltip	estilo	--transform-origin	—
+E034	Tooltip	estilo	--x	—
+E034	Tooltip	estilo	--y	—
+E034	Tooltip	estilo	--z-index	—
+E034	Tooltip	evento	onOpenChange	—
+E034	Tooltip	evento	onTriggerValueChange	—
+E036	Toast	API	getCount	—
+E036	Toast	API	getToasts	—
+E036	Toast	API	subscribe	—
+E036	Toast	estado	data-mounted	—
+E036	Toast	estado	data-overlap	—
+E036	Toast	estado	data-part	—
+E036	Toast	estado	data-paused	—
+E036	Toast	estado	data-placement	—
+E036	Toast	estado	data-scope	—
+E036	Toast	estado	data-side	—
+E036	Toast	estado	data-state	—
+E036	Toast	estado	data-type	—
+E036	Toast	estilo	--first-height	—
+E036	Toast	estilo	--gap	—
+E036	Toast	estilo	--layer-index	—
+E036	Toast	estilo	--nested-layer-count	—
+E036	Toast	estilo	--viewport-offset-bottom	—
+E036	Toast	estilo	--viewport-offset-left	—
+E036	Toast	estilo	--viewport-offset-right	—
+E036	Toast	estilo	--viewport-offset-top	—
+E039	Progress (Circular)	API	indeterminate	boolean
+E039	Progress (Circular)	API	max	number
+E039	Progress (Circular)	API	min	number
+E039	Progress (Circular)	API	percent	number
+E039	Progress (Circular)	API	percentAsString	string
+E039	Progress (Circular)	API	setToMax	VoidFunction
+E039	Progress (Circular)	API	setToMin	VoidFunction
+E039	Progress (Circular)	API	setValue	—
+E039	Progress (Circular)	API	value	number | null
+E039	Progress (Circular)	API	valueAsString	string
+E039	Progress (Circular)	campo	defaultValue	number | null | undefined
+E039	Progress (Circular)	campo	dir	—
+E039	Progress (Circular)	campo	formatOptions	Intl.NumberFormatOptions | undefined
+E039	Progress (Circular)	campo	getRootNode	—
+E039	Progress (Circular)	campo	id	string
+E039	Progress (Circular)	campo	ids	ElementIds | undefined
+E039	Progress (Circular)	campo	locale	string | undefined
+E039	Progress (Circular)	campo	max	number | undefined
+E039	Progress (Circular)	campo	min	number | undefined
+E039	Progress (Circular)	campo	orientation	—
+E039	Progress (Circular)	campo	translations	IntlTranslations | undefined
+E039	Progress (Circular)	campo	value	number | null | undefined
+E039	Progress (Circular)	estado	data-orientation	—
+E039	Progress (Circular)	estado	data-part	—
+E039	Progress (Circular)	estado	data-scope	—
+E039	Progress (Circular)	estado	data-value	—
+E039	Progress (Circular)	evento	onValueChange	—
+E039	Progress (Linear)	API	indeterminate	boolean
+E039	Progress (Linear)	API	max	number
+E039	Progress (Linear)	API	min	number
+E039	Progress (Linear)	API	percent	number
+E039	Progress (Linear)	API	percentAsString	string
+E039	Progress (Linear)	API	setToMax	VoidFunction
+E039	Progress (Linear)	API	setToMin	VoidFunction
+E039	Progress (Linear)	API	setValue	—
+E039	Progress (Linear)	API	value	number | null
+E039	Progress (Linear)	API	valueAsString	string
+E039	Progress (Linear)	campo	defaultValue	number | null | undefined
+E039	Progress (Linear)	campo	dir	—
+E039	Progress (Linear)	campo	formatOptions	Intl.NumberFormatOptions | undefined
+E039	Progress (Linear)	campo	getRootNode	—
+E039	Progress (Linear)	campo	id	string
+E039	Progress (Linear)	campo	ids	ElementIds | undefined
+E039	Progress (Linear)	campo	locale	string | undefined
+E039	Progress (Linear)	campo	max	number | undefined
+E039	Progress (Linear)	campo	min	number | undefined
+E039	Progress (Linear)	campo	orientation	—
+E039	Progress (Linear)	campo	translations	IntlTranslations | undefined
+E039	Progress (Linear)	campo	value	number | null | undefined
+E039	Progress (Linear)	estado	data-orientation	—
+E039	Progress (Linear)	estado	data-part	—
+E039	Progress (Linear)	estado	data-scope	—
+E039	Progress (Linear)	estado	data-value	—
+E039	Progress (Linear)	estilo	--circumference	—
+E039	Progress (Linear)	estilo	--offset	—
+E039	Progress (Linear)	estilo	--percent	—
+E039	Progress (Linear)	estilo	--radius	—
+E039	Progress (Linear)	evento	onValueChange	—

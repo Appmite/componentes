@@ -1,0 +1,535 @@
+ID	entrada	grupo	identificador	tipo ou padrão observado
+A001	ActionBar	campo	buttonLabelBehavior	'show' | 'collapse' | 'hide'
+A001	ActionBar	campo	children	—
+A001	ActionBar	campo	disabledKeys	—
+A001	ActionBar	campo	isEmphasized	boolean
+A001	ActionBar	campo	items	—
+A001	ActionBar	campo	ref	—
+A001	ActionBar	campo	selectedItemCount	number | 'all'
+A001	ActionBar	evento	onAction	—
+A001	ActionBar	evento	onClearSelection	—
+A026	ColorArea	campo	colorAreaProps	DOMAttributes
+A026	ColorArea	campo	containerRef	—
+A026	ColorArea	campo	form	string
+A026	ColorArea	campo	inputXRef	—
+A026	ColorArea	campo	inputYRef	—
+A026	ColorArea	campo	ref	—
+A026	ColorArea	campo	size	DimensionValue
+A026	ColorArea	campo	thumbProps	DOMAttributes
+A026	ColorArea	campo	xInputProps	—
+A026	ColorArea	campo	xName	string
+A026	ColorArea	campo	yInputProps	—
+A026	ColorArea	campo	yName	string
+A027	ColorSlider	campo	contextualHelp	ReactNode
+A027	ColorSlider	campo	inputProps	—
+A027	ColorSlider	campo	inputRef	—
+A027	ColorSlider	campo	labelProps	DOMAttributes
+A027	ColorSlider	campo	outputProps	DOMAttributes
+A027	ColorSlider	campo	showValueLabel	boolean
+A027	ColorSlider	campo	thumbProps	DOMAttributes
+A027	ColorSlider	campo	trackProps	DOMAttributes
+A027	ColorSlider	campo	trackRef	—
+A028	ColorWheel	campo	innerRadius	number
+A028	ColorWheel	campo	inputProps	—
+A028	ColorWheel	campo	outerRadius	number
+A028	ColorWheel	campo	size	DimensionValue
+A028	ColorWheel	campo	thumbProps	DOMAttributes
+A028	ColorWheel	campo	trackProps	DOMAttributes
+A032	LogicButton	campo	variant	'and' | 'or'
+B001	ButtonGroup	campo	align	Alignment | 'center'
+B001	ButtonGroup	campo	children	ReactNode
+B001	ButtonGroup	campo	isDisabled	boolean
+B001	ButtonGroup	campo	orientation	Orientation
+B002	ToggleButton	campo	defaultSelected	boolean
+B002	ToggleButton	campo	isDisabled	boolean
+B002	ToggleButton	campo	isEmphasized	boolean
+B002	ToggleButton	campo	isSelected	boolean
+B002	ToggleButton	evento	onChange	—
+B003	ActionGroup	campo	actionGroupProps	DOMAttributes
+B003	ActionGroup	campo	buttonLabelBehavior	'show' | 'collapse' | 'hide'
+B003	ActionGroup	campo	children	—
+B003	ActionGroup	campo	density	'compact' | 'regular'
+B003	ActionGroup	campo	disabledKeys	—
+B003	ActionGroup	campo	isDisabled	boolean
+B003	ActionGroup	campo	isEmphasized	boolean
+B003	ActionGroup	campo	isJustified	boolean
+B003	ActionGroup	campo	isQuiet	boolean
+B003	ActionGroup	campo	items	—
+B003	ActionGroup	campo	orientation	Orientation
+B003	ActionGroup	campo	overflowMode	'wrap' | 'collapse'
+B003	ActionGroup	campo	ref	—
+B003	ActionGroup	campo	staticColor	'white' | 'black'
+B003	ActionGroup	campo	summaryIcon	ReactElement
+B003	ActionGroup	evento	onAction	—
+B011	Accordion	campo	children	React.ReactNode
+B011	Accordion	campo	isQuiet	boolean
+B011	Accordion	campo	level	number
+B015	AlertDialog	campo	autoFocusButton	'cancel' | 'primary' | 'secondary'
+B015	AlertDialog	campo	cancelLabel	string
+B015	AlertDialog	campo	children	ReactNode
+B015	AlertDialog	campo	isPrimaryActionDisabled	boolean
+B015	AlertDialog	campo	isSecondaryActionDisabled	boolean
+B015	AlertDialog	campo	primaryActionLabel	string
+B015	AlertDialog	campo	secondaryActionLabel	string
+B015	AlertDialog	campo	title	string
+B015	AlertDialog	campo	variant	'confirmation' | 'information' | 'destructive' | 'error' | 'warning'
+B015	AlertDialog	evento	onCancel	—
+B015	AlertDialog	evento	onPrimaryAction	—
+B015	AlertDialog	evento	onSecondaryAction	—
+B018	ListBox	campo	autoFocus	boolean | FocusStrategy
+B018	ListBox	campo	escapeKeyBehavior	'clearSelection' | 'none'
+B018	ListBox	campo	isVirtualized	boolean
+B018	ListBox	campo	keyboardDelegate	KeyboardDelegate
+B018	ListBox	campo	label	ReactNode
+B018	ListBox	campo	labelProps	DOMAttributes
+B018	ListBox	campo	layoutDelegate	LayoutDelegate
+B018	ListBox	campo	linkBehavior	'action' | 'selection' | 'override'
+B018	ListBox	campo	listBoxProps	DOMAttributes
+B018	ListBox	campo	orientation	Orientation
+B018	ListBox	campo	ref	—
+B018	ListBox	campo	selectionBehavior	SelectionBehavior
+B018	ListBox	campo	shouldFocusOnHover	boolean
+B018	ListBox	campo	shouldFocusWrap	boolean
+B018	ListBox	campo	shouldSelectOnPressUp	boolean
+B018	ListBox	campo	shouldUseVirtualFocus	boolean
+B018	ListBox	evento	onAction	—
+B019	CheckboxGroup	campo	children	—
+B019	CheckboxGroup	campo	descriptionProps	DOMAttributes
+B019	CheckboxGroup	campo	errorMessageProps	DOMAttributes
+B019	CheckboxGroup	campo	groupProps	DOMAttributes
+B019	CheckboxGroup	campo	isEmphasized	boolean
+B019	CheckboxGroup	campo	labelProps	DOMAttributes
+B019	CheckboxGroup	campo	orientation	Orientation
+B023	TagGroup	campo	actionLabel	string
+B023	TagGroup	campo	descriptionProps	DOMAttributes
+B023	TagGroup	campo	errorMessage	ReactNode
+B023	TagGroup	campo	errorMessageProps	DOMAttributes
+B023	TagGroup	campo	escapeKeyBehavior	'clearSelection' | 'none'
+B023	TagGroup	campo	gridProps	DOMAttributes
+B023	TagGroup	campo	keyboardDelegate	KeyboardDelegate
+B023	TagGroup	campo	labelProps	DOMAttributes
+B023	TagGroup	campo	maxRows	number
+B023	TagGroup	campo	ref	—
+B023	TagGroup	campo	renderEmptyState	—
+B023	TagGroup	campo	selectionBehavior	SelectionBehavior
+B023	TagGroup	campo	shouldSelectOnPressUp	boolean
+B023	TagGroup	evento	onAction	—
+B023	TagGroup	evento	onRemove	—
+B028	TimeField	campo	isQuiet	boolean
+B028	TimeField	campo	ref	—
+B029	Calendar	campo	createCalendar	—
+B029	Calendar	campo	ref	—
+B029	Calendar	campo	visibleMonths	number
+B030	DateRangePicker	campo	buttonProps	AriaButtonProps
+B030	DateRangePicker	campo	calendarProps	—
+B030	DateRangePicker	campo	descriptionProps	DOMAttributes
+B030	DateRangePicker	campo	dialogProps	AriaDialogProps
+B030	DateRangePicker	campo	endFieldProps	—
+B030	DateRangePicker	campo	errorMessageProps	DOMAttributes
+B030	DateRangePicker	campo	groupProps	GroupDOMAttributes
+B030	DateRangePicker	campo	labelProps	DOMAttributes
+B030	DateRangePicker	campo	ref	—
+B030	DateRangePicker	campo	startFieldProps	—
+B030	RangeCalendar	campo	commitBehavior	'clear' | 'reset' | 'select'
+B030	RangeCalendar	campo	createCalendar	—
+B030	RangeCalendar	campo	ref	—
+B030	RangeCalendar	campo	visibleMonths	number
+B031	Slider	campo	fillOffset	number
+B031	Slider	campo	groupProps	DOMAttributes
+B031	Slider	campo	isFilled	boolean
+B031	Slider	campo	labelProps	—
+B031	Slider	campo	outputProps	—
+B031	Slider	campo	trackGradient	—
+B031	Slider	campo	trackProps	DOMAttributes
+B032	RangeSlider	campo	endName	string
+B032	RangeSlider	campo	form	string
+B032	RangeSlider	campo	startName	string
+B034	ColorField	campo	channel	ColorChannel
+B034	ColorField	campo	colorSpace	ColorSpace
+B034	ColorField	campo	descriptionProps	DOMAttributes
+B034	ColorField	campo	errorMessageProps	DOMAttributes
+B034	ColorField	campo	inputProps	—
+B034	ColorField	campo	isQuiet	boolean
+B034	ColorField	campo	isWheelDisabled	boolean
+B034	ColorField	campo	labelProps	—
+B034	ColorPicker	campo	children	ReactNode
+B034	ColorPicker	campo	label	ReactNode
+B034	ColorPicker	campo	rounding	'default' | 'none' | 'full'
+B034	ColorPicker	campo	size	'XS' | 'S' | 'M' | 'L'
+B035	ColorSwatch	campo	color	string | Color
+B035	ColorSwatch	campo	colorName	string
+B035	ColorSwatch	campo	colorSwatchProps	—
+B035	ColorSwatch	campo	rounding	'default' | 'none' | 'full'
+B035	ColorSwatch	campo	size	'XS' | 'S' | 'M' | 'L'
+B035	ColorSwatchPicker	campo	children	ReactNode
+B035	ColorSwatchPicker	campo	density	'compact' | 'regular' | 'spacious'
+B035	ColorSwatchPicker	campo	rounding	'none' | 'default' | 'full'
+B035	ColorSwatchPicker	campo	size	'XS' | 'S' | 'M' | 'L'
+B036	DropZone	campo	children	ReactNode
+B036	DropZone	campo	isFilled	boolean
+B036	DropZone	campo	replaceMessage	string
+B038	StatusLight	campo	children	ReactNode
+B038	StatusLight	campo	isDisabled	boolean
+B038	StatusLight	campo	role	'status'
+B038	StatusLight	campo	variant	'positive' | 'negative' | 'notice' | 'info' | 'neutral' | 'celery' | 'chartreuse' | 'yellow' | 'magenta' | 'fuchsia' | 'purple' | 'indigo' | 'seafoam'
+B039	Meter	campo	labelProps	DOMAttributes
+B039	Meter	campo	meterProps	DOMAttributes
+B039	Meter	campo	variant	'informative' | 'positive' | 'warning' | 'critical'
+B041	ListView	campo	density	'compact' | 'regular' | 'spacious'
+B041	ListView	campo	dragAndDropHooks	—
+B041	ListView	campo	isQuiet	boolean
+B041	ListView	campo	loadingState	LoadingState
+B041	ListView	campo	overflowMode	'truncate' | 'wrap'
+B041	ListView	campo	ref	—
+B041	ListView	campo	renderEmptyState	—
+B041	ListView	evento	onAction	—
+B042	LabeledValue	campo	formatOptions	Intl.DateTimeFormatOptions
+B042	LabeledValue	campo	label	ReactNode
+B042	LabeledValue	campo	value	T
+B043	TreeView	campo	children	ReactNode
+B043	TreeView	campo	ref	—
+B043	TreeView	campo	renderEmptyState	—
+B043	TreeView	evento	onAction	—
+B051	Keyboard	campo	allowComposing	boolean
+B051	Keyboard	campo	allowRepeats	boolean
+B051	Keyboard	campo	children	ReactNode
+B051	Keyboard	campo	isDisabled	boolean
+B051	Keyboard	campo	keyboardProps	DOMAttributes
+B051	Keyboard	campo	shortcuts	KeyboardShortcutBindings
+B051	Keyboard	campo	slot	string
+B064	ContextualHelp	campo	children	ReactNode
+B064	ContextualHelp	campo	placement	Placement
+B064	ContextualHelp	campo	variant	'help' | 'info'
+B069	VisuallyHidden	campo	children	—
+B069	VisuallyHidden	campo	elementType	—
+B069	VisuallyHidden	campo	isFocusable	—
+E001	ActionButton	campo	isQuiet	boolean
+E001	ActionButton	campo	staticColor	'white' | 'black'
+E001	Button	campo	aria-controls	string
+E001	Button	campo	aria-current	boolean | 'true' | 'false' | 'page' | 'step' | 'location' | 'date' | 'time'
+E001	Button	campo	aria-disabled	boolean | 'true' | 'false'
+E001	Button	campo	aria-expanded	boolean | 'true' | 'false'
+E001	Button	campo	aria-haspopup	boolean | 'menu' | 'listbox' | 'tree' | 'grid' | 'dialog' | 'true' | 'false'
+E001	Button	campo	aria-pressed	boolean | 'true' | 'false' | 'mixed'
+E001	Button	campo	buttonProps	T
+E001	Button	campo	children	ReactNode
+E001	Button	campo	elementType	—
+E001	Button	campo	form	string
+E001	Button	campo	formAction	—
+E001	Button	campo	formEncType	string
+E001	Button	campo	formMethod	string
+E001	Button	campo	formNoValidate	boolean
+E001	Button	campo	formTarget	string
+E001	Button	campo	href	string
+E001	Button	campo	isDisabled	boolean
+E001	Button	campo	isPending	boolean
+E001	Button	campo	isPressed	boolean
+E001	Button	campo	isQuiet	boolean
+E001	Button	campo	name	string
+E001	Button	campo	preventFocusOnPress	boolean
+E001	Button	campo	ref	—
+E001	Button	campo	rel	string
+E001	Button	campo	staticColor	'white' | 'black'
+E001	Button	campo	style	'fill' | 'outline'
+E001	Button	campo	target	string
+E001	Button	campo	type	'button' | 'submit' | 'reset'
+E001	Button	campo	value	string
+E001	Button	campo	variant	'accent' | 'primary' | 'secondary' | 'negative' | LegacyButtonVariant
+E002	Link	campo	aria-current	boolean | 'true' | 'false' | 'page' | 'step' | 'location' | 'date' | 'time'
+E002	Link	campo	children	ReactNode
+E002	Link	campo	elementType	string
+E002	Link	campo	isDisabled	boolean
+E002	Link	campo	isPressed	boolean
+E002	Link	campo	isQuiet	boolean
+E002	Link	campo	linkProps	DOMAttributes
+E002	Link	campo	variant	'primary' | 'secondary' | 'overBackground'
+E003	ActionMenu	campo	autoFocus	boolean
+E003	ActionMenu	campo	isDisabled	boolean
+E003	ActionMenu	campo	isQuiet	boolean
+E003	ActionMenu	campo	ref	—
+E003	ActionMenu	evento	onAction	—
+E003	Menu	campo	autoFocus	boolean | FocusStrategy
+E003	Menu	campo	children	ReactNode
+E003	Menu	campo	escapeKeyBehavior	'clearSelection' | 'none'
+E003	Menu	campo	hasOpenSubmenu	boolean
+E003	Menu	campo	isSubmenu	boolean
+E003	Menu	campo	isVirtualized	boolean
+E003	Menu	campo	keyboardDelegate	KeyboardDelegate
+E003	Menu	campo	menuProps	DOMAttributes
+E003	Menu	campo	menuRef	—
+E003	Menu	campo	parentMenuTreeState	—
+E003	Menu	campo	ref	—
+E003	Menu	campo	rootMenuTriggerState	RootMenuTriggerState
+E003	Menu	campo	shouldFocusWrap	boolean
+E003	Menu	campo	shouldUseVirtualFocus	boolean
+E003	Menu	campo	wrapperKeyDown	—
+E003	Menu	evento	onAction	—
+E003	Menu	evento	onBackButtonPress	—
+E003	Menu	evento	onClose	—
+E003	MenuTrigger	campo	align	Alignment
+E003	MenuTrigger	campo	children	—
+E003	MenuTrigger	campo	closeOnSelect	boolean
+E003	MenuTrigger	campo	direction	'bottom' | 'top' | 'left' | 'right' | 'start' | 'end'
+E003	MenuTrigger	campo	isDisabled	boolean
+E003	MenuTrigger	campo	menuProps	—
+E003	MenuTrigger	campo	menuTriggerProps	AriaButtonProps
+E003	MenuTrigger	campo	shouldFlip	boolean
+E003	MenuTrigger	campo	trigger	MenuTriggerType
+E003	MenuTrigger	campo	type	'menu' | 'listbox'
+E005	Breadcrumbs	campo	autoFocusCurrent	boolean
+E005	Breadcrumbs	campo	children	—
+E005	Breadcrumbs	campo	isDisabled	boolean
+E005	Breadcrumbs	campo	isMultiline	boolean
+E005	Breadcrumbs	campo	navProps	DOMAttributes
+E005	Breadcrumbs	campo	showRoot	boolean
+E005	Breadcrumbs	campo	size	'S' | 'M' | 'L'
+E005	Breadcrumbs	evento	onAction	—
+E006	Tabs	campo	children	ReactNode
+E006	Tabs	campo	defaultSelectedKey	Key
+E006	Tabs	campo	density	'compact' | 'regular'
+E006	Tabs	campo	disabledKeys	—
+E006	Tabs	campo	isDisabled	boolean
+E006	Tabs	campo	isEmphasized	boolean
+E006	Tabs	campo	isQuiet	boolean
+E006	Tabs	campo	items	—
+E006	Tabs	campo	keyboardActivation	'automatic' | 'manual'
+E006	Tabs	campo	orientation	Orientation
+E006	Tabs	campo	ref	—
+E006	Tabs	campo	selectedKey	Key
+E006	Tabs	evento	onSelectionChange	—
+E008	Icon	campo	aria-hidden	boolean | 'false' | 'true'
+E008	Icon	campo	aria-label	string
+E008	Icon	campo	children	—
+E008	Icon	campo	color	IconColorValue
+E008	Icon	campo	size	'XXS' | 'XS' | 'S' | 'M' | 'L' | 'XL' | 'XXL'
+E008	Icon	campo	slot	string
+E009	Heading	campo	children	ReactNode
+E009	Heading	campo	level	1 | 2 | 3 | 4 | 5 | 6
+E009	Heading	campo	slot	string
+E009	Text	campo	children	ReactNode
+E009	Text	campo	slot	string
+E010	Image	campo	alt	string
+E010	Image	campo	crossOrigin	'anonymous' | 'use-credentials'
+E010	Image	campo	objectFit	any
+E010	Image	campo	slot	string
+E010	Image	campo	src	string
+E010	Image	evento	onError	—
+E010	Image	evento	onLoad	—
+E011	Avatar	campo	alt	string
+E011	Avatar	campo	isDisabled	boolean
+E011	Avatar	campo	size	—
+E011	Avatar	campo	src	string
+E012	Divider	campo	orientation	Orientation
+E012	Divider	campo	size	'S' | 'M' | 'L'
+E012	Divider	campo	slot	string
+E015	TableView	campo	density	'compact' | 'regular' | 'spacious'
+E015	TableView	campo	disabledBehavior	DisabledBehavior
+E015	TableView	campo	dragAndDropHooks	—
+E015	TableView	campo	isQuiet	boolean
+E015	TableView	campo	overflowMode	'wrap' | 'truncate'
+E015	TableView	campo	ref	—
+E015	TableView	campo	renderEmptyState	—
+E015	TableView	evento	onAction	—
+E015	TableView	evento	onResize	—
+E015	TableView	evento	onResizeEnd	—
+E015	TableView	evento	onResizeStart	—
+E016	Form	campo	children	—
+E016	Form	campo	isDisabled	boolean
+E016	Form	campo	isEmphasized	boolean
+E016	Form	campo	isQuiet	boolean
+E016	Form	campo	isReadOnly	boolean
+E016	Form	campo	isRequired	boolean
+E016	Form	campo	validationBehavior	'aria' | 'native'
+E016	Form	campo	validationState	ValidationState
+E019	TextField	campo	aria-activedescendant	string
+E019	TextField	campo	aria-autocomplete	'none' | 'inline' | 'list' | 'both'
+E019	TextField	campo	aria-controls	string
+E019	TextField	campo	aria-haspopup	boolean | 'false' | 'true' | 'menu' | 'listbox' | 'tree' | 'grid' | 'dialog'
+E019	TextField	campo	autoCapitalize	'off' | 'none' | 'on' | 'sentences' | 'words' | 'characters'
+E019	TextField	campo	descriptionProps	DOMAttributes
+E019	TextField	campo	enterKeyHint	'enter' | 'done' | 'go' | 'next' | 'previous' | 'search' | 'send'
+E019	TextField	campo	errorMessageProps	DOMAttributes
+E019	TextField	campo	icon	ReactElement | null
+E019	TextField	campo	inputElementType	T
+E019	TextField	campo	inputProps	—
+E019	TextField	campo	isQuiet	boolean
+E019	TextField	campo	labelProps	—
+E019	TextField	método	getInputElement	T | null
+E019	TextField	método	select	void
+E020	TextArea	campo	icon	ReactElement | null
+E020	TextArea	campo	isQuiet	boolean
+E021	SearchField	campo	clearButtonProps	AriaButtonProps
+E021	SearchField	campo	descriptionProps	DOMAttributes
+E021	SearchField	campo	enterKeyHint	'enter' | 'done' | 'go' | 'next' | 'previous' | 'search' | 'send'
+E021	SearchField	campo	errorMessageProps	DOMAttributes
+E021	SearchField	campo	inputProps	—
+E021	SearchField	campo	labelProps	—
+E021	SearchField	campo	ref	—
+E021	SearchField	campo	type	—
+E023	NumberField	campo	decrementAriaLabel	string
+E023	NumberField	campo	decrementButtonProps	AriaButtonProps
+E023	NumberField	campo	descriptionProps	DOMAttributes
+E023	NumberField	campo	errorMessageProps	DOMAttributes
+E023	NumberField	campo	groupProps	GroupDOMAttributes
+E023	NumberField	campo	hideStepper	boolean
+E023	NumberField	campo	incrementAriaLabel	string
+E023	NumberField	campo	incrementButtonProps	AriaButtonProps
+E023	NumberField	campo	inputProps	—
+E023	NumberField	campo	isQuiet	boolean
+E023	NumberField	campo	isWheelDisabled	boolean
+E023	NumberField	campo	labelProps	—
+E024	Picker	campo	align	Alignment
+E024	Picker	campo	autoFocus	boolean
+E024	Picker	campo	direction	'bottom' | 'top'
+E024	Picker	campo	isQuiet	boolean
+E024	Picker	campo	menuWidth	DimensionValue
+E024	Picker	campo	ref	—
+E024	Picker	campo	shouldFlip	boolean
+E025	ComboBox	campo	align	'start' | 'end'
+E025	ComboBox	campo	buttonProps	AriaButtonProps
+E025	ComboBox	campo	buttonRef	—
+E025	ComboBox	campo	descriptionProps	DOMAttributes
+E025	ComboBox	campo	direction	'bottom' | 'top'
+E025	ComboBox	campo	errorMessageProps	DOMAttributes
+E025	ComboBox	campo	formValue	'text' | 'key'
+E025	ComboBox	campo	inputProps	—
+E025	ComboBox	campo	inputRef	—
+E025	ComboBox	campo	isQuiet	boolean
+E025	ComboBox	campo	keyboardDelegate	KeyboardDelegate
+E025	ComboBox	campo	labelElementType	ElementType
+E025	ComboBox	campo	labelProps	DOMAttributes
+E025	ComboBox	campo	layoutDelegate	LayoutDelegate
+E025	ComboBox	campo	listBoxProps	—
+E025	ComboBox	campo	listBoxRef	—
+E025	ComboBox	campo	loadingState	LoadingState
+E025	ComboBox	campo	menuTrigger	MenuTriggerAction
+E025	ComboBox	campo	menuWidth	DimensionValue
+E025	ComboBox	campo	popoverRef	—
+E025	ComboBox	campo	ref	—
+E025	ComboBox	campo	shouldFlip	boolean
+E025	ComboBox	campo	shouldFocusWrap	boolean
+E025	ComboBox	campo	valueProps	DOMAttributes
+E026	Checkbox	campo	descriptionProps	—
+E026	Checkbox	campo	errorMessageProps	—
+E026	Checkbox	campo	inputProps	—
+E026	Checkbox	campo	isDisabled	boolean
+E026	Checkbox	campo	isEmphasized	boolean
+E026	Checkbox	campo	isIndeterminate	boolean
+E026	Checkbox	campo	isPressed	boolean
+E026	Checkbox	campo	isReadOnly	boolean
+E026	Checkbox	campo	isSelected	boolean
+E026	Checkbox	campo	labelProps	—
+E026	Checkbox	campo	slot	string | null
+E027	RadioGroup	campo	children	—
+E027	RadioGroup	campo	descriptionProps	DOMAttributes
+E027	RadioGroup	campo	errorMessageProps	DOMAttributes
+E027	RadioGroup	campo	isEmphasized	boolean
+E027	RadioGroup	campo	labelProps	DOMAttributes
+E027	RadioGroup	campo	radioGroupProps	DOMAttributes
+E028	Switch	campo	aria-controls	string
+E028	Switch	campo	descriptionProps	—
+E028	Switch	campo	errorMessageProps	—
+E028	Switch	campo	inputProps	—
+E028	Switch	campo	isDisabled	boolean
+E028	Switch	campo	isEmphasized	boolean
+E028	Switch	campo	isPressed	boolean
+E028	Switch	campo	isReadOnly	boolean
+E028	Switch	campo	isSelected	boolean
+E028	Switch	campo	labelProps	—
+E029	DateField	campo	ariaDescribedBy	string
+E029	DateField	campo	ariaLabel	string
+E029	DateField	campo	ariaLabelledBy	string
+E029	DateField	campo	autoComplete	string
+E029	DateField	campo	descriptionProps	DOMAttributes
+E029	DateField	campo	errorMessageProps	DOMAttributes
+E029	DateField	campo	fieldProps	GroupDOMAttributes
+E029	DateField	campo	focusManager	FocusManager
+E029	DateField	campo	inputProps	—
+E029	DateField	campo	inputRef	—
+E029	DateField	campo	isQuiet	boolean
+E029	DateField	campo	labelProps	DOMAttributes
+E029	DateField	campo	ref	—
+E029	DateField	campo	showFormatHelpText	boolean
+E030	DatePicker	campo	autoComplete	string
+E030	DatePicker	campo	buttonProps	AriaButtonProps
+E030	DatePicker	campo	calendarProps	—
+E030	DatePicker	campo	createCalendar	—
+E030	DatePicker	campo	descriptionProps	DOMAttributes
+E030	DatePicker	campo	dialogProps	AriaDialogProps
+E030	DatePicker	campo	errorMessageProps	DOMAttributes
+E030	DatePicker	campo	fieldProps	—
+E030	DatePicker	campo	groupProps	GroupDOMAttributes
+E030	DatePicker	campo	labelProps	DOMAttributes
+E030	DatePicker	campo	maxVisibleMonths	number
+E030	DatePicker	campo	ref	—
+E030	DatePicker	campo	shouldFlip	boolean
+E031	FileTrigger	campo	acceptDirectory	boolean
+E031	FileTrigger	campo	acceptedFileTypes	—
+E031	FileTrigger	campo	allowsMultiple	boolean
+E031	FileTrigger	campo	children	ReactNode
+E031	FileTrigger	campo	defaultCamera	'user' | 'environment'
+E031	FileTrigger	evento	onSelect	—
+E032	Dialog	campo	children	ReactNode
+E032	Dialog	campo	contentProps	DOMAttributes
+E032	Dialog	campo	dialogProps	DOMAttributes
+E032	Dialog	campo	isDismissable	boolean
+E032	Dialog	campo	isEntering	boolean
+E032	Dialog	campo	role	'dialog' | 'alertdialog'
+E032	Dialog	campo	size	'S' | 'M' | 'L'
+E032	Dialog	campo	titleProps	DOMAttributes
+E032	Dialog	evento	onDismiss	—
+E032	DialogContainer	campo	children	ReactNode
+E032	DialogContainer	campo	isDismissable	boolean
+E032	DialogContainer	campo	isKeyboardDismissDisabled	boolean
+E032	DialogContainer	campo	type	'modal' | 'fullscreen' | 'fullscreenTakeover'
+E032	DialogContainer	evento	onDismiss	—
+E032	DialogTrigger	campo	children	—
+E032	DialogTrigger	campo	hideArrow	boolean
+E032	DialogTrigger	campo	isDismissable	boolean
+E032	DialogTrigger	campo	isKeyboardDismissDisabled	boolean
+E032	DialogTrigger	campo	mobileType	'modal' | 'tray' | 'fullscreen' | 'fullscreenTakeover'
+E032	DialogTrigger	campo	targetRef	—
+E032	DialogTrigger	campo	type	'modal' | 'popover' | 'tray' | 'fullscreen' | 'fullscreenTakeover'
+E034	Tooltip	campo	children	ReactNode
+E034	Tooltip	campo	isOpen	boolean
+E034	Tooltip	campo	placement	'start' | 'end' | 'right' | 'left' | 'top' | 'bottom'
+E034	Tooltip	campo	showIcon	boolean
+E034	Tooltip	campo	tooltipProps	DOMAttributes
+E034	Tooltip	campo	variant	'neutral' | 'positive' | 'negative' | 'info'
+E035	InlineAlert	campo	autoFocus	boolean
+E035	InlineAlert	campo	children	ReactNode
+E035	InlineAlert	campo	variant	'neutral' | 'info' | 'positive' | 'notice' | 'negative'
+E036	Toast	campo	actionLabel	string
+E036	Toast	campo	children	string
+E036	Toast	campo	closeButtonProps	AriaButtonProps
+E036	Toast	campo	contentProps	DOMAttributes
+E036	Toast	campo	descriptionProps	DOMAttributes
+E036	Toast	campo	info	—
+E036	Toast	campo	negative	—
+E036	Toast	campo	positive	—
+E036	Toast	campo	shouldCloseOnAction	boolean
+E036	Toast	campo	state	—
+E036	Toast	campo	titleProps	DOMAttributes
+E036	Toast	campo	toast	—
+E036	Toast	campo	toastProps	DOMAttributes
+E036	Toast	campo	variant	'positive' | 'negative' | 'info' | 'neutral'
+E036	Toast	evento	onAction	—
+E037	Badge	campo	children	ReactNode
+E037	Badge	campo	variant	'neutral' | 'info' | 'positive' | 'negative' | 'indigo' | 'yellow' | 'magenta' | 'fuchsia' | 'purple' | 'seafoam'
+E039	ProgressBar	campo	formatOptions	Intl.NumberFormatOptions
+E039	ProgressBar	campo	isIndeterminate	boolean
+E039	ProgressBar	campo	label	ReactNode
+E039	ProgressBar	campo	labelProps	DOMAttributes
+E039	ProgressBar	campo	maxValue	number
+E039	ProgressBar	campo	minValue	number
+E039	ProgressBar	campo	progressBarProps	DOMAttributes
+E039	ProgressBar	campo	value	number
+E039	ProgressBar	campo	valueLabel	ReactNode
+E039	ProgressCircle	campo	isIndeterminate	boolean
+E039	ProgressCircle	campo	maxValue	number
+E039	ProgressCircle	campo	minValue	number
+E039	ProgressCircle	campo	size	'S' | 'M' | 'L'
+E039	ProgressCircle	campo	staticColor	'white' | 'black'
+E039	ProgressCircle	campo	value	number
+E039	ProgressCircle	campo	variant	'overBackground'
+E041	IllustratedMessage	campo	children	ReactNode

@@ -1,0 +1,422 @@
+ID	entrada	grupo	identificador	tipo ou padrão observado
+A003	sheet	atributo	modal	boolean
+A003	sheet	atributo	open	boolean
+A003	sheet	atributo	position	'top' | 'right' | 'bottom' | 'left' / padrão right
+A003	sheet	campo	modal	boolean
+A003	sheet	campo	open	boolean
+A003	sheet	campo	position	'top' | 'right' | 'bottom' | 'left'
+A003	sheet	estilo	--ui-sheet-drag-offset	—
+A003	sheet	evento	ui-close	CustomEvent<SheetEventDetail>
+A003	sheet	evento	ui-dismiss	CustomEvent<SheetEventDetail>
+A003	sheet	evento	ui-open	CustomEvent<SheetEventDetail>
+A004	context-menu	campo	bottom	number
+A004	context-menu	campo	clientX	number
+A004	context-menu	campo	clientY	number
+A004	context-menu	campo	elementName	string
+A004	context-menu	campo	feature	'popover'
+A004	context-menu	campo	generatedId	string
+A004	context-menu	campo	host	ContextMenuElementLike
+A004	context-menu	campo	id	string
+A004	context-menu	campo	key	string
+A004	context-menu	campo	left	number
+A004	context-menu	campo	menu	ContextMenuElementLike | null
+A004	context-menu	campo	menuId	string
+A004	context-menu	campo	missing	—
+A004	context-menu	campo	open	boolean
+A004	context-menu	campo	shiftKey	boolean
+A004	context-menu	campo	source	ContextMenuOpenSource
+A004	context-menu	campo	status	'unsupported'
+A004	context-menu	campo	supportsPopover	boolean
+A004	context-menu	campo	target	ContextMenuElementLike | null
+A004	context-menu	campo	ui-context-menu	UIContextMenuElement
+A004	context-menu	campo	x	number
+A004	context-menu	campo	y	number
+A004	context-menu	estilo	--ui-context-menu-inset	—
+A004	context-menu	estilo	--ui-context-menu-x	—
+A004	context-menu	estilo	--ui-context-menu-y	—
+A004	context-menu	evento	ui-close	CustomEvent<ContextMenuToggleDetail>
+A004	context-menu	evento	ui-open	CustomEvent<ContextMenuToggleDetail>
+A004	context-menu	método	getAttribute	string | null
+A004	context-menu	método	hasAttribute	boolean
+A004	context-menu	método	setAttribute	void
+B002	toggle	seletor	ui-toggle-group	—
+B005	toolbar	atributo	orientation	'horizontal' | 'vertical' / padrão horizontal
+B005	toolbar	campo	activeIndex	number | null
+B005	toolbar	campo	elementName	string
+B005	toolbar	campo	host	ToolbarHostLike
+B005	toolbar	campo	items	—
+B005	toolbar	campo	missing	—
+B005	toolbar	campo	orientation	'horizontal' | 'vertical'
+B005	toolbar	campo	status	'enhanced'
+B005	toolbar	campo	ui-toolbar	UIToolbarElement
+B005	toolbar	método	focus	void
+B005	toolbar	método	getAttribute	string | null
+B005	toolbar	método	hasAttribute	boolean
+B005	toolbar	método	matches	boolean
+B005	toolbar	método	removeAttribute	void
+B005	toolbar	método	setAttribute	void
+B007	copy-button	atributo	copied-message	string
+B007	copy-button	atributo	feedback-duration	number / padrão 1800
+B007	copy-button	atributo	from	string
+B007	copy-button	atributo	value	string
+B007	copy-button	campo	copiedMessage	string
+B007	copy-button	campo	elementName	string
+B007	copy-button	campo	feedbackDuration	string
+B007	copy-button	campo	from	string
+B007	copy-button	campo	localName	string
+B007	copy-button	campo	ownerDocument	—
+B007	copy-button	campo	reason	CopyFailureReason | null
+B007	copy-button	campo	status	'copied' | 'failed'
+B007	copy-button	campo	textContent	string | null
+B007	copy-button	campo	ui-copy-button	UICopyButtonElement
+B007	copy-button	campo	value	unknown
+B007	copy-button	classe	ui-button	—
+B007	copy-button	estilo	--copied	—
+B007	copy-button	evento	ui-before-copy	CustomEvent<CopyProposalDetail>
+B007	copy-button	evento	ui-copy	CustomEvent<CopyDetail>
+B007	copy-button	método	getAttribute	string | null
+B007	copy-button	método	getElementById	CopySourceLike | null
+B007	copy-button	método	respondWith	void
+B007	copy-button	método	writeText	—
+B013	popover	atributo	placement	'bottom' | 'top' | 'right' | 'left' / padrão bottom
+B013	popover	atributo	role	'dialog' | 'menu' | 'listbox' | 'tooltip' / padrão dialog
+B013	popover	campo	anchorName	string
+B013	popover	campo	content	PopoverContentLike | null
+B013	popover	campo	contentId	string
+B013	popover	campo	elementName	string
+B013	popover	campo	feature	'popover'
+B013	popover	campo	generatedId	string
+B013	popover	campo	host	PopoverElementLike
+B013	popover	campo	id	string
+B013	popover	campo	missing	—
+B013	popover	campo	placement	'bottom' | 'top' | 'right' | 'left'
+B013	popover	campo	role	PopoverRole
+B013	popover	campo	roleValue	'dialog' | 'menu' | 'listbox' | 'tooltip'
+B013	popover	campo	status	'unsupported'
+B013	popover	campo	supportsPopover	boolean
+B013	popover	campo	trigger	PopoverTriggerLike | null
+B013	popover	campo	ui-popover	UIPopoverElement
+B013	popover	estilo	--ui-anchor	—
+B013	popover	estilo	--ui-floating-offset	—
+B013	popover	método	getAttribute	string | null
+B013	popover	método	hasAttribute	boolean
+B013	popover	método	removeAttribute	void
+B013	popover	método	setAttribute	void
+B018	listbox	atributo	disabled	boolean
+B018	listbox	atributo	multiple	boolean
+B018	listbox	atributo	name	string
+B018	listbox	atributo	page-size	number
+B018	listbox	atributo	required	boolean
+B018	listbox	atributo	value	string
+B018	listbox	campo	defaultValue	string
+B018	listbox	campo	disabled	boolean
+B018	listbox	campo	multiple	boolean
+B018	listbox	campo	name	string
+B018	listbox	campo	pageSize	string
+B018	listbox	campo	required	boolean
+B018	listbox	campo	value	string
+B018	listbox	estilo	--ui-collection-surface-inline-size	—
+B018	listbox	evento	ui-before-change	CustomEvent<ListboxChangeDetail>
+B018	listbox	evento	ui-change	CustomEvent<ListboxChangeDetail>
+B018	listbox	evento	ui-page	CustomEvent<ListboxPageDetail>
+B019	choice-groups	seletor	ui-checkbox-group	—
+B019	choice-groups	seletor	ui-radio-group	—
+B027	otp-field	atributo	disabled	boolean
+B027	otp-field	atributo	length	number
+B027	otp-field	atributo	name	string
+B027	otp-field	atributo	required	boolean
+B027	otp-field	atributo	value	string
+B027	otp-field	campo	cells	—
+B027	otp-field	campo	complete	boolean
+B027	otp-field	campo	defaultValue	string
+B027	otp-field	campo	disabled	boolean
+B027	otp-field	campo	elementName	string
+B027	otp-field	campo	focusIndex	number
+B027	otp-field	campo	form	HTMLFormElement | null
+B027	otp-field	campo	formAssociated	boolean
+B027	otp-field	campo	labels	NodeList | null
+B027	otp-field	campo	length	string
+B027	otp-field	campo	name	string
+B027	otp-field	campo	originalEvent	Event | null
+B027	otp-field	campo	required	boolean
+B027	otp-field	campo	startIndex	number
+B027	otp-field	campo	ui-otp-field	UIOtpFieldElement
+B027	otp-field	campo	validationMessage	string
+B027	otp-field	campo	validity	ValidityState | undefined
+B027	otp-field	campo	value	string
+B027	otp-field	campo	willValidate	boolean
+B027	otp-field	estilo	--ui-otp-cell	—
+B027	otp-field	evento	ui-before-change	CustomEvent<OtpFieldChangeDetail>
+B027	otp-field	evento	ui-change	CustomEvent<OtpFieldChangeDetail>
+B027	otp-field	evento	ui-complete	CustomEvent<OtpFieldCompleteDetail>
+B027	otp-field	método	checkValidity	boolean
+B027	otp-field	método	reportValidity	boolean
+B027	otp-field	método	setCustomValidity	void
+B031	range	classe	ui-range	—
+B031	range	estilo	--ui-range-gradient	—
+B032	range-field	campo	elementName	string
+B032	range-field	campo	end	number
+B032	range-field	campo	from	HTMLInputElement | null
+B032	range-field	campo	max	number
+B032	range-field	campo	min	number
+B032	range-field	campo	output	HTMLElement | null
+B032	range-field	campo	start	number
+B032	range-field	campo	to	HTMLInputElement | null
+B032	range-field	campo	track	HTMLElement | null
+B032	range-field	campo	ui-range-field	UIRangeFieldElement
+B032	range-field	campo	values	RangePair
+B032	range-field	estilo	--ui-range-fill	—
+B032	range-field	estilo	--ui-range-thumb	—
+B032	range-field	estilo	--ui-range-track	—
+B032	range-field	evento	ui-change	CustomEvent<RangeFieldChangeDetail>
+B034	color-picker	atributo	format	'oklch' | 'oklab' | 'lch' | 'lab' | 'hex' | 'rgb' | 'hsl' | 'hwb' | 'p3' | 'rec2020' / padrão oklch
+B034	color-picker	atributo	value	string
+B034	color-picker	campo	display	string
+B034	color-picker	campo	elementName	string
+B034	color-picker	campo	format	'oklch' | 'oklab' | 'lch' | 'lab' | 'hex' | 'rgb' | 'hsl' | 'hwb' | 'p3' | 'rec2020'
+B034	color-picker	campo	gradient	string
+B034	color-picker	campo	key	string
+B034	color-picker	campo	label	string
+B034	color-picker	campo	max	number
+B034	color-picker	campo	min	number
+B034	color-picker	campo	name	string
+B034	color-picker	campo	step	number
+B034	color-picker	campo	swatch	string
+B034	color-picker	campo	ui-color-picker	UIColorPickerElement
+B034	color-picker	campo	value	string
+B034	color-picker	estilo	--copied	—
+B034	color-picker	evento	change	Event
+B034	color-picker	evento	input	Event
+B035	color-swatch	classe	ui-color-swatch	—
+B039	meter	classe	ui-meter-field	—
+B050	code	seletor	pre.ui-code	—
+B051	kbd	classe	ui-kbd	—
+E001	button	classe	ui-button	—
+E003	menu	atributo	orientation	'horizontal' | 'vertical' / padrão vertical
+E003	menu	campo	orientation	'horizontal' | 'vertical'
+E003	menu	estilo	--ui-anchor	—
+E003	menu	estilo	--ui-menu-min-inline-size	—
+E003	menu	evento	ui-before-change	CustomEvent<MenuCheckedDetail>
+E003	menu	evento	ui-change	CustomEvent<MenuCheckedDetail>
+E005	breadcrumb	classe	ui-breadcrumb	—
+E006	tabs	atributo	activation	'automatic' | 'manual' / padrão automatic
+E006	tabs	atributo	orientation	'horizontal' | 'vertical' / padrão horizontal
+E006	tabs	atributo	value	string
+E006	tabs	campo	activation	'automatic' | 'manual'
+E006	tabs	campo	defaultValue	string
+E006	tabs	campo	orientation	'horizontal' | 'vertical'
+E006	tabs	campo	value	string
+E006	tabs	evento	ui-before-change	CustomEvent<TabsChangeDetail>
+E006	tabs	evento	ui-change	CustomEvent<TabsChangeDetail>
+E007	pagination	classe	ui-pagination	—
+E011	avatar	classe	ui-avatar	—
+E012	separator	classe	ui-separator	—
+E013	card	classe	ui-card	—
+E014	list	classe	ui-list	—
+E015	table	classe	ui-table	—
+E016	form	campo	elementName	string
+E016	form	campo	errors	FormErrors
+E016	form	campo	fields	—
+E016	form	campo	form	HTMLFormElement | null
+E016	form	campo	ui-form	UIFormElement
+E016	form	evento	ui-invalid	CustomEvent<FormInvalidDetail>
+E016	form	método	clearErrors	void
+E016	form	método	setErrors	void
+E016	forms	classe	ui-choice	—
+E016	forms	classe	ui-choice-group	—
+E016	forms	classe	ui-field	—
+E016	forms	classe	ui-fieldset	—
+E016	forms	classe	ui-select	—
+E016	forms	classe	ui-switch	—
+E016	forms	classe	ui-textarea	—
+E023	number-stepper	campo	decrement	HTMLButtonElement | null
+E023	number-stepper	campo	elementName	string
+E023	number-stepper	campo	host	HTMLElement
+E023	number-stepper	campo	increment	HTMLButtonElement | null
+E023	number-stepper	campo	input	HTMLInputElement | null
+E023	number-stepper	campo	ui-number-stepper	UINumberStepperElement
+E023	number-stepper	evento	change	Event
+E023	number-stepper	evento	input	Event
+E024	options	estilo	--ui-anchor	—
+E024	select	atributo	align	'start' | 'end' / padrão start
+E024	select	atributo	disabled	boolean
+E024	select	atributo	filter	'contains' | 'starts-with' | 'off' / padrão contains
+E024	select	atributo	multiple	boolean
+E024	select	atributo	name	string
+E024	select	atributo	open	boolean
+E024	select	atributo	page-size	number
+E024	select	atributo	placement	'bottom' | 'top' | 'right' | 'left' / padrão bottom
+E024	select	atributo	required	boolean
+E024	select	atributo	searchable	boolean
+E024	select	atributo	value	string
+E024	select	campo	align	CollectionAlignment
+E024	select	campo	anchorName	string
+E024	select	campo	defaultValue	string
+E024	select	campo	disabled	boolean
+E024	select	campo	elementName	string
+E024	select	campo	feature	'popover'
+E024	select	campo	filter	'contains' | 'starts-with' | 'off'
+E024	select	campo	form	HTMLFormElement | null
+E024	select	campo	formAssociated	boolean
+E024	select	campo	generatedIdPrefix	string
+E024	select	campo	hidden	boolean | 'until-found'
+E024	select	campo	host	SelectElementLike
+E024	select	campo	id	string
+E024	select	campo	input	SelectInputLike | null
+E024	select	campo	labels	NodeList | null
+E024	select	campo	listbox	SelectListboxLike | null
+E024	select	campo	listboxId	string
+E024	select	campo	missing	—
+E024	select	campo	multiple	boolean
+E024	select	campo	name	string
+E024	select	campo	open	boolean
+E024	select	campo	optionIds	—
+E024	select	campo	options	—
+E024	select	campo	originalEvent	Event | null
+E024	select	campo	page	number
+E024	select	campo	pageSize	string
+E024	select	campo	placement	'bottom' | 'top' | 'right' | 'left'
+E024	select	campo	query	string
+E024	select	campo	required	boolean
+E024	select	campo	searchable	boolean
+E024	select	campo	selectedIndex	number | null
+E024	select	campo	status	'unsupported'
+E024	select	campo	style	—
+E024	select	campo	supportsPopover	boolean
+E024	select	campo	surface	SelectListboxLike | null
+E024	select	campo	textContent	string | null
+E024	select	campo	totalPages	number
+E024	select	campo	trigger	SelectTriggerLike | null
+E024	select	campo	triggerWiring	SelectTriggerWiring
+E024	select	campo	ui-select	UISelectElement
+E024	select	campo	validationMessage	string
+E024	select	campo	validity	ValidityState | undefined
+E024	select	campo	value	string
+E024	select	campo	values	—
+E024	select	campo	willValidate	boolean
+E024	select	estilo	--ui-collection-surface-inline-size	—
+E024	select	estilo	--ui-floating-offset	—
+E024	select	evento	ui-before-change	CustomEvent<SelectChangeDetail>
+E024	select	evento	ui-change	CustomEvent<SelectChangeDetail>
+E024	select	evento	ui-close	CustomEvent<SelectToggleDetail>
+E024	select	evento	ui-input	CustomEvent<SelectInputDetail>
+E024	select	evento	ui-open	CustomEvent<SelectToggleDetail>
+E024	select	evento	ui-page	CustomEvent<SelectPageDetail>
+E024	select	método	checkValidity	boolean
+E024	select	método	focus	void
+E024	select	método	getAttribute	string | null
+E024	select	método	hasAttribute	boolean
+E024	select	método	matches	boolean
+E024	select	método	removeAttribute	void
+E024	select	método	removeProperty	void
+E024	select	método	reportValidity	boolean
+E024	select	método	setAttribute	void
+E024	select	método	setCustomValidity	void
+E024	select	método	setProperty	void
+E025	combobox	atributo	align	'start' | 'end' / padrão start
+E025	combobox	atributo	disabled	boolean
+E025	combobox	atributo	filter	'contains' | 'starts-with' | 'off' / padrão contains
+E025	combobox	atributo	multiple	boolean
+E025	combobox	atributo	name	string
+E025	combobox	atributo	page-size	number
+E025	combobox	atributo	required	boolean
+E025	combobox	atributo	value	string
+E025	combobox	campo	align	CollectionAlignment
+E025	combobox	campo	anchorName	string
+E025	combobox	campo	defaultValue	string
+E025	combobox	campo	disabled	boolean
+E025	combobox	campo	elementName	string
+E025	combobox	campo	feature	'popover'
+E025	combobox	campo	filter	'contains' | 'starts-with' | 'off'
+E025	combobox	campo	form	HTMLFormElement | null
+E025	combobox	campo	formAssociated	boolean
+E025	combobox	campo	generatedIdPrefix	string
+E025	combobox	campo	hidden	boolean | 'until-found'
+E025	combobox	campo	host	ComboboxHostLike
+E025	combobox	campo	id	string
+E025	combobox	campo	input	ComboboxInputLike | null
+E025	combobox	campo	inputId	string
+E025	combobox	campo	labels	NodeList | null
+E025	combobox	campo	listbox	ComboboxListboxLike | null
+E025	combobox	campo	listboxId	string
+E025	combobox	campo	missing	—
+E025	combobox	campo	multiple	boolean
+E025	combobox	campo	name	string
+E025	combobox	campo	open	boolean
+E025	combobox	campo	optionIds	—
+E025	combobox	campo	options	—
+E025	combobox	campo	originalEvent	Event | null
+E025	combobox	campo	page	number
+E025	combobox	campo	pageSize	string
+E025	combobox	campo	query	string
+E025	combobox	campo	required	boolean
+E025	combobox	campo	status	'unsupported'
+E025	combobox	campo	style	—
+E025	combobox	campo	supportsPopover	boolean
+E025	combobox	campo	surface	ComboboxListboxLike | null
+E025	combobox	campo	textContent	string | null
+E025	combobox	campo	totalPages	number
+E025	combobox	campo	ui-combobox	UIComboboxElement
+E025	combobox	campo	validationMessage	string
+E025	combobox	campo	validity	ValidityState | undefined
+E025	combobox	campo	value	string
+E025	combobox	campo	values	—
+E025	combobox	campo	willValidate	boolean
+E025	combobox	estilo	--ui-collection-surface-inline-size	—
+E025	combobox	estilo	--ui-floating-offset	—
+E025	combobox	evento	ui-before-change	CustomEvent<ComboboxChangeDetail>
+E025	combobox	evento	ui-change	CustomEvent<ComboboxChangeDetail>
+E025	combobox	evento	ui-close	CustomEvent<ComboboxToggleDetail>
+E025	combobox	evento	ui-input	CustomEvent<ComboboxInputDetail>
+E025	combobox	evento	ui-open	CustomEvent<ComboboxToggleDetail>
+E025	combobox	evento	ui-page	CustomEvent<ComboboxPageDetail>
+E025	combobox	método	checkValidity	boolean
+E025	combobox	método	getAttribute	string | null
+E025	combobox	método	hasAttribute	boolean
+E025	combobox	método	matches	boolean
+E025	combobox	método	removeAttribute	void
+E025	combobox	método	removeProperty	void
+E025	combobox	método	reportValidity	boolean
+E025	combobox	método	setAttribute	void
+E025	combobox	método	setCustomValidity	void
+E025	combobox	método	setProperty	void
+E032	dialog	atributo	kind	'dialog' | 'alert' / padrão dialog
+E032	dialog	campo	description	SurfaceLabelLike | null
+E032	dialog	campo	dialog	NativeDialogLike | null
+E032	dialog	campo	dialogId	string
+E032	dialog	campo	elementName	string
+E032	dialog	campo	feature	'dialog'
+E032	dialog	campo	generatedId	string
+E032	dialog	campo	host	DialogElementLike
+E032	dialog	campo	id	string
+E032	dialog	campo	kind	'dialog' | 'alert'
+E032	dialog	campo	missing	—
+E032	dialog	campo	open	boolean
+E032	dialog	campo	role	'dialog' | 'alertdialog'
+E032	dialog	campo	status	'unsupported'
+E032	dialog	campo	supportsDialog	boolean
+E032	dialog	campo	supportsInvokerCommands	boolean
+E032	dialog	campo	title	SurfaceLabelLike | null
+E032	dialog	campo	trigger	DialogTriggerLike | null
+E032	dialog	campo	triggerWiring	DialogTriggerWiring
+E032	dialog	campo	ui-dialog	UIDialogElement
+E032	dialog	método	close	void
+E032	dialog	método	getAttribute	string | null
+E032	dialog	método	hasAttribute	boolean
+E032	dialog	método	removeAttribute	void
+E032	dialog	método	setAttribute	void
+E032	dialog	método	showModal	void
+E033	collapsible	classe	ui-collapsible	—
+E035	alert	classe	ui-alert	—
+E036	toast	atributo	duration	number / padrão 5000
+E036	toast	atributo	persistent	boolean
+E036	toast	campo	duration	string
+E036	toast	campo	persistent	boolean
+E036	toast	estilo	--closed	—
+E036	toast	estilo	--ui-space-5	—
+E036	toast	evento	ui-dismiss	CustomEvent<ToastDismissDetail>
+E037	badge	classe	ui-badge	—
+E038	spinner	classe	ui-spinner	—
+E039	progress	classe	ui-progress	—
+E040	skeleton	classe	ui-skeleton	—
+E041	empty	classe	ui-empty	—

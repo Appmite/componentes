@@ -1,0 +1,1469 @@
+ID	entrada	grupo	identificador	tipo ou padrão observado
+A015	split-panel	atributo	disabled	boolean / padrão false
+A015	split-panel	atributo	position	number / padrão 50
+A015	split-panel	atributo	position-in-pixels	number
+A015	split-panel	atributo	primary	'start' | 'end' | undefined
+A015	split-panel	atributo	snap	string | SnapFunction
+A015	split-panel	atributo	snap-threshold	number / padrão 12
+A015	split-panel	atributo	vertical	boolean / padrão false
+A015	split-panel	campo	disabled	boolean / padrão false
+A015	split-panel	campo	divider	HTMLElement
+A015	split-panel	campo	position	number / padrão 50
+A015	split-panel	campo	positionInPixels	number
+A015	split-panel	campo	primary	'start' | 'end' | undefined
+A015	split-panel	campo	snap	string | SnapFunction
+A015	split-panel	campo	snapThreshold	number / padrão 12
+A015	split-panel	campo	vertical	boolean / padrão false
+A015	split-panel	encaixe	divider	—
+A015	split-panel	encaixe	end	—
+A015	split-panel	encaixe	start	—
+A015	split-panel	estilo	--divider-hit-area	padrão 12px
+A015	split-panel	estilo	--divider-width	padrão 4px
+A015	split-panel	estilo	--max	padrão 100%
+A015	split-panel	estilo	--min	padrão 0
+A015	split-panel	evento	sl-reposition	—
+A015	split-panel	parte	divider	—
+A015	split-panel	parte	end	—
+A015	split-panel	parte	panel	—
+A015	split-panel	parte	start	—
+A043	image-comparer	atributo	position	number / padrão 50
+A043	image-comparer	campo	base	HTMLElement
+A043	image-comparer	campo	handle	HTMLElement
+A043	image-comparer	campo	position	number / padrão 50
+A043	image-comparer	encaixe	after	—
+A043	image-comparer	encaixe	before	—
+A043	image-comparer	encaixe	handle	—
+A043	image-comparer	estilo	--divider-width	—
+A043	image-comparer	estilo	--handle-size	—
+A043	image-comparer	evento	sl-change	—
+A043	image-comparer	parte	after	—
+A043	image-comparer	parte	base	—
+A043	image-comparer	parte	before	—
+A043	image-comparer	parte	divider	—
+A043	image-comparer	parte	handle	—
+A044	animated-image	atributo	alt	string
+A044	animated-image	atributo	play	boolean
+A044	animated-image	atributo	src	string
+A044	animated-image	campo	alt	string
+A044	animated-image	campo	animatedImage	HTMLImageElement
+A044	animated-image	campo	frozenFrame	string
+A044	animated-image	campo	isLoaded	boolean / padrão false
+A044	animated-image	campo	play	boolean
+A044	animated-image	campo	src	string
+A044	animated-image	encaixe	pause-icon	—
+A044	animated-image	encaixe	play-icon	—
+A044	animated-image	estilo	--control-box-size	—
+A044	animated-image	estilo	--icon-size	—
+A044	animated-image	evento	sl-error	—
+A044	animated-image	evento	sl-load	—
+A044	animated-image	parte	control-box	—
+A050	include	atributo	allow-scripts	boolean / padrão false
+A050	include	atributo	mode	'cors' | 'no-cors' | 'same-origin' / padrão 'cors'
+A050	include	atributo	src	string
+A050	include	campo	allowScripts	boolean / padrão false
+A050	include	campo	mode	'cors' | 'no-cors' | 'same-origin' / padrão 'cors'
+A050	include	campo	src	string
+A050	include	evento	sl-error	—
+A050	include	evento	sl-load	—
+B001	button-group	atributo	label	string / padrão ''
+B001	button-group	campo	defaultSlot	HTMLSlotElement
+B001	button-group	campo	disableRole	boolean / padrão false
+B001	button-group	campo	label	string / padrão ''
+B001	button-group	encaixe	principal	—
+B001	button-group	parte	base	—
+B007	copy-button	atributo	copy-label	string / padrão ''
+B007	copy-button	atributo	disabled	boolean / padrão false
+B007	copy-button	atributo	error-label	string / padrão ''
+B007	copy-button	atributo	feedback-duration	number / padrão 1000
+B007	copy-button	atributo	from	string / padrão ''
+B007	copy-button	atributo	hoist	boolean / padrão false
+B007	copy-button	atributo	success-label	string / padrão ''
+B007	copy-button	atributo	tooltip-placement	'top' | 'right' | 'bottom' | 'left' / padrão 'top'
+B007	copy-button	atributo	value	string / padrão ''
+B007	copy-button	campo	copyIcon	HTMLSlotElement
+B007	copy-button	campo	copyLabel	string / padrão ''
+B007	copy-button	campo	disabled	boolean / padrão false
+B007	copy-button	campo	errorIcon	HTMLSlotElement
+B007	copy-button	campo	errorLabel	string / padrão ''
+B007	copy-button	campo	feedbackDuration	number / padrão 1000
+B007	copy-button	campo	from	string / padrão ''
+B007	copy-button	campo	hoist	boolean / padrão false
+B007	copy-button	campo	isCopying	boolean / padrão false
+B007	copy-button	campo	status	'rest' | 'success' | 'error' / padrão 'rest'
+B007	copy-button	campo	successIcon	HTMLSlotElement
+B007	copy-button	campo	successLabel	string / padrão ''
+B007	copy-button	campo	tooltip	SlTooltip
+B007	copy-button	campo	tooltipPlacement	'top' | 'right' | 'bottom' | 'left' / padrão 'top'
+B007	copy-button	campo	value	string / padrão ''
+B007	copy-button	encaixe	copy-icon	—
+B007	copy-button	encaixe	error-icon	—
+B007	copy-button	encaixe	success-icon	—
+B007	copy-button	estilo	--error-color	—
+B007	copy-button	estilo	--success-color	—
+B007	copy-button	evento	sl-copy	—
+B007	copy-button	evento	sl-error	—
+B007	copy-button	parte	button	—
+B007	copy-button	parte	copy-icon	—
+B007	copy-button	parte	error-icon	—
+B007	copy-button	parte	success-icon	—
+B007	copy-button	parte	tooltip__base	—
+B007	copy-button	parte	tooltip__base__arrow	—
+B007	copy-button	parte	tooltip__base__popup	—
+B007	copy-button	parte	tooltip__body	—
+B012	drawer	atributo	contained	boolean / padrão false
+B012	drawer	atributo	label	string / padrão ''
+B012	drawer	atributo	no-header	boolean / padrão false
+B012	drawer	atributo	open	boolean / padrão false
+B012	drawer	atributo	placement	'top' | 'end' | 'bottom' | 'start' / padrão 'end'
+B012	drawer	campo	contained	boolean / padrão false
+B012	drawer	campo	drawer	HTMLElement
+B012	drawer	campo	label	string / padrão ''
+B012	drawer	campo	modal	—
+B012	drawer	campo	noHeader	boolean / padrão false
+B012	drawer	campo	open	boolean / padrão false
+B012	drawer	campo	overlay	HTMLElement
+B012	drawer	campo	panel	HTMLElement
+B012	drawer	campo	placement	'top' | 'end' | 'bottom' | 'start' / padrão 'end'
+B012	drawer	encaixe	footer	—
+B012	drawer	encaixe	header-actions	—
+B012	drawer	encaixe	label	—
+B012	drawer	encaixe	principal	—
+B012	drawer	estilo	--body-spacing	—
+B012	drawer	estilo	--footer-spacing	—
+B012	drawer	estilo	--header-spacing	—
+B012	drawer	estilo	--size	—
+B012	drawer	evento	sl-after-hide	—
+B012	drawer	evento	sl-after-show	—
+B012	drawer	evento	sl-hide	—
+B012	drawer	evento	sl-initial-focus	—
+B012	drawer	evento	sl-request-close	—
+B012	drawer	evento	sl-show	—
+B012	drawer	método	hide	—
+B012	drawer	método	show	—
+B012	drawer	parte	base	—
+B012	drawer	parte	body	—
+B012	drawer	parte	close-button	—
+B012	drawer	parte	close-button__base	—
+B012	drawer	parte	footer	—
+B012	drawer	parte	header	—
+B012	drawer	parte	header-actions	—
+B012	drawer	parte	overlay	—
+B012	drawer	parte	panel	—
+B012	drawer	parte	title	—
+B013	popup	atributo	active	boolean / padrão false
+B013	popup	atributo	anchor	Element | string | VirtualElement
+B013	popup	atributo	arrow	boolean / padrão false
+B013	popup	atributo	arrow-padding	number / padrão 10
+B013	popup	atributo	arrow-placement	'start' | 'end' | 'center' | 'anchor' / padrão 'anchor'
+B013	popup	atributo	auto-size	'horizontal' | 'vertical' | 'both'
+B013	popup	atributo	auto-size-padding	number / padrão 0
+B013	popup	atributo	autoSizeBoundary	Element | Element[]
+B013	popup	atributo	distance	number / padrão 0
+B013	popup	atributo	flip	boolean / padrão false
+B013	popup	atributo	flip-fallback-placements	string / padrão ''
+B013	popup	atributo	flip-fallback-strategy	'best-fit' | 'initial' / padrão 'best-fit'
+B013	popup	atributo	flip-padding	number / padrão 0
+B013	popup	atributo	flipBoundary	Element | Element[]
+B013	popup	atributo	hover-bridge	boolean / padrão false
+B013	popup	atributo	placement	padrão 'top'
+B013	popup	atributo	shift	boolean / padrão false
+B013	popup	atributo	shift-padding	number / padrão 0
+B013	popup	atributo	shiftBoundary	Element | Element[]
+B013	popup	atributo	skidding	number / padrão 0
+B013	popup	atributo	strategy	'absolute' | 'fixed' / padrão 'absolute'
+B013	popup	atributo	sync	'width' | 'height' | 'both'
+B013	popup	campo	active	boolean / padrão false
+B013	popup	campo	anchor	Element | string | VirtualElement
+B013	popup	campo	arrow	boolean / padrão false
+B013	popup	campo	arrowPadding	number / padrão 10
+B013	popup	campo	arrowPlacement	'start' | 'end' | 'center' | 'anchor' / padrão 'anchor'
+B013	popup	campo	autoSize	'horizontal' | 'vertical' | 'both'
+B013	popup	campo	autoSizeBoundary	Element | Element[]
+B013	popup	campo	autoSizePadding	number / padrão 0
+B013	popup	campo	distance	number / padrão 0
+B013	popup	campo	flip	boolean / padrão false
+B013	popup	campo	flipBoundary	Element | Element[]
+B013	popup	campo	flipFallbackPlacements	string / padrão ''
+B013	popup	campo	flipFallbackStrategy	'best-fit' | 'initial' / padrão 'best-fit'
+B013	popup	campo	flipPadding	number / padrão 0
+B013	popup	campo	hoverBridge	boolean / padrão false
+B013	popup	campo	placement	padrão 'top'
+B013	popup	campo	popup	HTMLElement
+B013	popup	campo	shift	boolean / padrão false
+B013	popup	campo	shiftBoundary	Element | Element[]
+B013	popup	campo	shiftPadding	number / padrão 0
+B013	popup	campo	skidding	number / padrão 0
+B013	popup	campo	strategy	'absolute' | 'fixed' / padrão 'absolute'
+B013	popup	campo	sync	'width' | 'height' | 'both'
+B013	popup	encaixe	anchor	—
+B013	popup	encaixe	principal	—
+B013	popup	estilo	--arrow-color	—
+B013	popup	estilo	--arrow-size	padrão 6px
+B013	popup	estilo	--auto-size-available-height	—
+B013	popup	estilo	--auto-size-available-width	—
+B013	popup	evento	sl-reposition	—
+B013	popup	método	reposition	—
+B013	popup	parte	arrow	—
+B013	popup	parte	hover-bridge	—
+B013	popup	parte	popup	—
+B014	dropdown	atributo	disabled	boolean / padrão false
+B014	dropdown	atributo	distance	number / padrão 0
+B014	dropdown	atributo	hoist	boolean / padrão false
+B014	dropdown	atributo	open	boolean / padrão false
+B014	dropdown	atributo	placement	padrão 'bottom-start'
+B014	dropdown	atributo	skidding	number / padrão 0
+B014	dropdown	atributo	stay-open-on-select	boolean / padrão false
+B014	dropdown	atributo	sync	'width' | 'height' | 'both' | undefined / padrão undefined
+B014	dropdown	campo	containingElement	HTMLElement | undefined
+B014	dropdown	campo	disabled	boolean / padrão false
+B014	dropdown	campo	distance	number / padrão 0
+B014	dropdown	campo	hoist	boolean / padrão false
+B014	dropdown	campo	open	boolean / padrão false
+B014	dropdown	campo	panel	HTMLSlotElement
+B014	dropdown	campo	placement	padrão 'bottom-start'
+B014	dropdown	campo	popup	SlPopup
+B014	dropdown	campo	skidding	number / padrão 0
+B014	dropdown	campo	stayOpenOnSelect	boolean / padrão false
+B014	dropdown	campo	sync	'width' | 'height' | 'both' | undefined / padrão undefined
+B014	dropdown	campo	trigger	HTMLSlotElement
+B014	dropdown	encaixe	principal	—
+B014	dropdown	encaixe	trigger	—
+B014	dropdown	evento	sl-after-hide	—
+B014	dropdown	evento	sl-after-show	—
+B014	dropdown	evento	sl-hide	—
+B014	dropdown	evento	sl-show	—
+B014	dropdown	método	addOpenListeners	—
+B014	dropdown	método	focusOnTrigger	—
+B014	dropdown	método	getMenu	—
+B014	dropdown	método	hide	—
+B014	dropdown	método	removeOpenListeners	—
+B014	dropdown	método	reposition	—
+B014	dropdown	método	show	—
+B014	dropdown	método	updateAccessibleTrigger	—
+B014	dropdown	parte	base	—
+B014	dropdown	parte	base__popup	—
+B014	dropdown	parte	panel	—
+B014	dropdown	parte	trigger	—
+B023	tag	atributo	pill	boolean / padrão false
+B023	tag	atributo	removable	boolean / padrão false
+B023	tag	atributo	size	'small' | 'medium' | 'large' / padrão 'medium'
+B023	tag	atributo	variant	'primary' | 'success' | 'neutral' | 'warning' | 'danger' | 'text' / padrão 'neutral'
+B023	tag	campo	pill	boolean / padrão false
+B023	tag	campo	removable	boolean / padrão false
+B023	tag	campo	size	'small' | 'medium' | 'large' / padrão 'medium'
+B023	tag	campo	variant	'primary' | 'success' | 'neutral' | 'warning' | 'danger' | 'text' / padrão 'neutral'
+B023	tag	encaixe	principal	—
+B023	tag	evento	sl-remove	—
+B023	tag	parte	base	—
+B023	tag	parte	content	—
+B023	tag	parte	remove-button	—
+B023	tag	parte	remove-button__base	—
+B031	range	atributo	disabled	boolean / padrão false
+B031	range	atributo	form	string / padrão ''
+B031	range	atributo	help-text	string / padrão ''
+B031	range	atributo	label	string / padrão ''
+B031	range	atributo	max	number / padrão 100
+B031	range	atributo	min	number / padrão 0
+B031	range	atributo	name	string / padrão ''
+B031	range	atributo	step	number / padrão 1
+B031	range	atributo	title	string / padrão ''
+B031	range	atributo	tooltip	'top' | 'bottom' | 'none' / padrão 'top'
+B031	range	atributo	value	number / padrão 0
+B031	range	campo	defaultValue	number / padrão 0
+B031	range	campo	disabled	boolean / padrão false
+B031	range	campo	form	string / padrão ''
+B031	range	campo	helpText	string / padrão ''
+B031	range	campo	input	HTMLInputElement
+B031	range	campo	label	string / padrão ''
+B031	range	campo	max	number / padrão 100
+B031	range	campo	min	number / padrão 0
+B031	range	campo	name	string / padrão ''
+B031	range	campo	output	HTMLOutputElement | null
+B031	range	campo	step	number / padrão 1
+B031	range	campo	title	string / padrão ''
+B031	range	campo	tooltip	'top' | 'bottom' | 'none' / padrão 'top'
+B031	range	campo	tooltipFormatter	—
+B031	range	campo	validationMessage	—
+B031	range	campo	validity	—
+B031	range	campo	value	number / padrão 0
+B031	range	encaixe	help-text	—
+B031	range	encaixe	label	—
+B031	range	estilo	--thumb-size	—
+B031	range	estilo	--tooltip-offset	—
+B031	range	estilo	--track-active-offset	—
+B031	range	estilo	--track-color-active	—
+B031	range	estilo	--track-color-inactive	—
+B031	range	estilo	--track-height	—
+B031	range	evento	sl-blur	—
+B031	range	evento	sl-change	—
+B031	range	evento	sl-focus	—
+B031	range	evento	sl-input	—
+B031	range	evento	sl-invalid	—
+B031	range	método	blur	—
+B031	range	método	checkValidity	—
+B031	range	método	focus	—
+B031	range	método	getForm	—
+B031	range	método	reportValidity	—
+B031	range	método	setCustomValidity	—
+B031	range	método	stepDown	—
+B031	range	método	stepUp	—
+B031	range	método	syncRange	—
+B031	range	parte	base	—
+B031	range	parte	form-control	—
+B031	range	parte	form-control-help-text	—
+B031	range	parte	form-control-input	—
+B031	range	parte	form-control-label	—
+B031	range	parte	input	—
+B031	range	parte	tooltip	—
+B033	rating	atributo	disabled	boolean / padrão false
+B033	rating	atributo	getSymbol	—
+B033	rating	atributo	label	string / padrão ''
+B033	rating	atributo	max	number / padrão 5
+B033	rating	atributo	precision	number / padrão 1
+B033	rating	atributo	readonly	boolean / padrão false
+B033	rating	atributo	value	number / padrão 0
+B033	rating	campo	disabled	boolean / padrão false
+B033	rating	campo	getSymbol	—
+B033	rating	campo	label	string / padrão ''
+B033	rating	campo	max	number / padrão 5
+B033	rating	campo	precision	number / padrão 1
+B033	rating	campo	rating	HTMLElement
+B033	rating	campo	readonly	boolean / padrão false
+B033	rating	campo	value	number / padrão 0
+B033	rating	estilo	--symbol-color	—
+B033	rating	estilo	--symbol-color-active	—
+B033	rating	estilo	--symbol-size	—
+B033	rating	estilo	--symbol-spacing	—
+B033	rating	evento	sl-change	—
+B033	rating	evento	sl-hover	—
+B033	rating	método	blur	—
+B033	rating	método	focus	—
+B033	rating	parte	base	—
+B034	color-picker	atributo	disabled	boolean / padrão false
+B034	color-picker	atributo	form	string / padrão ''
+B034	color-picker	atributo	format	'hex' | 'rgb' | 'hsl' | 'hsv' / padrão 'hex'
+B034	color-picker	atributo	hoist	boolean / padrão false
+B034	color-picker	atributo	inline	boolean / padrão false
+B034	color-picker	atributo	label	string / padrão ''
+B034	color-picker	atributo	name	string / padrão ''
+B034	color-picker	atributo	no-format-toggle	boolean / padrão false
+B034	color-picker	atributo	opacity	boolean / padrão false
+B034	color-picker	atributo	required	boolean / padrão false
+B034	color-picker	atributo	size	'small' | 'medium' | 'large' / padrão 'medium'
+B034	color-picker	atributo	swatches	string | string[] / padrão ''
+B034	color-picker	atributo	uppercase	boolean / padrão false
+B034	color-picker	atributo	value	string / padrão ''
+B034	color-picker	campo	base	HTMLElement
+B034	color-picker	campo	defaultValue	string / padrão ''
+B034	color-picker	campo	disabled	boolean / padrão false
+B034	color-picker	campo	dropdown	SlDropdown
+B034	color-picker	campo	form	string / padrão ''
+B034	color-picker	campo	format	'hex' | 'rgb' | 'hsl' | 'hsv' / padrão 'hex'
+B034	color-picker	campo	hoist	boolean / padrão false
+B034	color-picker	campo	inline	boolean / padrão false
+B034	color-picker	campo	input	SlInput
+B034	color-picker	campo	label	string / padrão ''
+B034	color-picker	campo	name	string / padrão ''
+B034	color-picker	campo	noFormatToggle	boolean / padrão false
+B034	color-picker	campo	opacity	boolean / padrão false
+B034	color-picker	campo	previewButton	HTMLButtonElement
+B034	color-picker	campo	required	boolean / padrão false
+B034	color-picker	campo	size	'small' | 'medium' | 'large' / padrão 'medium'
+B034	color-picker	campo	swatches	string | string[] / padrão ''
+B034	color-picker	campo	trigger	HTMLButtonElement
+B034	color-picker	campo	uppercase	boolean / padrão false
+B034	color-picker	campo	validationMessage	—
+B034	color-picker	campo	validity	—
+B034	color-picker	campo	value	string / padrão ''
+B034	color-picker	encaixe	label	—
+B034	color-picker	estilo	--grid-handle-size	—
+B034	color-picker	estilo	--grid-height	—
+B034	color-picker	estilo	--grid-width	—
+B034	color-picker	estilo	--slider-handle-size	—
+B034	color-picker	estilo	--slider-height	—
+B034	color-picker	estilo	--swatch-size	—
+B034	color-picker	evento	sl-blur	—
+B034	color-picker	evento	sl-change	—
+B034	color-picker	evento	sl-focus	—
+B034	color-picker	evento	sl-input	—
+B034	color-picker	evento	sl-invalid	—
+B034	color-picker	método	blur	—
+B034	color-picker	método	checkValidity	—
+B034	color-picker	método	focus	—
+B034	color-picker	método	getForm	—
+B034	color-picker	método	getFormattedValue	—
+B034	color-picker	método	reportValidity	—
+B034	color-picker	método	setCustomValidity	—
+B034	color-picker	parte	base	—
+B034	color-picker	parte	eye-dropper-button	—
+B034	color-picker	parte	eye-dropper-button__base	—
+B034	color-picker	parte	eye-dropper-button__caret	—
+B034	color-picker	parte	eye-dropper-button__label	—
+B034	color-picker	parte	eye-dropper-button__prefix	—
+B034	color-picker	parte	eye-dropper-button__suffix	—
+B034	color-picker	parte	format-button	—
+B034	color-picker	parte	format-button__base	—
+B034	color-picker	parte	format-button__caret	—
+B034	color-picker	parte	format-button__label	—
+B034	color-picker	parte	format-button__prefix	—
+B034	color-picker	parte	format-button__suffix	—
+B034	color-picker	parte	grid	—
+B034	color-picker	parte	grid-handle	—
+B034	color-picker	parte	hue-slider	—
+B034	color-picker	parte	hue-slider-handle	—
+B034	color-picker	parte	input	—
+B034	color-picker	parte	opacity-slider	—
+B034	color-picker	parte	opacity-slider-handle	—
+B034	color-picker	parte	preview	—
+B034	color-picker	parte	slider	—
+B034	color-picker	parte	slider-handle	—
+B034	color-picker	parte	swatch	—
+B034	color-picker	parte	swatches	—
+B034	color-picker	parte	trigger	—
+B043	tree	atributo	selection	'single' | 'multiple' | 'leaf' / padrão 'single'
+B043	tree	campo	collapsedIconSlot	HTMLSlotElement
+B043	tree	campo	defaultSlot	HTMLSlotElement
+B043	tree	campo	expandedIconSlot	HTMLSlotElement
+B043	tree	campo	selection	'single' | 'multiple' | 'leaf' / padrão 'single'
+B043	tree	encaixe	collapse-icon	—
+B043	tree	encaixe	expand-icon	—
+B043	tree	encaixe	principal	—
+B043	tree	estilo	--indent-guide-color	—
+B043	tree	estilo	--indent-guide-offset	padrão 0
+B043	tree	estilo	--indent-guide-style	padrão solid
+B043	tree	estilo	--indent-guide-width	padrão 0
+B043	tree	estilo	--indent-size	—
+B043	tree	evento	sl-selection-change	—
+B043	tree	parte	base	—
+B043	tree-item	atributo	disabled	boolean / padrão false
+B043	tree-item	atributo	expanded	boolean / padrão false
+B043	tree-item	atributo	lazy	boolean / padrão false
+B043	tree-item	atributo	selected	boolean / padrão false
+B043	tree-item	campo	childrenContainer	HTMLDivElement
+B043	tree-item	campo	childrenSlot	HTMLSlotElement
+B043	tree-item	campo	defaultSlot	HTMLSlotElement
+B043	tree-item	campo	disabled	boolean / padrão false
+B043	tree-item	campo	expandButtonSlot	HTMLSlotElement
+B043	tree-item	campo	expanded	boolean / padrão false
+B043	tree-item	campo	indeterminate	boolean / padrão false
+B043	tree-item	campo	isLeaf	boolean / padrão false
+B043	tree-item	campo	itemElement	HTMLDivElement
+B043	tree-item	campo	lazy	boolean / padrão false
+B043	tree-item	campo	loading	boolean / padrão false
+B043	tree-item	campo	selectable	boolean / padrão false
+B043	tree-item	campo	selected	boolean / padrão false
+B043	tree-item	encaixe	collapse-icon	—
+B043	tree-item	encaixe	expand-icon	—
+B043	tree-item	encaixe	principal	—
+B043	tree-item	evento	sl-after-collapse	—
+B043	tree-item	evento	sl-after-expand	—
+B043	tree-item	evento	sl-collapse	—
+B043	tree-item	evento	sl-expand	—
+B043	tree-item	evento	sl-lazy-change	—
+B043	tree-item	evento	sl-lazy-load	—
+B043	tree-item	método	getChildrenItems	—
+B043	tree-item	parte	base	—
+B043	tree-item	parte	checkbox	—
+B043	tree-item	parte	checkbox__base	—
+B043	tree-item	parte	checkbox__checked-icon	—
+B043	tree-item	parte	checkbox__control	—
+B043	tree-item	parte	checkbox__control--checked	—
+B043	tree-item	parte	checkbox__control--indeterminate	—
+B043	tree-item	parte	checkbox__indeterminate-icon	—
+B043	tree-item	parte	checkbox__label	—
+B043	tree-item	parte	children	—
+B043	tree-item	parte	expand-button	—
+B043	tree-item	parte	indentation	—
+B043	tree-item	parte	item	—
+B043	tree-item	parte	item--disabled	—
+B043	tree-item	parte	item--expanded	—
+B043	tree-item	parte	item--indeterminate	—
+B043	tree-item	parte	item--selected	—
+B043	tree-item	parte	label	—
+B043	tree-item	parte	spinner	—
+B043	tree-item	parte	spinner__base	—
+B045	carousel	atributo	autoplay	boolean / padrão false
+B045	carousel	atributo	autoplay-interval	number / padrão 3000
+B045	carousel	atributo	loop	boolean / padrão false
+B045	carousel	atributo	mouse-dragging	boolean / padrão false
+B045	carousel	atributo	navigation	boolean / padrão false
+B045	carousel	atributo	orientation	'horizontal' | 'vertical' / padrão 'horizontal'
+B045	carousel	atributo	pagination	boolean / padrão false
+B045	carousel	atributo	slides-per-move	number / padrão 1
+B045	carousel	atributo	slides-per-page	number / padrão 1
+B045	carousel	campo	activeSlide	number / padrão 0
+B045	carousel	campo	autoplay	boolean / padrão false
+B045	carousel	campo	autoplayInterval	number / padrão 3000
+B045	carousel	campo	dragging	boolean / padrão false
+B045	carousel	campo	loop	boolean / padrão false
+B045	carousel	campo	mouseDragging	boolean / padrão false
+B045	carousel	campo	navigation	boolean / padrão false
+B045	carousel	campo	orientation	'horizontal' | 'vertical' / padrão 'horizontal'
+B045	carousel	campo	pagination	boolean / padrão false
+B045	carousel	campo	paginationContainer	HTMLElement
+B045	carousel	campo	scrollContainer	HTMLElement
+B045	carousel	campo	scrolling	boolean / padrão false
+B045	carousel	campo	slidesPerMove	number / padrão 1
+B045	carousel	campo	slidesPerPage	number / padrão 1
+B045	carousel	encaixe	next-icon	—
+B045	carousel	encaixe	previous-icon	—
+B045	carousel	encaixe	principal	—
+B045	carousel	estilo	--aspect-ratio	padrão 16/9
+B045	carousel	estilo	--scroll-hint	—
+B045	carousel	estilo	--slide-gap	—
+B045	carousel	evento	sl-slide-change	—
+B045	carousel	método	goToSlide	—
+B045	carousel	método	initializeSlides	—
+B045	carousel	método	next	—
+B045	carousel	método	previous	—
+B045	carousel	método	updateSlidesSnap	—
+B045	carousel	parte	base	—
+B045	carousel	parte	navigation	—
+B045	carousel	parte	navigation-button	—
+B045	carousel	parte	navigation-button--next	—
+B045	carousel	parte	navigation-button--previous	—
+B045	carousel	parte	pagination	—
+B045	carousel	parte	pagination-item	—
+B045	carousel	parte	pagination-item--active	—
+B045	carousel	parte	scroll-container	—
+B045	carousel-item	encaixe	principal	—
+B045	carousel-item	estilo	--aspect-ratio	—
+B054	format-date	atributo	date	Date | string
+B054	format-date	atributo	day	'numeric' | '2-digit'
+B054	format-date	atributo	era	'narrow' | 'short' | 'long'
+B054	format-date	atributo	hour	'numeric' | '2-digit'
+B054	format-date	atributo	hour-format	'auto' | '12' | '24' / padrão 'auto'
+B054	format-date	atributo	minute	'numeric' | '2-digit'
+B054	format-date	atributo	month	'numeric' | '2-digit' | 'narrow' | 'short' | 'long'
+B054	format-date	atributo	second	'numeric' | '2-digit'
+B054	format-date	atributo	time-zone	string
+B054	format-date	atributo	time-zone-name	'short' | 'long'
+B054	format-date	atributo	weekday	'narrow' | 'short' | 'long'
+B054	format-date	atributo	year	'numeric' | '2-digit'
+B054	format-date	campo	date	Date | string
+B054	format-date	campo	day	'numeric' | '2-digit'
+B054	format-date	campo	era	'narrow' | 'short' | 'long'
+B054	format-date	campo	hour	'numeric' | '2-digit'
+B054	format-date	campo	hourFormat	'auto' | '12' | '24' / padrão 'auto'
+B054	format-date	campo	minute	'numeric' | '2-digit'
+B054	format-date	campo	month	'numeric' | '2-digit' | 'narrow' | 'short' | 'long'
+B054	format-date	campo	second	'numeric' | '2-digit'
+B054	format-date	campo	timeZone	string
+B054	format-date	campo	timeZoneName	'short' | 'long'
+B054	format-date	campo	weekday	'narrow' | 'short' | 'long'
+B054	format-date	campo	year	'numeric' | '2-digit'
+B055	relative-time	atributo	date	Date | string
+B055	relative-time	atributo	format	'long' | 'short' | 'narrow' / padrão 'long'
+B055	relative-time	atributo	numeric	'always' | 'auto' / padrão 'auto'
+B055	relative-time	atributo	sync	boolean / padrão false
+B055	relative-time	campo	date	Date | string
+B055	relative-time	campo	format	'long' | 'short' | 'narrow' / padrão 'long'
+B055	relative-time	campo	numeric	'always' | 'auto' / padrão 'auto'
+B055	relative-time	campo	sync	boolean / padrão false
+B056	format-number	atributo	currency	string / padrão 'USD'
+B056	format-number	atributo	currency-display	'symbol' | 'narrowSymbol' | 'code' | 'name' / padrão 'symbol'
+B056	format-number	atributo	maximum-fraction-digits	number
+B056	format-number	atributo	maximum-significant-digits	number
+B056	format-number	atributo	minimum-fraction-digits	number
+B056	format-number	atributo	minimum-integer-digits	number
+B056	format-number	atributo	minimum-significant-digits	number
+B056	format-number	atributo	no-grouping	boolean / padrão false
+B056	format-number	atributo	type	'currency' | 'decimal' | 'percent' / padrão 'decimal'
+B056	format-number	atributo	value	number / padrão 0
+B056	format-number	campo	currency	string / padrão 'USD'
+B056	format-number	campo	currencyDisplay	'symbol' | 'narrowSymbol' | 'code' | 'name' / padrão 'symbol'
+B056	format-number	campo	maximumFractionDigits	number
+B056	format-number	campo	maximumSignificantDigits	number
+B056	format-number	campo	minimumFractionDigits	number
+B056	format-number	campo	minimumIntegerDigits	number
+B056	format-number	campo	minimumSignificantDigits	number
+B056	format-number	campo	noGrouping	boolean / padrão false
+B056	format-number	campo	type	'currency' | 'decimal' | 'percent' / padrão 'decimal'
+B056	format-number	campo	value	number / padrão 0
+B057	format-bytes	atributo	display	'long' | 'short' | 'narrow' / padrão 'short'
+B057	format-bytes	atributo	unit	'byte' | 'bit' / padrão 'byte'
+B057	format-bytes	atributo	value	number / padrão 0
+B057	format-bytes	campo	display	'long' | 'short' | 'narrow' / padrão 'short'
+B057	format-bytes	campo	unit	'byte' | 'bit' / padrão 'byte'
+B057	format-bytes	campo	value	number / padrão 0
+B059	qr-code	atributo	background	string / padrão 'white'
+B059	qr-code	atributo	error-correction	'L' | 'M' | 'Q' | 'H' / padrão 'H'
+B059	qr-code	atributo	fill	string / padrão 'black'
+B059	qr-code	atributo	label	string / padrão ''
+B059	qr-code	atributo	radius	number / padrão 0
+B059	qr-code	atributo	size	number / padrão 128
+B059	qr-code	atributo	value	string / padrão ''
+B059	qr-code	campo	background	string / padrão 'white'
+B059	qr-code	campo	canvas	HTMLElement
+B059	qr-code	campo	errorCorrection	'L' | 'M' | 'Q' | 'H' / padrão 'H'
+B059	qr-code	campo	fill	string / padrão 'black'
+B059	qr-code	campo	label	string / padrão ''
+B059	qr-code	campo	radius	number / padrão 0
+B059	qr-code	campo	size	number / padrão 128
+B059	qr-code	campo	value	string / padrão ''
+B059	qr-code	método	generate	—
+B059	qr-code	parte	base	—
+B069	visually-hidden	encaixe	principal	—
+E001	button	atributo	caret	boolean / padrão false
+E001	button	atributo	circle	boolean / padrão false
+E001	button	atributo	disabled	boolean / padrão false
+E001	button	atributo	download	string | undefined
+E001	button	atributo	form	string
+E001	button	atributo	formaction	string
+E001	button	atributo	formenctype	'application/x-www-form-urlencoded' | 'multipart/form-data' | 'text/plain'
+E001	button	atributo	formmethod	'post' | 'get'
+E001	button	atributo	formnovalidate	boolean
+E001	button	atributo	formtarget	'_self' | '_blank' | '_parent' | '_top' | string
+E001	button	atributo	href	string / padrão ''
+E001	button	atributo	loading	boolean / padrão false
+E001	button	atributo	name	string / padrão ''
+E001	button	atributo	outline	boolean / padrão false
+E001	button	atributo	pill	boolean / padrão false
+E001	button	atributo	rel	string / padrão 'noreferrer noopener'
+E001	button	atributo	size	'small' | 'medium' | 'large' / padrão 'medium'
+E001	button	atributo	target	'_blank' | '_parent' | '_self' | '_top'
+E001	button	atributo	title	string / padrão ''
+E001	button	atributo	type	'button' | 'submit' | 'reset' / padrão 'button'
+E001	button	atributo	value	string / padrão ''
+E001	button	atributo	variant	'default' | 'primary' | 'success' | 'neutral' | 'warning' | 'danger' | 'text' / padrão 'default'
+E001	button	campo	button	HTMLButtonElement | HTMLLinkElement
+E001	button	campo	caret	boolean / padrão false
+E001	button	campo	circle	boolean / padrão false
+E001	button	campo	disabled	boolean / padrão false
+E001	button	campo	download	string | undefined
+E001	button	campo	form	string
+E001	button	campo	formAction	string
+E001	button	campo	formEnctype	'application/x-www-form-urlencoded' | 'multipart/form-data' | 'text/plain'
+E001	button	campo	formMethod	'post' | 'get'
+E001	button	campo	formNoValidate	boolean
+E001	button	campo	formTarget	'_self' | '_blank' | '_parent' | '_top' | string
+E001	button	campo	href	string / padrão ''
+E001	button	campo	invalid	boolean / padrão false
+E001	button	campo	loading	boolean / padrão false
+E001	button	campo	name	string / padrão ''
+E001	button	campo	outline	boolean / padrão false
+E001	button	campo	pill	boolean / padrão false
+E001	button	campo	rel	string / padrão 'noreferrer noopener'
+E001	button	campo	size	'small' | 'medium' | 'large' / padrão 'medium'
+E001	button	campo	target	'_blank' | '_parent' | '_self' | '_top'
+E001	button	campo	title	string / padrão ''
+E001	button	campo	type	'button' | 'submit' | 'reset' / padrão 'button'
+E001	button	campo	validationMessage	—
+E001	button	campo	validity	—
+E001	button	campo	value	string / padrão ''
+E001	button	campo	variant	'default' | 'primary' | 'success' | 'neutral' | 'warning' | 'danger' | 'text' / padrão 'default'
+E001	button	encaixe	prefix	—
+E001	button	encaixe	principal	—
+E001	button	encaixe	suffix	—
+E001	button	evento	sl-blur	—
+E001	button	evento	sl-focus	—
+E001	button	evento	sl-invalid	—
+E001	button	método	blur	—
+E001	button	método	checkValidity	—
+E001	button	método	click	—
+E001	button	método	focus	—
+E001	button	método	getForm	—
+E001	button	método	reportValidity	—
+E001	button	método	setCustomValidity	—
+E001	button	parte	base	—
+E001	button	parte	caret	—
+E001	button	parte	label	—
+E001	button	parte	prefix	—
+E001	button	parte	spinner	—
+E001	button	parte	suffix	—
+E001	icon-button	atributo	disabled	boolean / padrão false
+E001	icon-button	atributo	download	string | undefined
+E001	icon-button	atributo	href	string | undefined
+E001	icon-button	atributo	label	string / padrão ''
+E001	icon-button	atributo	library	string | undefined
+E001	icon-button	atributo	name	string | undefined
+E001	icon-button	atributo	src	string | undefined
+E001	icon-button	atributo	target	'_blank' | '_parent' | '_self' | '_top' | undefined
+E001	icon-button	campo	button	HTMLButtonElement | HTMLLinkElement
+E001	icon-button	campo	disabled	boolean / padrão false
+E001	icon-button	campo	download	string | undefined
+E001	icon-button	campo	href	string | undefined
+E001	icon-button	campo	label	string / padrão ''
+E001	icon-button	campo	library	string | undefined
+E001	icon-button	campo	name	string | undefined
+E001	icon-button	campo	src	string | undefined
+E001	icon-button	campo	target	'_blank' | '_parent' | '_self' | '_top' | undefined
+E001	icon-button	evento	sl-blur	—
+E001	icon-button	evento	sl-focus	—
+E001	icon-button	método	blur	—
+E001	icon-button	método	click	—
+E001	icon-button	método	focus	—
+E001	icon-button	parte	base	—
+E003	menu	campo	defaultSlot	HTMLSlotElement
+E003	menu	encaixe	principal	—
+E003	menu	evento	sl-select	—
+E003	menu-item	atributo	checked	boolean / padrão false
+E003	menu-item	atributo	disabled	boolean / padrão false
+E003	menu-item	atributo	loading	boolean / padrão false
+E003	menu-item	atributo	type	'normal' | 'checkbox' / padrão 'normal'
+E003	menu-item	atributo	value	string / padrão ''
+E003	menu-item	campo	checked	boolean / padrão false
+E003	menu-item	campo	defaultSlot	HTMLSlotElement
+E003	menu-item	campo	disabled	boolean / padrão false
+E003	menu-item	campo	loading	boolean / padrão false
+E003	menu-item	campo	menuItem	HTMLElement
+E003	menu-item	campo	type	'normal' | 'checkbox' / padrão 'normal'
+E003	menu-item	campo	value	string / padrão ''
+E003	menu-item	encaixe	prefix	—
+E003	menu-item	encaixe	principal	—
+E003	menu-item	encaixe	submenu	—
+E003	menu-item	encaixe	suffix	—
+E003	menu-item	estilo	--submenu-offset	padrão -2px
+E003	menu-item	método	getTextLabel	—
+E003	menu-item	método	isSubmenu	—
+E003	menu-item	parte	base	—
+E003	menu-item	parte	checked-icon	—
+E003	menu-item	parte	label	—
+E003	menu-item	parte	prefix	—
+E003	menu-item	parte	spinner	—
+E003	menu-item	parte	spinner__base	—
+E003	menu-item	parte	submenu-icon	—
+E003	menu-item	parte	suffix	—
+E003	menu-label	encaixe	principal	—
+E003	menu-label	parte	base	—
+E005	breadcrumb	atributo	label	string / padrão ''
+E005	breadcrumb	campo	defaultSlot	HTMLSlotElement
+E005	breadcrumb	campo	label	string / padrão ''
+E005	breadcrumb	campo	separatorSlot	HTMLSlotElement
+E005	breadcrumb	encaixe	principal	—
+E005	breadcrumb	encaixe	separator	—
+E005	breadcrumb	parte	base	—
+E005	breadcrumb-item	atributo	href	string | undefined
+E005	breadcrumb-item	atributo	rel	string / padrão 'noreferrer noopener'
+E005	breadcrumb-item	atributo	target	'_blank' | '_parent' | '_self' | '_top' | undefined
+E005	breadcrumb-item	campo	defaultSlot	HTMLSlotElement
+E005	breadcrumb-item	campo	href	string | undefined
+E005	breadcrumb-item	campo	rel	string / padrão 'noreferrer noopener'
+E005	breadcrumb-item	campo	target	'_blank' | '_parent' | '_self' | '_top' | undefined
+E005	breadcrumb-item	encaixe	prefix	—
+E005	breadcrumb-item	encaixe	principal	—
+E005	breadcrumb-item	encaixe	separator	—
+E005	breadcrumb-item	encaixe	suffix	—
+E005	breadcrumb-item	parte	base	—
+E005	breadcrumb-item	parte	label	—
+E005	breadcrumb-item	parte	prefix	—
+E005	breadcrumb-item	parte	separator	—
+E005	breadcrumb-item	parte	suffix	—
+E006	tab	atributo	active	boolean / padrão false
+E006	tab	atributo	closable	boolean / padrão false
+E006	tab	atributo	disabled	boolean / padrão false
+E006	tab	atributo	panel	string / padrão ''
+E006	tab	campo	active	boolean / padrão false
+E006	tab	campo	closable	boolean / padrão false
+E006	tab	campo	disabled	boolean / padrão false
+E006	tab	campo	panel	string / padrão ''
+E006	tab	campo	tab	HTMLElement
+E006	tab	encaixe	principal	—
+E006	tab	evento	sl-close	—
+E006	tab	parte	base	—
+E006	tab	parte	close-button	—
+E006	tab	parte	close-button__base	—
+E006	tab-group	atributo	activation	'auto' | 'manual' / padrão 'auto'
+E006	tab-group	atributo	fixed-scroll-controls	boolean / padrão false
+E006	tab-group	atributo	no-scroll-controls	boolean / padrão false
+E006	tab-group	atributo	placement	'top' | 'bottom' | 'start' | 'end' / padrão 'top'
+E006	tab-group	campo	activation	'auto' | 'manual' / padrão 'auto'
+E006	tab-group	campo	body	HTMLSlotElement
+E006	tab-group	campo	fixedScrollControls	boolean / padrão false
+E006	tab-group	campo	indicator	HTMLElement
+E006	tab-group	campo	nav	HTMLElement
+E006	tab-group	campo	noScrollControls	boolean / padrão false
+E006	tab-group	campo	placement	'top' | 'bottom' | 'start' | 'end' / padrão 'top'
+E006	tab-group	campo	tabGroup	HTMLElement
+E006	tab-group	encaixe	nav	—
+E006	tab-group	encaixe	principal	—
+E006	tab-group	estilo	--indicator-color	—
+E006	tab-group	estilo	--track-color	—
+E006	tab-group	estilo	--track-width	—
+E006	tab-group	evento	sl-tab-hide	—
+E006	tab-group	evento	sl-tab-show	—
+E006	tab-group	método	show	—
+E006	tab-group	método	syncIndicator	—
+E006	tab-group	método	updateScrollControls	—
+E006	tab-group	parte	active-tab-indicator	—
+E006	tab-group	parte	base	—
+E006	tab-group	parte	body	—
+E006	tab-group	parte	nav	—
+E006	tab-group	parte	scroll-button	—
+E006	tab-group	parte	scroll-button--end	—
+E006	tab-group	parte	scroll-button--start	—
+E006	tab-group	parte	scroll-button__base	—
+E006	tab-group	parte	tabs	—
+E006	tab-panel	atributo	active	boolean / padrão false
+E006	tab-panel	atributo	name	string / padrão ''
+E006	tab-panel	campo	active	boolean / padrão false
+E006	tab-panel	campo	name	string / padrão ''
+E006	tab-panel	encaixe	principal	—
+E006	tab-panel	estilo	--padding	—
+E006	tab-panel	parte	base	—
+E008	icon	atributo	label	string / padrão ''
+E008	icon	atributo	library	string / padrão 'default'
+E008	icon	atributo	name	string | undefined
+E008	icon	atributo	src	string | undefined
+E008	icon	campo	label	string / padrão ''
+E008	icon	campo	library	string / padrão 'default'
+E008	icon	campo	name	string | undefined
+E008	icon	campo	src	string | undefined
+E008	icon	evento	sl-error	—
+E008	icon	evento	sl-load	—
+E008	icon	método	setIcon	—
+E008	icon	parte	svg	—
+E008	icon	parte	use	—
+E011	avatar	atributo	image	string / padrão ''
+E011	avatar	atributo	initials	string / padrão ''
+E011	avatar	atributo	label	string / padrão ''
+E011	avatar	atributo	loading	'eager' | 'lazy' / padrão 'eager'
+E011	avatar	atributo	shape	'circle' | 'square' | 'rounded' / padrão 'circle'
+E011	avatar	campo	image	string / padrão ''
+E011	avatar	campo	initials	string / padrão ''
+E011	avatar	campo	label	string / padrão ''
+E011	avatar	campo	loading	'eager' | 'lazy' / padrão 'eager'
+E011	avatar	campo	shape	'circle' | 'square' | 'rounded' / padrão 'circle'
+E011	avatar	encaixe	icon	—
+E011	avatar	estilo	--size	—
+E011	avatar	evento	sl-error	—
+E011	avatar	parte	base	—
+E011	avatar	parte	icon	—
+E011	avatar	parte	image	—
+E011	avatar	parte	initials	—
+E012	divider	atributo	vertical	boolean / padrão false
+E012	divider	campo	vertical	boolean / padrão false
+E012	divider	estilo	--color	—
+E012	divider	estilo	--spacing	—
+E012	divider	estilo	--width	—
+E013	card	encaixe	footer	—
+E013	card	encaixe	header	—
+E013	card	encaixe	image	—
+E013	card	encaixe	principal	—
+E013	card	estilo	--border-color	—
+E013	card	estilo	--border-radius	—
+E013	card	estilo	--border-width	—
+E013	card	estilo	--padding	—
+E013	card	parte	base	—
+E013	card	parte	body	—
+E013	card	parte	footer	—
+E013	card	parte	header	—
+E013	card	parte	image	—
+E019	input	atributo	autocapitalize	'off' | 'none' | 'on' | 'sentences' | 'words' | 'characters'
+E019	input	atributo	autocomplete	string
+E019	input	atributo	autocorrect	'off' | 'on'
+E019	input	atributo	autofocus	boolean
+E019	input	atributo	clearable	boolean / padrão false
+E019	input	atributo	disabled	boolean / padrão false
+E019	input	atributo	enterkeyhint	'enter' | 'done' | 'go' | 'next' | 'previous' | 'search' | 'send'
+E019	input	atributo	filled	boolean / padrão false
+E019	input	atributo	form	string / padrão ''
+E019	input	atributo	help-text	string / padrão ''
+E019	input	atributo	inputmode	'none' | 'text' | 'decimal' | 'numeric' | 'tel' | 'search' | 'email' | 'url'
+E019	input	atributo	label	string / padrão ''
+E019	input	atributo	max	number | string
+E019	input	atributo	maxlength	number
+E019	input	atributo	min	number | string
+E019	input	atributo	minlength	number
+E019	input	atributo	name	string / padrão ''
+E019	input	atributo	no-spin-buttons	boolean / padrão false
+E019	input	atributo	password-toggle	boolean / padrão false
+E019	input	atributo	password-visible	boolean / padrão false
+E019	input	atributo	pattern	string
+E019	input	atributo	pill	boolean / padrão false
+E019	input	atributo	placeholder	string / padrão ''
+E019	input	atributo	readonly	boolean / padrão false
+E019	input	atributo	required	boolean / padrão false
+E019	input	atributo	size	'small' | 'medium' | 'large' / padrão 'medium'
+E019	input	atributo	spellcheck	boolean / padrão true
+E019	input	atributo	step	number | 'any'
+E019	input	atributo	title	string / padrão ''
+E019	input	atributo	type	padrão 'text'
+E019	input	atributo	value	string / padrão ''
+E019	input	campo	autocapitalize	'off' | 'none' | 'on' | 'sentences' | 'words' | 'characters'
+E019	input	campo	autocomplete	string
+E019	input	campo	autocorrect	'off' | 'on'
+E019	input	campo	autofocus	boolean
+E019	input	campo	clearable	boolean / padrão false
+E019	input	campo	defaultValue	string / padrão ''
+E019	input	campo	disabled	boolean / padrão false
+E019	input	campo	enterkeyhint	'enter' | 'done' | 'go' | 'next' | 'previous' | 'search' | 'send'
+E019	input	campo	filled	boolean / padrão false
+E019	input	campo	form	string / padrão ''
+E019	input	campo	helpText	string / padrão ''
+E019	input	campo	input	HTMLInputElement
+E019	input	campo	inputmode	'none' | 'text' | 'decimal' | 'numeric' | 'tel' | 'search' | 'email' | 'url'
+E019	input	campo	label	string / padrão ''
+E019	input	campo	max	number | string
+E019	input	campo	maxlength	number
+E019	input	campo	min	number | string
+E019	input	campo	minlength	number
+E019	input	campo	name	string / padrão ''
+E019	input	campo	noSpinButtons	boolean / padrão false
+E019	input	campo	passwordToggle	boolean / padrão false
+E019	input	campo	passwordVisible	boolean / padrão false
+E019	input	campo	pattern	string
+E019	input	campo	pill	boolean / padrão false
+E019	input	campo	placeholder	string / padrão ''
+E019	input	campo	readonly	boolean / padrão false
+E019	input	campo	required	boolean / padrão false
+E019	input	campo	size	'small' | 'medium' | 'large' / padrão 'medium'
+E019	input	campo	spellcheck	boolean / padrão true
+E019	input	campo	step	number | 'any'
+E019	input	campo	title	string / padrão ''
+E019	input	campo	type	padrão 'text'
+E019	input	campo	validationMessage	—
+E019	input	campo	validity	—
+E019	input	campo	value	string / padrão ''
+E019	input	campo	valueAsDate	—
+E019	input	campo	valueAsNumber	—
+E019	input	encaixe	clear-icon	—
+E019	input	encaixe	help-text	—
+E019	input	encaixe	hide-password-icon	—
+E019	input	encaixe	label	—
+E019	input	encaixe	prefix	—
+E019	input	encaixe	show-password-icon	—
+E019	input	encaixe	suffix	—
+E019	input	evento	sl-blur	—
+E019	input	evento	sl-change	—
+E019	input	evento	sl-clear	—
+E019	input	evento	sl-focus	—
+E019	input	evento	sl-input	—
+E019	input	evento	sl-invalid	—
+E019	input	método	blur	—
+E019	input	método	checkValidity	—
+E019	input	método	focus	—
+E019	input	método	getForm	—
+E019	input	método	reportValidity	—
+E019	input	método	select	—
+E019	input	método	setCustomValidity	—
+E019	input	método	setRangeText	—
+E019	input	método	setSelectionRange	—
+E019	input	método	showPicker	—
+E019	input	método	stepDown	—
+E019	input	método	stepUp	—
+E019	input	parte	base	—
+E019	input	parte	clear-button	—
+E019	input	parte	form-control	—
+E019	input	parte	form-control-help-text	—
+E019	input	parte	form-control-input	—
+E019	input	parte	form-control-label	—
+E019	input	parte	input	—
+E019	input	parte	password-toggle-button	—
+E019	input	parte	prefix	—
+E019	input	parte	suffix	—
+E020	textarea	atributo	autocapitalize	'off' | 'none' | 'on' | 'sentences' | 'words' | 'characters'
+E020	textarea	atributo	autocomplete	string
+E020	textarea	atributo	autocorrect	string
+E020	textarea	atributo	autofocus	boolean
+E020	textarea	atributo	disabled	boolean / padrão false
+E020	textarea	atributo	enterkeyhint	'enter' | 'done' | 'go' | 'next' | 'previous' | 'search' | 'send'
+E020	textarea	atributo	filled	boolean / padrão false
+E020	textarea	atributo	form	string / padrão ''
+E020	textarea	atributo	help-text	string / padrão ''
+E020	textarea	atributo	inputmode	'none' | 'text' | 'decimal' | 'numeric' | 'tel' | 'search' | 'email' | 'url'
+E020	textarea	atributo	label	string / padrão ''
+E020	textarea	atributo	maxlength	number
+E020	textarea	atributo	minlength	number
+E020	textarea	atributo	name	string / padrão ''
+E020	textarea	atributo	placeholder	string / padrão ''
+E020	textarea	atributo	readonly	boolean / padrão false
+E020	textarea	atributo	required	boolean / padrão false
+E020	textarea	atributo	resize	'none' | 'vertical' | 'auto' / padrão 'vertical'
+E020	textarea	atributo	rows	number / padrão 4
+E020	textarea	atributo	size	'small' | 'medium' | 'large' / padrão 'medium'
+E020	textarea	atributo	spellcheck	boolean / padrão true
+E020	textarea	atributo	title	string / padrão ''
+E020	textarea	atributo	value	string / padrão ''
+E020	textarea	campo	autocapitalize	'off' | 'none' | 'on' | 'sentences' | 'words' | 'characters'
+E020	textarea	campo	autocomplete	string
+E020	textarea	campo	autocorrect	string
+E020	textarea	campo	autofocus	boolean
+E020	textarea	campo	defaultValue	string / padrão ''
+E020	textarea	campo	disabled	boolean / padrão false
+E020	textarea	campo	enterkeyhint	'enter' | 'done' | 'go' | 'next' | 'previous' | 'search' | 'send'
+E020	textarea	campo	filled	boolean / padrão false
+E020	textarea	campo	form	string / padrão ''
+E020	textarea	campo	helpText	string / padrão ''
+E020	textarea	campo	input	HTMLTextAreaElement
+E020	textarea	campo	inputmode	'none' | 'text' | 'decimal' | 'numeric' | 'tel' | 'search' | 'email' | 'url'
+E020	textarea	campo	label	string / padrão ''
+E020	textarea	campo	maxlength	number
+E020	textarea	campo	minlength	number
+E020	textarea	campo	name	string / padrão ''
+E020	textarea	campo	placeholder	string / padrão ''
+E020	textarea	campo	readonly	boolean / padrão false
+E020	textarea	campo	required	boolean / padrão false
+E020	textarea	campo	resize	'none' | 'vertical' | 'auto' / padrão 'vertical'
+E020	textarea	campo	rows	number / padrão 4
+E020	textarea	campo	size	'small' | 'medium' | 'large' / padrão 'medium'
+E020	textarea	campo	sizeAdjuster	HTMLTextAreaElement
+E020	textarea	campo	spellcheck	boolean / padrão true
+E020	textarea	campo	title	string / padrão ''
+E020	textarea	campo	validationMessage	—
+E020	textarea	campo	validity	—
+E020	textarea	campo	value	string / padrão ''
+E020	textarea	encaixe	help-text	—
+E020	textarea	encaixe	label	—
+E020	textarea	evento	sl-blur	—
+E020	textarea	evento	sl-change	—
+E020	textarea	evento	sl-focus	—
+E020	textarea	evento	sl-input	—
+E020	textarea	evento	sl-invalid	—
+E020	textarea	método	blur	—
+E020	textarea	método	checkValidity	—
+E020	textarea	método	focus	—
+E020	textarea	método	getForm	—
+E020	textarea	método	reportValidity	—
+E020	textarea	método	scrollPosition	—
+E020	textarea	método	select	—
+E020	textarea	método	setCustomValidity	—
+E020	textarea	método	setRangeText	—
+E020	textarea	método	setSelectionRange	—
+E020	textarea	parte	base	—
+E020	textarea	parte	form-control	—
+E020	textarea	parte	form-control-help-text	—
+E020	textarea	parte	form-control-input	—
+E020	textarea	parte	form-control-label	—
+E020	textarea	parte	textarea	—
+E024	option	atributo	disabled	boolean / padrão false
+E024	option	atributo	value	string / padrão ''
+E024	option	campo	current	boolean / padrão false
+E024	option	campo	defaultSlot	HTMLSlotElement
+E024	option	campo	disabled	boolean / padrão false
+E024	option	campo	hasHover	boolean / padrão false
+E024	option	campo	selected	boolean / padrão false
+E024	option	campo	value	string / padrão ''
+E024	option	encaixe	prefix	—
+E024	option	encaixe	principal	—
+E024	option	encaixe	suffix	—
+E024	option	método	getTextLabel	—
+E024	option	parte	base	—
+E024	option	parte	checked-icon	—
+E024	option	parte	label	—
+E024	option	parte	prefix	—
+E024	option	parte	suffix	—
+E024	select	atributo	clearable	boolean / padrão false
+E024	select	atributo	disabled	boolean / padrão false
+E024	select	atributo	filled	boolean / padrão false
+E024	select	atributo	form	string / padrão ''
+E024	select	atributo	getTag	—
+E024	select	atributo	help-text	string / padrão ''
+E024	select	atributo	hoist	boolean / padrão false
+E024	select	atributo	label	string / padrão ''
+E024	select	atributo	max-options-visible	number / padrão 3
+E024	select	atributo	multiple	boolean / padrão false
+E024	select	atributo	name	string / padrão ''
+E024	select	atributo	open	boolean / padrão false
+E024	select	atributo	pill	boolean / padrão false
+E024	select	atributo	placeholder	string / padrão ''
+E024	select	atributo	placement	'top' | 'bottom' / padrão 'bottom'
+E024	select	atributo	required	boolean / padrão false
+E024	select	atributo	size	'small' | 'medium' | 'large' / padrão 'medium'
+E024	select	atributo	value	string | string[] / padrão ''
+E024	select	campo	clearable	boolean / padrão false
+E024	select	campo	combobox	HTMLSlotElement
+E024	select	campo	currentOption	SlOption
+E024	select	campo	defaultValue	string | string[] / padrão ''
+E024	select	campo	disabled	boolean / padrão false
+E024	select	campo	displayInput	HTMLInputElement
+E024	select	campo	displayLabel	string / padrão ''
+E024	select	campo	filled	boolean / padrão false
+E024	select	campo	form	string / padrão ''
+E024	select	campo	getTag	—
+E024	select	campo	helpText	string / padrão ''
+E024	select	campo	hoist	boolean / padrão false
+E024	select	campo	label	string / padrão ''
+E024	select	campo	listbox	HTMLSlotElement
+E024	select	campo	maxOptionsVisible	number / padrão 3
+E024	select	campo	multiple	boolean / padrão false
+E024	select	campo	name	string / padrão ''
+E024	select	campo	open	boolean / padrão false
+E024	select	campo	pill	boolean / padrão false
+E024	select	campo	placeholder	string / padrão ''
+E024	select	campo	placement	'top' | 'bottom' / padrão 'bottom'
+E024	select	campo	popup	SlPopup
+E024	select	campo	required	boolean / padrão false
+E024	select	campo	selectedOptions	SlOption[] / padrão []
+E024	select	campo	size	'small' | 'medium' | 'large' / padrão 'medium'
+E024	select	campo	validationMessage	—
+E024	select	campo	validity	—
+E024	select	campo	value	—
+E024	select	campo	valueInput	HTMLInputElement
+E024	select	encaixe	clear-icon	—
+E024	select	encaixe	expand-icon	—
+E024	select	encaixe	help-text	—
+E024	select	encaixe	label	—
+E024	select	encaixe	prefix	—
+E024	select	encaixe	principal	—
+E024	select	encaixe	suffix	—
+E024	select	evento	sl-after-hide	—
+E024	select	evento	sl-after-show	—
+E024	select	evento	sl-blur	—
+E024	select	evento	sl-change	—
+E024	select	evento	sl-clear	—
+E024	select	evento	sl-focus	—
+E024	select	evento	sl-hide	—
+E024	select	evento	sl-input	—
+E024	select	evento	sl-invalid	—
+E024	select	evento	sl-show	—
+E024	select	método	blur	—
+E024	select	método	checkValidity	—
+E024	select	método	focus	—
+E024	select	método	getForm	—
+E024	select	método	hide	—
+E024	select	método	reportValidity	—
+E024	select	método	setCustomValidity	—
+E024	select	método	show	—
+E024	select	parte	clear-button	—
+E024	select	parte	combobox	—
+E024	select	parte	display-input	—
+E024	select	parte	expand-icon	—
+E024	select	parte	form-control	—
+E024	select	parte	form-control-help-text	—
+E024	select	parte	form-control-input	—
+E024	select	parte	form-control-label	—
+E024	select	parte	listbox	—
+E024	select	parte	prefix	—
+E024	select	parte	suffix	—
+E024	select	parte	tag	—
+E024	select	parte	tag__base	—
+E024	select	parte	tag__content	—
+E024	select	parte	tag__remove-button	—
+E024	select	parte	tag__remove-button__base	—
+E024	select	parte	tags	—
+E026	checkbox	atributo	checked	boolean / padrão false
+E026	checkbox	atributo	disabled	boolean / padrão false
+E026	checkbox	atributo	form	string / padrão ''
+E026	checkbox	atributo	help-text	string / padrão ''
+E026	checkbox	atributo	indeterminate	boolean / padrão false
+E026	checkbox	atributo	name	string / padrão ''
+E026	checkbox	atributo	required	boolean / padrão false
+E026	checkbox	atributo	size	'small' | 'medium' | 'large' / padrão 'medium'
+E026	checkbox	atributo	title	string / padrão ''
+E026	checkbox	atributo	value	string
+E026	checkbox	campo	checked	boolean / padrão false
+E026	checkbox	campo	defaultChecked	boolean / padrão false
+E026	checkbox	campo	disabled	boolean / padrão false
+E026	checkbox	campo	form	string / padrão ''
+E026	checkbox	campo	helpText	string / padrão ''
+E026	checkbox	campo	indeterminate	boolean / padrão false
+E026	checkbox	campo	input	HTMLInputElement
+E026	checkbox	campo	name	string / padrão ''
+E026	checkbox	campo	required	boolean / padrão false
+E026	checkbox	campo	size	'small' | 'medium' | 'large' / padrão 'medium'
+E026	checkbox	campo	title	string / padrão ''
+E026	checkbox	campo	validationMessage	—
+E026	checkbox	campo	validity	—
+E026	checkbox	campo	value	string
+E026	checkbox	encaixe	help-text	—
+E026	checkbox	encaixe	principal	—
+E026	checkbox	evento	sl-blur	—
+E026	checkbox	evento	sl-change	—
+E026	checkbox	evento	sl-focus	—
+E026	checkbox	evento	sl-input	—
+E026	checkbox	evento	sl-invalid	—
+E026	checkbox	método	blur	—
+E026	checkbox	método	checkValidity	—
+E026	checkbox	método	click	—
+E026	checkbox	método	focus	—
+E026	checkbox	método	getForm	—
+E026	checkbox	método	reportValidity	—
+E026	checkbox	método	setCustomValidity	—
+E026	checkbox	parte	base	—
+E026	checkbox	parte	checked-icon	—
+E026	checkbox	parte	control	—
+E026	checkbox	parte	control--checked	—
+E026	checkbox	parte	control--indeterminate	—
+E026	checkbox	parte	form-control-help-text	—
+E026	checkbox	parte	indeterminate-icon	—
+E026	checkbox	parte	label	—
+E027	radio	atributo	disabled	boolean / padrão false
+E027	radio	atributo	size	'small' | 'medium' | 'large' / padrão 'medium'
+E027	radio	atributo	value	string
+E027	radio	campo	checked	boolean / padrão false
+E027	radio	campo	disabled	boolean / padrão false
+E027	radio	campo	size	'small' | 'medium' | 'large' / padrão 'medium'
+E027	radio	campo	value	string
+E027	radio	encaixe	principal	—
+E027	radio	evento	sl-blur	—
+E027	radio	evento	sl-focus	—
+E027	radio	parte	base	—
+E027	radio	parte	checked-icon	—
+E027	radio	parte	control	—
+E027	radio	parte	control--checked	—
+E027	radio	parte	label	—
+E027	radio-button	atributo	disabled	boolean / padrão false
+E027	radio-button	atributo	pill	boolean / padrão false
+E027	radio-button	atributo	size	'small' | 'medium' | 'large' / padrão 'medium'
+E027	radio-button	atributo	value	string
+E027	radio-button	campo	disabled	boolean / padrão false
+E027	radio-button	campo	hiddenInput	HTMLInputElement
+E027	radio-button	campo	input	HTMLInputElement
+E027	radio-button	campo	pill	boolean / padrão false
+E027	radio-button	campo	size	'small' | 'medium' | 'large' / padrão 'medium'
+E027	radio-button	campo	value	string
+E027	radio-button	encaixe	prefix	—
+E027	radio-button	encaixe	principal	—
+E027	radio-button	encaixe	suffix	—
+E027	radio-button	evento	sl-blur	—
+E027	radio-button	evento	sl-focus	—
+E027	radio-button	método	blur	—
+E027	radio-button	método	focus	—
+E027	radio-button	parte	base	—
+E027	radio-button	parte	button	—
+E027	radio-button	parte	button--checked	—
+E027	radio-button	parte	label	—
+E027	radio-button	parte	prefix	—
+E027	radio-button	parte	suffix	—
+E027	radio-group	atributo	form	string / padrão ''
+E027	radio-group	atributo	help-text	string / padrão ''
+E027	radio-group	atributo	label	string / padrão ''
+E027	radio-group	atributo	name	string / padrão 'option'
+E027	radio-group	atributo	required	boolean / padrão false
+E027	radio-group	atributo	size	'small' | 'medium' | 'large' / padrão 'medium'
+E027	radio-group	atributo	value	string / padrão ''
+E027	radio-group	campo	defaultSlot	HTMLSlotElement
+E027	radio-group	campo	defaultValue	string / padrão ''
+E027	radio-group	campo	form	string / padrão ''
+E027	radio-group	campo	helpText	string / padrão ''
+E027	radio-group	campo	label	string / padrão ''
+E027	radio-group	campo	name	string / padrão 'option'
+E027	radio-group	campo	required	boolean / padrão false
+E027	radio-group	campo	size	'small' | 'medium' | 'large' / padrão 'medium'
+E027	radio-group	campo	validationInput	HTMLInputElement
+E027	radio-group	campo	validationMessage	—
+E027	radio-group	campo	validity	—
+E027	radio-group	campo	value	string / padrão ''
+E027	radio-group	encaixe	help-text	—
+E027	radio-group	encaixe	label	—
+E027	radio-group	encaixe	principal	—
+E027	radio-group	evento	sl-change	—
+E027	radio-group	evento	sl-input	—
+E027	radio-group	evento	sl-invalid	—
+E027	radio-group	método	checkValidity	—
+E027	radio-group	método	focus	—
+E027	radio-group	método	getForm	—
+E027	radio-group	método	reportValidity	—
+E027	radio-group	método	setCustomValidity	—
+E027	radio-group	parte	button-group	—
+E027	radio-group	parte	button-group__base	—
+E027	radio-group	parte	form-control	—
+E027	radio-group	parte	form-control-help-text	—
+E027	radio-group	parte	form-control-input	—
+E027	radio-group	parte	form-control-label	—
+E028	switch	atributo	checked	boolean / padrão false
+E028	switch	atributo	disabled	boolean / padrão false
+E028	switch	atributo	form	string / padrão ''
+E028	switch	atributo	help-text	string / padrão ''
+E028	switch	atributo	name	string / padrão ''
+E028	switch	atributo	required	boolean / padrão false
+E028	switch	atributo	size	'small' | 'medium' | 'large' / padrão 'medium'
+E028	switch	atributo	title	string / padrão ''
+E028	switch	atributo	value	string
+E028	switch	campo	checked	boolean / padrão false
+E028	switch	campo	defaultChecked	boolean / padrão false
+E028	switch	campo	disabled	boolean / padrão false
+E028	switch	campo	form	string / padrão ''
+E028	switch	campo	helpText	string / padrão ''
+E028	switch	campo	input	HTMLInputElement
+E028	switch	campo	name	string / padrão ''
+E028	switch	campo	required	boolean / padrão false
+E028	switch	campo	size	'small' | 'medium' | 'large' / padrão 'medium'
+E028	switch	campo	title	string / padrão ''
+E028	switch	campo	validationMessage	—
+E028	switch	campo	validity	—
+E028	switch	campo	value	string
+E028	switch	encaixe	help-text	—
+E028	switch	encaixe	principal	—
+E028	switch	estilo	--height	—
+E028	switch	estilo	--thumb-size	—
+E028	switch	estilo	--width	—
+E028	switch	evento	sl-blur	—
+E028	switch	evento	sl-change	—
+E028	switch	evento	sl-focus	—
+E028	switch	evento	sl-input	—
+E028	switch	evento	sl-invalid	—
+E028	switch	método	blur	—
+E028	switch	método	checkValidity	—
+E028	switch	método	click	—
+E028	switch	método	focus	—
+E028	switch	método	getForm	—
+E028	switch	método	reportValidity	—
+E028	switch	método	setCustomValidity	—
+E028	switch	parte	base	—
+E028	switch	parte	control	—
+E028	switch	parte	form-control-help-text	—
+E028	switch	parte	label	—
+E028	switch	parte	thumb	—
+E032	dialog	atributo	label	string / padrão ''
+E032	dialog	atributo	no-header	boolean / padrão false
+E032	dialog	atributo	open	boolean / padrão false
+E032	dialog	campo	dialog	HTMLElement
+E032	dialog	campo	label	string / padrão ''
+E032	dialog	campo	modal	—
+E032	dialog	campo	noHeader	boolean / padrão false
+E032	dialog	campo	open	boolean / padrão false
+E032	dialog	campo	overlay	HTMLElement
+E032	dialog	campo	panel	HTMLElement
+E032	dialog	encaixe	footer	—
+E032	dialog	encaixe	header-actions	—
+E032	dialog	encaixe	label	—
+E032	dialog	encaixe	principal	—
+E032	dialog	estilo	--body-spacing	—
+E032	dialog	estilo	--footer-spacing	—
+E032	dialog	estilo	--header-spacing	—
+E032	dialog	estilo	--width	—
+E032	dialog	evento	sl-after-hide	—
+E032	dialog	evento	sl-after-show	—
+E032	dialog	evento	sl-hide	—
+E032	dialog	evento	sl-initial-focus	—
+E032	dialog	evento	sl-request-close	—
+E032	dialog	evento	sl-show	—
+E032	dialog	método	hide	—
+E032	dialog	método	show	—
+E032	dialog	parte	base	—
+E032	dialog	parte	body	—
+E032	dialog	parte	close-button	—
+E032	dialog	parte	close-button__base	—
+E032	dialog	parte	footer	—
+E032	dialog	parte	header	—
+E032	dialog	parte	header-actions	—
+E032	dialog	parte	overlay	—
+E032	dialog	parte	panel	—
+E032	dialog	parte	title	—
+E033	details	atributo	disabled	boolean / padrão false
+E033	details	atributo	open	boolean / padrão false
+E033	details	atributo	summary	string
+E033	details	campo	body	HTMLElement
+E033	details	campo	details	HTMLDetailsElement
+E033	details	campo	detailsObserver	MutationObserver
+E033	details	campo	disabled	boolean / padrão false
+E033	details	campo	expandIconSlot	HTMLSlotElement
+E033	details	campo	header	HTMLElement
+E033	details	campo	open	boolean / padrão false
+E033	details	campo	summary	string
+E033	details	encaixe	collapse-icon	—
+E033	details	encaixe	expand-icon	—
+E033	details	encaixe	principal	—
+E033	details	encaixe	summary	—
+E033	details	evento	sl-after-hide	—
+E033	details	evento	sl-after-show	—
+E033	details	evento	sl-hide	—
+E033	details	evento	sl-show	—
+E033	details	método	hide	—
+E033	details	método	show	—
+E033	details	parte	base	—
+E033	details	parte	content	—
+E033	details	parte	header	—
+E033	details	parte	summary	—
+E033	details	parte	summary-icon	—
+E034	tooltip	atributo	content	string / padrão ''
+E034	tooltip	atributo	disabled	boolean / padrão false
+E034	tooltip	atributo	distance	number / padrão 8
+E034	tooltip	atributo	hoist	boolean / padrão false
+E034	tooltip	atributo	open	boolean / padrão false
+E034	tooltip	atributo	placement	padrão 'top'
+E034	tooltip	atributo	skidding	number / padrão 0
+E034	tooltip	atributo	trigger	string / padrão 'hover focus'
+E034	tooltip	campo	body	HTMLElement
+E034	tooltip	campo	content	string / padrão ''
+E034	tooltip	campo	defaultSlot	HTMLSlotElement
+E034	tooltip	campo	disabled	boolean / padrão false
+E034	tooltip	campo	distance	number / padrão 8
+E034	tooltip	campo	hoist	boolean / padrão false
+E034	tooltip	campo	open	boolean / padrão false
+E034	tooltip	campo	placement	padrão 'top'
+E034	tooltip	campo	popup	SlPopup
+E034	tooltip	campo	skidding	number / padrão 0
+E034	tooltip	campo	trigger	string / padrão 'hover focus'
+E034	tooltip	encaixe	content	—
+E034	tooltip	encaixe	principal	—
+E034	tooltip	estilo	--hide-delay	—
+E034	tooltip	estilo	--max-width	—
+E034	tooltip	estilo	--show-delay	—
+E034	tooltip	evento	sl-after-hide	—
+E034	tooltip	evento	sl-after-show	—
+E034	tooltip	evento	sl-hide	—
+E034	tooltip	evento	sl-show	—
+E034	tooltip	método	hide	—
+E034	tooltip	método	show	—
+E034	tooltip	parte	base	—
+E034	tooltip	parte	base__arrow	—
+E034	tooltip	parte	base__popup	—
+E034	tooltip	parte	body	—
+E035	alert	atributo	closable	boolean / padrão false
+E035	alert	atributo	countdown	'rtl' | 'ltr' | undefined
+E035	alert	atributo	duration	padrão Infinity
+E035	alert	atributo	open	boolean / padrão false
+E035	alert	atributo	variant	'primary' | 'success' | 'neutral' | 'warning' | 'danger' / padrão 'primary'
+E035	alert	campo	base	HTMLElement
+E035	alert	campo	closable	boolean / padrão false
+E035	alert	campo	countdown	'rtl' | 'ltr' | undefined
+E035	alert	campo	countdownElement	HTMLElement
+E035	alert	campo	duration	padrão Infinity
+E035	alert	campo	open	boolean / padrão false
+E035	alert	campo	variant	'primary' | 'success' | 'neutral' | 'warning' | 'danger' / padrão 'primary'
+E035	alert	encaixe	icon	—
+E035	alert	encaixe	principal	—
+E035	alert	evento	sl-after-hide	—
+E035	alert	evento	sl-after-show	—
+E035	alert	evento	sl-hide	—
+E035	alert	evento	sl-show	—
+E035	alert	método	hide	—
+E035	alert	método	show	—
+E035	alert	método	toast	—
+E035	alert	parte	base	—
+E035	alert	parte	close-button	—
+E035	alert	parte	close-button__base	—
+E035	alert	parte	icon	—
+E035	alert	parte	message	—
+E037	badge	atributo	pill	boolean / padrão false
+E037	badge	atributo	pulse	boolean / padrão false
+E037	badge	atributo	variant	'primary' | 'success' | 'neutral' | 'warning' | 'danger' / padrão 'primary'
+E037	badge	campo	pill	boolean / padrão false
+E037	badge	campo	pulse	boolean / padrão false
+E037	badge	campo	variant	'primary' | 'success' | 'neutral' | 'warning' | 'danger' / padrão 'primary'
+E037	badge	encaixe	principal	—
+E037	badge	parte	base	—
+E038	spinner	estilo	--indicator-color	—
+E038	spinner	estilo	--speed	—
+E038	spinner	estilo	--track-color	—
+E038	spinner	estilo	--track-width	—
+E038	spinner	parte	base	—
+E039	progress-bar	atributo	indeterminate	boolean / padrão false
+E039	progress-bar	atributo	label	string / padrão ''
+E039	progress-bar	atributo	value	number / padrão 0
+E039	progress-bar	campo	indeterminate	boolean / padrão false
+E039	progress-bar	campo	label	string / padrão ''
+E039	progress-bar	campo	value	number / padrão 0
+E039	progress-bar	encaixe	principal	—
+E039	progress-bar	estilo	--height	—
+E039	progress-bar	estilo	--indicator-color	—
+E039	progress-bar	estilo	--label-color	—
+E039	progress-bar	estilo	--track-color	—
+E039	progress-bar	parte	base	—
+E039	progress-bar	parte	indicator	—
+E039	progress-bar	parte	label	—
+E039	progress-ring	atributo	label	string / padrão ''
+E039	progress-ring	atributo	value	number / padrão 0
+E039	progress-ring	campo	indicator	SVGCircleElement
+E039	progress-ring	campo	indicatorOffset	string
+E039	progress-ring	campo	label	string / padrão ''
+E039	progress-ring	campo	value	number / padrão 0
+E039	progress-ring	encaixe	principal	—
+E039	progress-ring	estilo	--indicator-color	—
+E039	progress-ring	estilo	--indicator-transition-duration	—
+E039	progress-ring	estilo	--indicator-width	—
+E039	progress-ring	estilo	--size	—
+E039	progress-ring	estilo	--track-color	—
+E039	progress-ring	estilo	--track-width	—
+E039	progress-ring	parte	base	—
+E039	progress-ring	parte	label	—
+E040	skeleton	atributo	effect	'pulse' | 'sheen' | 'none' / padrão 'none'
+E040	skeleton	campo	effect	'pulse' | 'sheen' | 'none' / padrão 'none'
+E040	skeleton	estilo	--border-radius	—
+E040	skeleton	estilo	--color	—
+E040	skeleton	estilo	--sheen-color	—
+E040	skeleton	parte	base	—
+E040	skeleton	parte	indicator	—

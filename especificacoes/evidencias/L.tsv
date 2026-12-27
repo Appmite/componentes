@@ -1,0 +1,894 @@
+ID	entrada	grupo	identificador	tipo ou padrão observado
+A009	overflow	campo	children	React_2.ReactElement
+A009	overflow	campo	groupId	string
+A009	overflow	campo	id	string
+A009	overflow	campo	pinned	boolean
+A009	overflow	campo	priority	number
+A009	overflow	evento	onOverflowChange	—
+A011	TeachingPopoverCarousel	campo	altText	React_2.ReactNode
+A011	TeachingPopoverCarousel	campo	children	TeachingPopoverCarouselPageCountRenderFunction
+A011	TeachingPopoverCarousel	campo	finalStepText	string
+A011	TeachingPopoverCarousel	campo	initialStepText	string
+A011	TeachingPopoverCarousel	campo	layout	TeachingPopoverCarouselFooterLayout
+A011	TeachingPopoverCarousel	campo	navType	'next' | 'prev'
+A011	TeachingPopoverCarousel	campo	next	—
+A011	TeachingPopoverCarousel	campo	previous	—
+A011	TeachingPopoverCarousel	campo	root	—
+A011	TeachingPopoverCarousel	campo	value	string
+A011	teaching-popover	campo	altText	React_2.ReactNode
+A011	teaching-popover	campo	announcement	—
+A011	teaching-popover	campo	children	TeachingPopoverCarouselPageCountRenderFunction
+A011	teaching-popover	campo	defaultValue	string
+A011	teaching-popover	campo	dismissButton	—
+A011	teaching-popover	campo	finalStepText	string
+A011	teaching-popover	campo	icon	—
+A011	teaching-popover	campo	initialStepText	string
+A011	teaching-popover	campo	layout	TeachingPopoverCarouselFooterLayout
+A011	teaching-popover	campo	media	—
+A011	teaching-popover	campo	mediaLength	'short' | 'medium' | 'tall'
+A011	teaching-popover	campo	navType	'next' | 'prev'
+A011	teaching-popover	campo	next	—
+A011	teaching-popover	campo	previous	—
+A011	teaching-popover	campo	primary	—
+A011	teaching-popover	campo	root	—
+A011	teaching-popover	campo	secondary	—
+A011	teaching-popover	campo	value	string
+A011	teaching-popover	evento	onFinish	—
+A011	teaching-popover	evento	onValueChange	—
+A026	ColorArea	campo	color	HsvColor
+A026	ColorArea	campo	defaultColor	HsvColor
+A026	ColorArea	campo	inputX	—
+A026	ColorArea	campo	inputY	—
+A026	ColorArea	campo	root	—
+A026	ColorArea	campo	thumb	—
+A026	ColorArea	evento	onChange	—
+A027	AlphaSlider	campo	transparency	boolean
+A027	ColorSlider	campo	channel	ColorChannel
+A027	ColorSlider	campo	color	HsvColor
+A027	ColorSlider	campo	defaultColor	HsvColor
+A027	ColorSlider	campo	input	—
+A027	ColorSlider	campo	rail	—
+A027	ColorSlider	campo	root	—
+A027	ColorSlider	campo	thumb	—
+A027	ColorSlider	campo	vertical	boolean
+A027	ColorSlider	evento	onChange	—
+A033	DataGrid	campo	children	—
+A033	DataGrid	campo	columnSizingOptions	TableColumnSizingOptions
+A033	DataGrid	campo	containerWidthOffset	number
+A033	DataGrid	campo	focusMode	DataGridBaseFocusMode
+A033	DataGrid	campo	resizableColumnsOptions	—
+A033	DataGrid	campo	selectionCell	—
+A033	DataGrid	campo	selectionMode	SelectionMode_2
+A033	DataGrid	evento	onColumnResize	—
+A033	DataGrid	evento	onSelectionChange	—
+A033	DataGrid	evento	onSortChange	—
+A062	AriaLiveAnnouncer	campo	children	—
+A062	AriaLiveAnnouncer	estado	announce	—
+B002	ToolbarToggleButton	campo	appearance	'primary' | 'subtle' | 'transparent'
+B002	ToolbarToggleButton	campo	name	string
+B002	ToolbarToggleButton	campo	value	string
+B005	toolbar	campo	appearance	'primary' | 'subtle' | 'transparent'
+B005	toolbar	campo	checkedItems	—
+B005	toolbar	campo	checkedValues	—
+B005	toolbar	campo	defaultCheckedValues	—
+B005	toolbar	campo	name	string
+B005	toolbar	campo	root	—
+B005	toolbar	campo	size	'small' | 'medium' | 'large'
+B005	toolbar	campo	value	string
+B005	toolbar	campo	vertical	boolean
+B005	toolbar	evento	onCheckedValueChange	—
+B011	accordion	campo	button	—
+B011	accordion	campo	collapseMotion	—
+B011	accordion	campo	collapsible	boolean
+B011	accordion	campo	defaultOpenItems	—
+B011	accordion	campo	disabled	boolean
+B011	accordion	campo	expandIcon	—
+B011	accordion	campo	expandIconPosition	AccordionHeaderExpandIconPosition
+B011	accordion	campo	icon	—
+B011	accordion	campo	inline	boolean
+B011	accordion	campo	multiple	boolean
+B011	accordion	campo	navigation	'linear' | 'circular'
+B011	accordion	campo	openItems	—
+B011	accordion	campo	root	—
+B011	accordion	campo	size	AccordionHeaderSize
+B011	accordion	campo	value	Value
+B011	accordion	evento	onToggle	—
+B012	drawer	campo	action	—
+B012	drawer	campo	backdropMotion	—
+B012	drawer	campo	defaultOpen	boolean
+B012	drawer	campo	dialog	—
+B012	drawer	campo	heading	—
+B012	drawer	campo	open	boolean
+B012	drawer	campo	position	'start' | 'end' | 'bottom'
+B012	drawer	campo	root	—
+B012	drawer	campo	separator	boolean
+B012	drawer	campo	size	'small' | 'medium' | 'large' | 'full'
+B012	drawer	campo	surfaceMotion	—
+B012	drawer	campo	type	'inline' | 'overlay'
+B012	drawer	campo	unmountOnClose	boolean
+B013	popover	campo	appearance	'brand' | 'inverted'
+B013	popover	campo	aria-expanded	'true' | 'false'
+B013	popover	campo	children	—
+B013	popover	campo	closeOnIframeFocus	boolean
+B013	popover	campo	closeOnScroll	boolean
+B013	popover	campo	defaultOpen	boolean
+B013	popover	campo	disableButtonEnhancement	boolean
+B013	popover	campo	inertTrapFocus	boolean
+B013	popover	campo	inline	boolean
+B013	popover	campo	legacyTrapFocus	boolean
+B013	popover	campo	mouseLeaveDelay	number
+B013	popover	campo	open	boolean
+B013	popover	campo	openOnContext	boolean
+B013	popover	campo	openOnHover	boolean
+B013	popover	campo	positioning	PositioningShorthand
+B013	popover	campo	ref	—
+B013	popover	campo	root	—
+B013	popover	campo	size	PopoverSize
+B013	popover	campo	surfaceMotion	—
+B013	popover	campo	trapFocus	boolean
+B013	popover	campo	withArrow	boolean
+B013	popover	evento	onContextMenu	—
+B013	popover	evento	onMouseEnter	—
+B013	popover	evento	onMouseLeave	—
+B013	popover	evento	onOpenChange	—
+B022	tag-picker	campo	aside	—
+B022	tag-picker	campo	children	React_2.ReactNode
+B022	tag-picker	campo	disableAutoFocus	boolean
+B022	tag-picker	campo	disabled	boolean
+B022	tag-picker	campo	filter	—
+B022	tag-picker	campo	inline	boolean
+B022	tag-picker	campo	media	—
+B022	tag-picker	campo	noOptionsElement	JSXElement
+B022	tag-picker	campo	noPopover	boolean
+B022	tag-picker	campo	open	boolean
+B022	tag-picker	campo	options	—
+B022	tag-picker	campo	query	string
+B022	tag-picker	campo	renderOption	—
+B022	tag-picker	campo	root	—
+B022	tag-picker	campo	secondaryAction	—
+B022	tag-picker	campo	secondaryContent	—
+B022	tag-picker	campo	text	string
+B022	tag-picker	campo	toggleOn	'mousedown' | 'click'
+B022	tag-picker	campo	value	string
+B022	tag-picker	evento	onOpenChange	—
+B022	tag-picker	evento	onOptionSelect	—
+B023	InteractionTag	campo	appearance	TagAppearance
+B023	InteractionTag	campo	disabled	boolean
+B023	InteractionTag	campo	hasSecondaryAction	boolean
+B023	InteractionTag	campo	icon	—
+B023	InteractionTag	campo	media	—
+B023	InteractionTag	campo	primaryText	—
+B023	InteractionTag	campo	root	—
+B023	InteractionTag	campo	secondaryText	—
+B023	InteractionTag	campo	selected	boolean
+B023	InteractionTag	campo	shape	TagShape
+B023	InteractionTag	campo	size	TagSize
+B023	InteractionTag	campo	value	Value
+B023	tags	campo	appearance	TagAppearance
+B023	tags	campo	avatarShape	AvatarShape
+B023	tags	campo	avatarSize	AvatarSize
+B023	tags	campo	defaultSelectedValues	—
+B023	tags	campo	disabled	boolean
+B023	tags	campo	dismissIcon	—
+B023	tags	campo	dismissible	boolean
+B023	tags	campo	hasSecondaryAction	boolean
+B023	tags	campo	icon	—
+B023	tags	campo	media	—
+B023	tags	campo	primaryText	—
+B023	tags	campo	root	—
+B023	tags	campo	secondaryText	—
+B023	tags	campo	selected	boolean
+B023	tags	campo	selectedValues	—
+B023	tags	campo	shape	TagShape
+B023	tags	campo	size	TagSize
+B023	tags	campo	value	Value
+B023	tags	evento	onDismiss	—
+B023	tags	evento	onTagSelect	—
+B031	slider	campo	defaultValue	number
+B031	slider	campo	disabled	boolean
+B031	slider	campo	input	—
+B031	slider	campo	max	number
+B031	slider	campo	min	number
+B031	slider	campo	rail	—
+B031	slider	campo	root	—
+B031	slider	campo	size	'small' | 'medium'
+B031	slider	campo	step	number
+B031	slider	campo	thumb	—
+B031	slider	campo	value	number
+B031	slider	campo	vertical	boolean
+B031	slider	evento	onChange	—
+B033	RatingDisplay	campo	color	'brand' | 'marigold' | 'neutral'
+B033	RatingDisplay	campo	compact	boolean
+B033	RatingDisplay	campo	count	number
+B033	RatingDisplay	campo	countText	—
+B033	RatingDisplay	campo	icon	React_2.ElementType
+B033	RatingDisplay	campo	max	number
+B033	RatingDisplay	campo	root	—
+B033	RatingDisplay	campo	size	'small' | 'medium' | 'large' | 'extra-large'
+B033	RatingDisplay	campo	value	number
+B033	RatingDisplay	campo	valueText	—
+B033	rating	campo	color	'brand' | 'marigold' | 'neutral'
+B033	rating	campo	compact	boolean
+B033	rating	campo	count	number
+B033	rating	campo	countText	—
+B033	rating	campo	defaultValue	number
+B033	rating	campo	fullValueInput	—
+B033	rating	campo	halfValueInput	—
+B033	rating	campo	icon	React_2.ElementType
+B033	rating	campo	iconFilled	React_2.ElementType
+B033	rating	campo	iconOutline	React_2.ElementType
+B033	rating	campo	itemLabel	—
+B033	rating	campo	max	number
+B033	rating	campo	name	string
+B033	rating	campo	root	—
+B033	rating	campo	selectedIcon	—
+B033	rating	campo	size	'small' | 'medium' | 'large' | 'extra-large'
+B033	rating	campo	step	0.5 | 1
+B033	rating	campo	unselectedIcon	—
+B033	rating	campo	value	number
+B033	rating	campo	valueText	—
+B033	rating	evento	onChange	—
+B034	color-picker	campo	channel	ColorChannel
+B034	color-picker	campo	color	HsvColor
+B034	color-picker	campo	defaultColor	HsvColor
+B034	color-picker	campo	input	—
+B034	color-picker	campo	inputX	—
+B034	color-picker	campo	inputY	—
+B034	color-picker	campo	rail	—
+B034	color-picker	campo	root	—
+B034	color-picker	campo	shape	'rounded' | 'square'
+B034	color-picker	campo	thumb	—
+B034	color-picker	campo	transparency	boolean
+B034	color-picker	campo	vertical	boolean
+B034	color-picker	evento	onChange	—
+B034	color-picker	evento	onColorChange	—
+B035	ColorSwatch	campo	borderColor	string
+B035	ColorSwatch	campo	color	string
+B035	ColorSwatch	campo	disabled	boolean
+B035	ColorSwatch	campo	disabledIcon	—
+B035	ColorSwatch	campo	icon	—
+B035	ColorSwatch	campo	root	—
+B035	ColorSwatch	campo	value	string
+B035	swatch-picker	campo	borderColor	string
+B035	swatch-picker	campo	color	string
+B035	swatch-picker	campo	columnCount	number
+B035	swatch-picker	campo	defaultSelectedValue	string
+B035	swatch-picker	campo	disabled	boolean
+B035	swatch-picker	campo	disabledIcon	—
+B035	swatch-picker	campo	focusMode	'arrow' | 'tab'
+B035	swatch-picker	campo	icon	—
+B035	swatch-picker	campo	items	—
+B035	swatch-picker	campo	layout	'row' | 'grid'
+B035	swatch-picker	campo	renderRow	—
+B035	swatch-picker	campo	renderSwatch	—
+B035	swatch-picker	campo	root	—
+B035	swatch-picker	campo	selectedSwatch	string
+B035	swatch-picker	campo	selectedValue	string
+B035	swatch-picker	campo	shape	'rounded' | 'square' | 'circular'
+B035	swatch-picker	campo	size	'extra-small' | 'small' | 'medium' | 'large'
+B035	swatch-picker	campo	spacing	'small' | 'medium'
+B035	swatch-picker	campo	src	string
+B035	swatch-picker	campo	value	string
+B035	swatch-picker	evento	onSelectionChange	—
+B038	PresenceBadge	campo	outOfOffice	boolean
+B038	PresenceBadge	campo	status	PresenceBadgeStatus
+B043	tree	campo	actions	—
+B043	tree	campo	appearance	'subtle' | 'subtle-alpha' | 'transparent'
+B043	tree	campo	aria-level	number
+B043	tree	campo	aria-posinset	number
+B043	tree	campo	aria-setsize	number
+B043	tree	campo	aside	—
+B043	tree	campo	checked	SingleSelectValue
+B043	tree	campo	checkedItems	—
+B043	tree	campo	children	React_2.ReactNode
+B043	tree	campo	collapseMotion	—
+B043	tree	campo	defaultCheckedItems	—
+B043	tree	campo	defaultOpenItems	—
+B043	tree	campo	description	—
+B043	tree	campo	event	—
+B043	tree	campo	expandIcon	—
+B043	tree	campo	iconAfter	—
+B043	tree	campo	iconBefore	—
+B043	tree	campo	itemType	TreeItemType
+B043	tree	campo	main	—
+B043	tree	campo	media	—
+B043	tree	campo	navigationMode	'tree' | 'treegrid'
+B043	tree	campo	open	boolean
+B043	tree	campo	openItems	—
+B043	tree	campo	parentValue	TreeItemValue
+B043	tree	campo	ref	—
+B043	tree	campo	root	—
+B043	tree	campo	selectionMode	SelectionMode_2
+B043	tree	campo	selector	—
+B043	tree	campo	size	'small' | 'medium'
+B043	tree	campo	target	HTMLElement
+B043	tree	campo	type	'ExpandIconClick'
+B043	tree	campo	value	TreeItemValue
+B043	tree	campo	visible	boolean
+B043	tree	evento	onCheckedChange	void
+B043	tree	evento	onNavigation	void
+B043	tree	evento	onOpenChange	void
+B043	tree	evento	onVisibilityChange	—
+B045	carousel	campo	activeIndex	number
+B045	carousel	campo	align	'center' | 'start' | 'end'
+B045	carousel	campo	announcement	CarouselAnnouncerFunction
+B045	carousel	campo	appearance	CarouselAppearance
+B045	carousel	campo	autoSize	boolean
+B045	carousel	campo	autoplay	—
+B045	carousel	campo	autoplayInterval	number
+B045	carousel	campo	autoplayTooltip	—
+B045	carousel	campo	cardFocus	boolean
+B045	carousel	campo	checked	boolean
+B045	carousel	campo	children	NavButtonRenderFunction
+B045	carousel	campo	circular	boolean
+B045	carousel	campo	defaultActiveIndex	number
+B045	carousel	campo	draggable	boolean
+B045	carousel	campo	groupSize	number | 'auto'
+B045	carousel	campo	image	—
+B045	carousel	campo	index	number
+B045	carousel	campo	layout	'inline' | 'inline-wide' | 'overlay' | 'overlay-wide' | 'overlay-expanded'
+B045	carousel	campo	motion	CarouselMotion
+B045	carousel	campo	navType	'prev' | 'next'
+B045	carousel	campo	next	—
+B045	carousel	campo	nextTooltip	—
+B045	carousel	campo	prev	—
+B045	carousel	campo	prevTooltip	—
+B045	carousel	campo	root	—
+B045	carousel	campo	whitespace	boolean
+B045	carousel	evento	onActiveIndexChange	—
+B045	carousel	evento	onCheckedChange	—
+B062	persona	campo	avatar	—
+B062	persona	campo	name	string
+B062	persona	campo	presence	—
+B062	persona	campo	presenceOnly	boolean
+B062	persona	campo	primaryText	—
+B062	persona	campo	quaternaryText	—
+B062	persona	campo	root	—
+B062	persona	campo	secondaryText	—
+B062	persona	campo	size	'extra-small' | 'small' | 'medium' | 'large' | 'extra-large' | 'huge'
+B062	persona	campo	tertiaryText	—
+B062	persona	campo	textAlignment	'center' | 'start'
+B062	persona	campo	textPosition	'after' | 'before' | 'below'
+B064	InfoButton	campo	info	—
+B064	InfoButton	campo	inline	boolean
+B064	InfoButton	campo	popover	—
+B064	InfoButton	campo	root	—
+B064	InfoButton	campo	size	'small' | 'medium' | 'large'
+B064	infolabel	campo	info	—
+B064	infolabel	campo	infoButton	—
+B064	infolabel	campo	inline	boolean
+B064	infolabel	campo	label	—
+B064	infolabel	campo	popover	—
+B064	infolabel	campo	root	—
+B064	infolabel	campo	size	'small' | 'medium' | 'large'
+B067	AvatarGroup	campo	avatar	—
+B067	AvatarGroup	campo	children	React_2.ReactNode
+B067	AvatarGroup	campo	content	—
+B067	AvatarGroup	campo	count	number
+B067	AvatarGroup	campo	indicator	'count' | 'icon'
+B067	AvatarGroup	campo	layout	'spread' | 'stack' | 'pie'
+B067	AvatarGroup	campo	overflowLabel	—
+B067	AvatarGroup	campo	popoverSurface	—
+B067	AvatarGroup	campo	root	—
+B067	AvatarGroup	campo	size	AvatarSize
+B067	AvatarGroup	campo	tooltip	—
+B067	AvatarGroup	campo	triggerButton	—
+B068	SplitButton	campo	menuButton	—
+B068	SplitButton	campo	primaryActionButton	—
+B068	SplitButton	campo	root	—
+E001	CompoundButton	campo	contentContainer	—
+E001	CompoundButton	campo	secondaryContent	—
+E001	button	campo	appearance	'secondary' | 'primary' | 'outline' | 'subtle' | 'transparent'
+E001	button	campo	checked	boolean
+E001	button	campo	contentContainer	—
+E001	button	campo	defaultChecked	boolean
+E001	button	campo	disabled	boolean
+E001	button	campo	disabledFocusable	boolean
+E001	button	campo	icon	—
+E001	button	campo	iconPosition	'before' | 'after'
+E001	button	campo	isAccessible	boolean
+E001	button	campo	menuButton	—
+E001	button	campo	menuIcon	—
+E001	button	campo	primaryActionButton	—
+E001	button	campo	root	—
+E001	button	campo	secondaryContent	—
+E001	button	campo	shape	'rounded' | 'circular' | 'square'
+E001	button	campo	size	ButtonSize
+E002	link	campo	appearance	'default' | 'subtle'
+E002	link	campo	disabled	boolean
+E002	link	campo	disabledFocusable	boolean
+E002	link	campo	inline	boolean
+E002	link	campo	root	—
+E003	MenuButton	campo	appearance	'secondary' | 'primary' | 'outline' | 'subtle' | 'transparent'
+E003	MenuButton	campo	checked	boolean
+E003	MenuButton	campo	defaultChecked	boolean
+E003	MenuButton	campo	disabled	boolean
+E003	MenuButton	campo	disabledFocusable	boolean
+E003	MenuButton	campo	iconPosition	'before' | 'after'
+E003	MenuButton	campo	isAccessible	boolean
+E003	MenuButton	campo	menuIcon	—
+E003	MenuButton	campo	shape	'rounded' | 'circular' | 'square'
+E003	MenuButton	campo	size	ButtonSize
+E003	menu	campo	aria-expanded	boolean
+E003	menu	campo	aria-haspopup	'menu'
+E003	menu	campo	bubble	boolean
+E003	menu	campo	checkedItems	—
+E003	menu	campo	checkedValues	—
+E003	menu	campo	checkmark	—
+E003	menu	campo	children	—
+E003	menu	campo	closeOnScroll	boolean
+E003	menu	campo	content	—
+E003	menu	campo	defaultCheckedValues	—
+E003	menu	campo	defaultOpen	boolean
+E003	menu	campo	disableButtonEnhancement	boolean
+E003	menu	campo	disabled	boolean
+E003	menu	campo	disabledFocusable	boolean
+E003	menu	campo	event	MouseEvent | TouchEvent
+E003	menu	campo	focusFirst	—
+E003	menu	campo	hasCheckmarks	boolean
+E003	menu	campo	hasIcons	boolean
+E003	menu	campo	hasSubmenu	boolean
+E003	menu	campo	hoverDelay	number
+E003	menu	campo	href	string
+E003	menu	campo	icon	—
+E003	menu	campo	id	string
+E003	menu	campo	inline	boolean
+E003	menu	campo	keyboard	boolean
+E003	menu	campo	name	string
+E003	menu	campo	open	boolean
+E003	menu	campo	openOnContext	boolean
+E003	menu	campo	openOnHover	boolean
+E003	menu	campo	persistOnClick	boolean
+E003	menu	campo	persistOnItemClick	boolean
+E003	menu	campo	positioning	PositioningShorthand
+E003	menu	campo	ref	—
+E003	menu	campo	root	—
+E003	menu	campo	secondaryContent	—
+E003	menu	campo	subText	—
+E003	menu	campo	submenuIndicator	—
+E003	menu	campo	surfaceMotion	—
+E003	menu	campo	switchIndicator	—
+E003	menu	campo	type	'menuTriggerContextMenu'
+E003	menu	campo	value	string
+E003	menu	evento	onCheckedValueChange	—
+E003	menu	evento	onContextMenu	—
+E003	menu	evento	onMouseEnter	—
+E003	menu	evento	onMouseLeave	—
+E003	menu	evento	onMouseMove	—
+E003	menu	evento	onMouseOver	—
+E003	menu	evento	onOpenChange	—
+E004	NavDrawer	campo	tabbable	boolean
+E004	nav	campo	actionButton	—
+E004	nav	campo	actionButtonTooltip	—
+E004	nav	campo	children	React_2.ReactNode | null
+E004	nav	campo	collapseMotion	—
+E004	nav	campo	defaultOpenCategories	—
+E004	nav	campo	defaultSelectedCategoryValue	NavItemValue
+E004	nav	campo	defaultSelectedValue	NavItemValue
+E004	nav	campo	density	NavDensity
+E004	nav	campo	expandIcon	—
+E004	nav	campo	expandIconMotion	—
+E004	nav	campo	href	string
+E004	nav	campo	icon	—
+E004	nav	campo	menuButton	—
+E004	nav	campo	menuButtonTooltip	—
+E004	nav	campo	multiple	boolean
+E004	nav	campo	navItem	—
+E004	nav	campo	openCategories	—
+E004	nav	campo	root	—
+E004	nav	campo	selectedCategoryValue	NavItemValue
+E004	nav	campo	selectedValue	NavItemValue
+E004	nav	campo	tabbable	boolean
+E004	nav	campo	toggleButton	—
+E004	nav	campo	toggleButtonTooltip	—
+E004	nav	campo	value	NavItemValue
+E004	nav	evento	onNavCategoryItemToggle	—
+E004	nav	evento	onNavItemSelect	—
+E005	breadcrumb	campo	current	boolean
+E005	breadcrumb	campo	focusMode	'arrow' | 'tab'
+E005	breadcrumb	campo	items	—
+E005	breadcrumb	campo	list	—
+E005	breadcrumb	campo	maxDisplayedItems	number
+E005	breadcrumb	campo	overflowIndex	number
+E005	breadcrumb	campo	root	—
+E005	breadcrumb	campo	size	'small' | 'medium' | 'large'
+E006	tabs	campo	appearance	'transparent' | 'subtle' | 'subtle-circular' | 'filled-circular'
+E006	tabs	campo	content	—
+E006	tabs	campo	contentReservedSpace	—
+E006	tabs	campo	defaultSelectedValue	TabValue
+E006	tabs	campo	disabled	boolean
+E006	tabs	campo	icon	—
+E006	tabs	campo	reserveSelectedTabSpace	boolean
+E006	tabs	campo	root	—
+E006	tabs	campo	selectTabOnFocus	boolean
+E006	tabs	campo	selectedValue	TabValue
+E006	tabs	campo	size	'small' | 'medium' | 'large'
+E006	tabs	campo	value	TabValue
+E006	tabs	campo	vertical	boolean
+E006	tabs	evento	onTabSelect	SelectTabEventHandler
+E009	text	campo	align	'start' | 'center' | 'end' | 'justify'
+E009	text	campo	block	boolean
+E009	text	campo	font	'base' | 'monospace' | 'numeric'
+E009	text	campo	italic	boolean
+E009	text	campo	root	—
+E009	text	campo	size	100 | 200 | 300 | 400 | 500 | 600 | 700 | 800 | 900 | 1000
+E009	text	campo	strikethrough	boolean
+E009	text	campo	truncate	boolean
+E009	text	campo	underline	boolean
+E009	text	campo	weight	'regular' | 'medium' | 'semibold' | 'bold'
+E009	text	campo	wrap	boolean
+E010	image	campo	block	boolean
+E010	image	campo	bordered	boolean
+E010	image	campo	fit	'none' | 'center' | 'contain' | 'cover' | 'default'
+E010	image	campo	root	—
+E010	image	campo	shadow	boolean
+E010	image	campo	shape	'square' | 'circular' | 'rounded'
+E011	avatar	campo	active	'active' | 'inactive' | 'unset'
+E011	avatar	campo	activeAppearance	'ring' | 'shadow' | 'ring-shadow'
+E011	avatar	campo	avatar	—
+E011	avatar	campo	badge	—
+E011	avatar	campo	children	React_2.ReactNode
+E011	avatar	campo	color	'neutral' | 'brand' | 'colorful' | AvatarNamedColor
+E011	avatar	campo	content	—
+E011	avatar	campo	count	number
+E011	avatar	campo	icon	—
+E011	avatar	campo	idForColor	string | undefined
+E011	avatar	campo	image	—
+E011	avatar	campo	indicator	'count' | 'icon'
+E011	avatar	campo	initials	—
+E011	avatar	campo	items	—
+E011	avatar	campo	layout	'spread' | 'stack' | 'pie'
+E011	avatar	campo	maxInlineItems	number
+E011	avatar	campo	name	string
+E011	avatar	campo	overflowLabel	—
+E011	avatar	campo	popoverSurface	—
+E011	avatar	campo	root	—
+E011	avatar	campo	shape	AvatarShape
+E011	avatar	campo	size	AvatarSize
+E011	avatar	campo	tooltip	—
+E011	avatar	campo	triggerButton	—
+E012	divider	campo	alignContent	'start' | 'center' | 'end'
+E012	divider	campo	appearance	'brand' | 'default' | 'strong' | 'subtle'
+E012	divider	campo	inset	boolean
+E012	divider	campo	root	—
+E012	divider	campo	vertical	boolean
+E012	divider	campo	wrapper	—
+E013	card	campo	action	—
+E013	card	campo	appearance	'filled' | 'filled-alternative' | 'outline' | 'subtle'
+E013	card	campo	checkbox	—
+E013	card	campo	defaultSelected	boolean
+E013	card	campo	description	—
+E013	card	campo	disabled	boolean
+E013	card	campo	floatingAction	—
+E013	card	campo	focusMode	'off' | 'no-tab' | 'tab-exit' | 'tab-only'
+E013	card	campo	header	—
+E013	card	campo	image	—
+E013	card	campo	logo	—
+E013	card	campo	orientation	'horizontal' | 'vertical'
+E013	card	campo	referenceId	string
+E013	card	campo	referenceLabel	string
+E013	card	campo	root	—
+E013	card	campo	selected	boolean
+E013	card	campo	setReferenceId	—
+E013	card	campo	setReferenceLabel	—
+E013	card	campo	shouldRestrictTriggerAction	—
+E013	card	campo	size	'small' | 'medium' | 'large'
+E013	card	evento	onSelectionChange	—
+E014	list	campo	checkmark	—
+E014	list	campo	defaultSelectedItems	—
+E014	list	campo	disabledSelection	boolean
+E014	list	campo	hasFocusableChildren	boolean
+E014	list	campo	hasSelection	boolean
+E014	list	campo	listRenderedAs	string
+E014	list	campo	listRole	string
+E014	list	campo	navigationMode	ListNavigationMode
+E014	list	campo	root	—
+E014	list	campo	selectedItems	—
+E014	list	campo	selectionMode	SelectionMode_2
+E014	list	campo	value	ListItemValue
+E014	list	evento	onAction	—
+E014	list	evento	onSelectionChange	—
+E015	table	campo	appearance	'brand' | 'neutral' | 'none'
+E015	table	campo	aside	—
+E015	table	campo	autoFitColumns	boolean
+E015	table	campo	button	—
+E015	table	campo	checkboxIndicator	—
+E015	table	campo	checked	boolean | 'mixed'
+E015	table	campo	children	—
+E015	table	campo	columnId	TableColumnId
+E015	table	campo	columnSizingOptions	TableColumnSizingOptions
+E015	table	campo	columns	—
+E015	table	campo	containerWidthOffset	number
+E015	table	campo	content	—
+E015	table	campo	defaultSortState	SortState
+E015	table	campo	defaultWidth	number
+E015	table	campo	description	—
+E015	table	campo	focusMode	DataGridBaseFocusMode
+E015	table	campo	getRowId	—
+E015	table	campo	hidden	boolean
+E015	table	campo	invisible	boolean
+E015	table	campo	items	—
+E015	table	campo	main	—
+E015	table	campo	media	—
+E015	table	campo	radioIndicator	—
+E015	table	campo	resizableColumnsOptions	—
+E015	table	campo	root	—
+E015	table	campo	selectedItems	—
+E015	table	campo	selectionCell	—
+E015	table	campo	selectionMode	SelectionMode_2
+E015	table	campo	sortDirection	SortDirection
+E015	table	campo	sortIcon	—
+E015	table	campo	sortState	SortState
+E015	table	campo	sortable	boolean
+E015	table	campo	subtle	boolean
+E015	table	campo	truncate	boolean
+E015	table	campo	type	'checkbox' | 'radio'
+E015	table	campo	visible	boolean
+E015	table	evento	onColumnResize	—
+E015	table	evento	onSelectionChange	—
+E015	table	evento	onSortChange	void
+E017	field	campo	children	—
+E017	field	campo	hint	—
+E017	field	campo	label	—
+E017	field	campo	orientation	'vertical' | 'horizontal'
+E017	field	campo	required	boolean
+E017	field	campo	root	—
+E017	field	campo	size	'small' | 'medium' | 'large'
+E017	field	campo	supportsLabelFor	boolean
+E017	field	campo	supportsRequired	boolean
+E017	field	campo	supportsSize	boolean
+E017	field	campo	validationMessage	—
+E017	field	campo	validationMessageIcon	—
+E017	field	campo	validationState	'error' | 'warning' | 'success' | 'none'
+E017	label	campo	disabled	boolean
+E017	label	campo	required	—
+E017	label	campo	root	—
+E017	label	campo	size	'small' | 'medium' | 'large'
+E017	label	campo	weight	'regular' | 'semibold'
+E019	input	campo	appearance	'outline' | 'underline' | 'filled-darker' | 'filled-lighter' | 'filled-darker-shadow' | 'filled-lighter-shadow'
+E019	input	campo	children	never
+E019	input	campo	contentAfter	—
+E019	input	campo	contentBefore	—
+E019	input	campo	defaultValue	string
+E019	input	campo	input	—
+E019	input	campo	root	—
+E019	input	campo	size	'small' | 'medium' | 'large'
+E019	input	campo	type	'text' | 'email' | 'password' | 'search' | 'tel' | 'url' | 'date' | 'datetime-local' | 'month' | 'number' | 'time' | 'week'
+E019	input	campo	value	string
+E019	input	evento	onChange	—
+E020	textarea	campo	appearance	'outline' | 'filled-darker' | 'filled-lighter' | 'filled-darker-shadow' | 'filled-lighter-shadow'
+E020	textarea	campo	defaultValue	string
+E020	textarea	campo	resize	'none' | 'horizontal' | 'vertical' | 'both'
+E020	textarea	campo	root	—
+E020	textarea	campo	size	'small' | 'medium' | 'large'
+E020	textarea	campo	textarea	—
+E020	textarea	campo	value	string
+E020	textarea	evento	onChange	—
+E021	SearchBox	campo	dismiss	—
+E021	SearchBox	evento	onChange	—
+E021	search	campo	dismiss	—
+E021	search	evento	onChange	—
+E023	spinbutton	campo	appearance	'outline' | 'underline' | 'filled-darker' | 'filled-lighter'
+E023	spinbutton	campo	decrementButton	—
+E023	spinbutton	campo	defaultValue	number | null
+E023	spinbutton	campo	displayValue	string
+E023	spinbutton	campo	incrementButton	—
+E023	spinbutton	campo	input	—
+E023	spinbutton	campo	max	number
+E023	spinbutton	campo	min	number
+E023	spinbutton	campo	precision	number
+E023	spinbutton	campo	root	—
+E023	spinbutton	campo	size	'small' | 'medium'
+E023	spinbutton	campo	step	number
+E023	spinbutton	campo	stepPage	number
+E023	spinbutton	campo	value	number | null
+E023	spinbutton	evento	onChange	—
+E024	select	campo	appearance	'outline' | 'underline' | 'filled-darker' | 'filled-lighter'
+E024	select	campo	icon	—
+E024	select	campo	root	—
+E024	select	campo	select	—
+E024	select	campo	size	'small' | 'medium' | 'large'
+E024	select	campo	value	string
+E024	select	evento	onChange	—
+E025	combobox	campo	activeDescendantController	ActiveDescendantImperativeRef
+E025	combobox	campo	appearance	'filled-darker' | 'filled-lighter' | 'outline' | 'underline'
+E025	combobox	campo	aria-label	string
+E025	combobox	campo	aria-labelledby	string
+E025	combobox	campo	button	—
+E025	combobox	campo	checkIcon	—
+E025	combobox	campo	children	React_2.ReactNode
+E025	combobox	campo	clearButton	—
+E025	combobox	campo	clearIcon	—
+E025	combobox	campo	clearable	boolean
+E025	combobox	campo	defaultOpen	boolean
+E025	combobox	campo	defaultProps	unknown
+E025	combobox	campo	defaultSelectedOptions	—
+E025	combobox	campo	defaultValue	string
+E025	combobox	campo	disableAutoFocus	boolean
+E025	combobox	campo	disabled	boolean
+E025	combobox	campo	expandIcon	—
+E025	combobox	campo	filter	—
+E025	combobox	campo	freeform	boolean | undefined
+E025	combobox	campo	hideFromTabOrder	boolean
+E025	combobox	campo	inlinePopup	boolean
+E025	combobox	campo	input	—
+E025	combobox	campo	label	—
+E025	combobox	campo	listbox	—
+E025	combobox	campo	multiselect	boolean
+E025	combobox	campo	nextOption	OptionValue | null | undefined
+E025	combobox	campo	noOptionsMessage	React_2.ReactNode
+E025	combobox	campo	open	boolean
+E025	combobox	campo	optionToReactKey	—
+E025	combobox	campo	optionToText	—
+E025	combobox	campo	placeholder	string
+E025	combobox	campo	positioning	PositioningShorthand
+E025	combobox	campo	previousOption	OptionValue | null | undefined
+E025	combobox	campo	renderOption	—
+E025	combobox	campo	root	—
+E025	combobox	campo	selectedOptions	—
+E025	combobox	campo	shouldCloseOnBlur	—
+E025	combobox	campo	size	'small' | 'medium' | 'large'
+E025	combobox	campo	state	UseTriggerSlotState
+E025	combobox	campo	text	string
+E025	combobox	campo	triggerLabelledBy	string
+E025	combobox	campo	triggerRef	—
+E025	combobox	campo	value	string
+E025	combobox	evento	onActiveOptionChange	—
+E025	combobox	evento	onOpenChange	—
+E025	combobox	evento	onOptionSelect	—
+E026	checkbox	campo	checked	'mixed' | boolean
+E026	checkbox	campo	children	never
+E026	checkbox	campo	defaultChecked	'mixed' | boolean
+E026	checkbox	campo	indicator	—
+E026	checkbox	campo	input	—
+E026	checkbox	campo	label	—
+E026	checkbox	campo	labelPosition	'before' | 'after'
+E026	checkbox	campo	root	—
+E026	checkbox	campo	shape	'square' | 'circular'
+E026	checkbox	campo	size	'medium' | 'large'
+E026	checkbox	evento	onChange	—
+E027	RadioGroup	campo	defaultValue	string
+E027	RadioGroup	campo	disabled	boolean
+E027	RadioGroup	campo	layout	'vertical' | 'horizontal' | 'horizontal-stacked'
+E027	RadioGroup	campo	name	string
+E027	RadioGroup	campo	required	boolean
+E027	RadioGroup	campo	root	—
+E027	RadioGroup	campo	value	string
+E027	RadioGroup	evento	onChange	—
+E027	radio	campo	defaultValue	string
+E027	radio	campo	disabled	boolean
+E027	radio	campo	indicator	—
+E027	radio	campo	input	—
+E027	radio	campo	label	—
+E027	radio	campo	labelPosition	'after' | 'below'
+E027	radio	campo	layout	'vertical' | 'horizontal' | 'horizontal-stacked'
+E027	radio	campo	name	string
+E027	radio	campo	required	boolean
+E027	radio	campo	root	—
+E027	radio	campo	value	string
+E027	radio	evento	onChange	—
+E028	switch	campo	checked	boolean
+E028	switch	campo	defaultChecked	boolean
+E028	switch	campo	disabledFocusable	boolean
+E028	switch	campo	indicator	—
+E028	switch	campo	input	—
+E028	switch	campo	label	—
+E028	switch	campo	labelPosition	'above' | 'after' | 'before'
+E028	switch	campo	root	—
+E028	switch	campo	size	'small' | 'medium'
+E028	switch	evento	onChange	—
+E032	dialog	campo	action	DialogTriggerAction
+E032	dialog	campo	appearance	'dimmed' | 'transparent'
+E032	dialog	campo	aria-haspopup	'dialog'
+E032	dialog	campo	backdrop	—
+E032	dialog	campo	backdropMotion	—
+E032	dialog	campo	children	—
+E032	dialog	campo	defaultOpen	boolean
+E032	dialog	campo	disableButtonEnhancement	boolean
+E032	dialog	campo	event	—
+E032	dialog	campo	fluid	boolean
+E032	dialog	campo	inertTrapFocus	boolean
+E032	dialog	campo	modalType	DialogModalType
+E032	dialog	campo	open	boolean
+E032	dialog	campo	position	DialogActionsPosition
+E032	dialog	campo	root	—
+E032	dialog	campo	surfaceMotion	—
+E032	dialog	campo	type	'escapeKeyDown'
+E032	dialog	campo	unmountOnClose	boolean
+E032	dialog	evento	onOpenChange	DialogOpenChangeEventHandler
+E034	tooltip	campo	appearance	'normal' | 'inverted'
+E034	tooltip	campo	content	—
+E034	tooltip	campo	documentKeyboardEvent	KeyboardEvent
+E034	tooltip	campo	hideDelay	number
+E034	tooltip	campo	positioning	PositioningShorthand
+E034	tooltip	campo	ref	—
+E034	tooltip	campo	relationship	'label' | 'description' | 'inaccessible'
+E034	tooltip	campo	showDelay	number
+E034	tooltip	campo	visible	boolean
+E034	tooltip	campo	withArrow	boolean
+E034	tooltip	evento	onVisibleChange	—
+E035	message-bar	campo	animate	'exit-only' | 'both'
+E035	message-bar	campo	bottomReflowSpacer	—
+E035	message-bar	campo	children	—
+E035	message-bar	campo	containerAction	—
+E035	message-bar	campo	icon	—
+E035	message-bar	campo	intent	MessageBarIntent
+E035	message-bar	campo	politeness	'assertive' | 'polite'
+E035	message-bar	campo	root	—
+E035	message-bar	campo	shape	'square' | 'rounded'
+E036	toast	campo	action	—
+E036	toast	campo	announce	ToastAnnounce
+E036	toast	campo	announceRef	—
+E036	toast	campo	appearance	BackgroundAppearanceContextValue
+E036	toast	campo	as	'span'
+E036	toast	campo	assertive	—
+E036	toast	campo	children	React_2.ReactNode
+E036	toast	campo	content	unknown
+E036	toast	campo	data	TData
+E036	toast	campo	disableButtonEnhancement	boolean
+E036	toast	campo	inline	boolean
+E036	toast	campo	intent	ToastIntent | undefined
+E036	toast	campo	limit	number
+E036	toast	campo	media	—
+E036	toast	campo	offset	ToastOffset
+E036	toast	campo	pauseOnHover	boolean
+E036	toast	campo	pauseOnWindowBlur	boolean
+E036	toast	campo	polite	—
+E036	toast	campo	politeness	AriaLivePoliteness
+E036	toast	campo	position	ToastPosition
+E036	toast	campo	priority	number
+E036	toast	campo	root	—
+E036	toast	campo	running	boolean
+E036	toast	campo	shortcuts	ToasterShortcuts
+E036	toast	campo	status	ToastStatus
+E036	toast	campo	subtitle	—
+E036	toast	campo	timeout	number
+E036	toast	campo	timer	—
+E036	toast	campo	toastId	ToastId
+E036	toast	campo	toasterId	ToasterId | undefined
+E036	toast	campo	tryRestoreFocus	—
+E036	toast	campo	visible	boolean
+E036	toast	evento	onStatusChange	ToastChangeHandler | undefined
+E036	toast	evento	onTimeout	—
+E037	CounterBadge	campo	appearance	'filled' | 'ghost'
+E037	CounterBadge	campo	color	—
+E037	CounterBadge	campo	count	number
+E037	CounterBadge	campo	dot	boolean
+E037	CounterBadge	campo	overflowCount	number
+E037	CounterBadge	campo	shape	'circular' | 'rounded'
+E037	CounterBadge	campo	showZero	boolean
+E037	badge	campo	appearance	'filled' | 'ghost' | 'outline' | 'tint'
+E037	badge	campo	color	'brand' | 'danger' | 'important' | 'informative' | 'severe' | 'subtle' | 'success' | 'warning'
+E037	badge	campo	count	number
+E037	badge	campo	dot	boolean
+E037	badge	campo	icon	—
+E037	badge	campo	iconPosition	'before' | 'after'
+E037	badge	campo	outOfOffice	boolean
+E037	badge	campo	overflowCount	number
+E037	badge	campo	root	—
+E037	badge	campo	shape	'circular' | 'rounded' | 'square'
+E037	badge	campo	showZero	boolean
+E037	badge	campo	size	'tiny' | 'extra-small' | 'small' | 'medium' | 'large' | 'extra-large'
+E037	badge	campo	status	PresenceBadgeStatus
+E038	spinner	campo	appearance	'primary' | 'inverted'
+E038	spinner	campo	delay	number
+E038	spinner	campo	label	—
+E038	spinner	campo	labelPosition	'above' | 'below' | 'before' | 'after'
+E038	spinner	campo	root	—
+E038	spinner	campo	size	'extra-tiny' | 'tiny' | 'extra-small' | 'small' | 'medium' | 'large' | 'extra-large' | 'huge'
+E038	spinner	campo	spinner	—
+E038	spinner	campo	spinnerTail	—
+E039	progress	campo	bar	—
+E039	progress	campo	color	'brand' | 'success' | 'warning' | 'error'
+E039	progress	campo	indeterminateMotion	—
+E039	progress	campo	max	number
+E039	progress	campo	root	—
+E039	progress	campo	shape	'rounded' | 'square'
+E039	progress	campo	thickness	'medium' | 'large'
+E039	progress	campo	value	number
+E040	skeleton	campo	animation	'wave' | 'pulse'
+E040	skeleton	campo	appearance	'opaque' | 'translucent'
+E040	skeleton	campo	root	—
+E040	skeleton	campo	shape	'circle' | 'square' | 'rectangle'
+E040	skeleton	campo	size	SkeletonItemSize
+E040	skeleton	campo	width	number | string

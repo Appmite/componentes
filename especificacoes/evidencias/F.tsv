@@ -1,0 +1,1899 @@
+ID	entrada	grupo	identificador	tipo ou padrão observado
+A009	OverflowMenu	campo	breakpoint	'sm' | 'md' | 'lg' | 'xl' | '2xl'
+A009	OverflowMenu	campo	breakpointRef	HTMLElement
+A009	OverflowMenu	campo	breakpointReference	—
+A009	OverflowMenu	campo	children	any
+A009	OverflowMenu	campo	className	string
+A009	OverflowMenu	campo	groupType	'button' | 'icon'
+A009	OverflowMenu	campo	hasAdditionalOptions	boolean
+A009	OverflowMenu	campo	isBelowBreakpoint	boolean
+A009	OverflowMenu	campo	isPersistent	boolean
+A009	OverflowMenu	campo	isShared	boolean
+A009	OverflowMenu	campo	isVertical	boolean
+A009	OverflowMenu	campo	itemId	string | number
+A009	OverflowMenu	campo	observer	any
+A009	OverflowMenu	método	getBreakpointRef	any
+A012	Wizard	campo	activeStep	WizardStepType
+A012	Wizard	campo	activeStepIndex	number
+A012	Wizard	campo	aria-label	string
+A012	Wizard	campo	aria-labelledby	string
+A012	Wizard	campo	backButtonProps	—
+A012	Wizard	campo	backButtonText	React.ReactNode
+A012	Wizard	campo	body	—
+A012	Wizard	campo	cancelButtonProps	WizardFooterButtonProps
+A012	Wizard	campo	cancelButtonText	React.ReactNode
+A012	Wizard	campo	children	React.ReactNode | undefined
+A012	Wizard	campo	className	string
+A012	Wizard	campo	close	—
+A012	Wizard	campo	closeButtonAriaLabel	string
+A012	Wizard	campo	component	React.ElementType
+A012	Wizard	campo	content	React.ReactNode
+A012	Wizard	campo	description	React.ReactNode
+A012	Wizard	campo	descriptionComponent	'div' | 'p'
+A012	Wizard	campo	descriptionId	string
+A012	Wizard	campo	displayName	string
+A012	Wizard	campo	footer	WizardFooterType
+A012	Wizard	campo	getStep	—
+A012	Wizard	campo	goToNextStep	—
+A012	Wizard	campo	goToPrevStep	—
+A012	Wizard	campo	goToStepById	—
+A012	Wizard	campo	goToStepByIndex	—
+A012	Wizard	campo	goToStepByName	—
+A012	Wizard	campo	hasNoPadding	boolean
+A012	Wizard	campo	header	React.ReactNode
+A012	Wizard	campo	height	number | string
+A012	Wizard	campo	href	string
+A012	Wizard	campo	id	string | number
+A012	Wizard	campo	index	number
+A012	Wizard	campo	isBackDisabled	boolean
+A012	Wizard	campo	isBackHidden	boolean
+A012	Wizard	campo	isCancelHidden	boolean
+A012	Wizard	campo	isCloseHidden	boolean
+A012	Wizard	campo	isCurrent	boolean
+A012	Wizard	campo	isDisabled	boolean
+A012	Wizard	campo	isExpandable	boolean
+A012	Wizard	campo	isExpanded	boolean
+A012	Wizard	campo	isHidden	boolean
+A012	Wizard	campo	isInnerList	boolean
+A012	Wizard	campo	isNavExpanded	boolean
+A012	Wizard	campo	isNextDisabled	boolean
+A012	Wizard	campo	isNoPlainOnGlass	boolean
+A012	Wizard	campo	isPlain	boolean
+A012	Wizard	campo	isProgressive	boolean
+A012	Wizard	campo	isVisitRequired	boolean
+A012	Wizard	campo	isVisited	boolean
+A012	Wizard	campo	mainWrapperRef	—
+A012	Wizard	campo	name	React.ReactNode
+A012	Wizard	campo	nav	WizardNavType
+A012	Wizard	campo	navAriaLabel	string
+A012	Wizard	campo	navItem	WizardNavItemType
+A012	Wizard	campo	nextButtonProps	—
+A012	Wizard	campo	nextButtonText	React.ReactNode
+A012	Wizard	campo	parentId	string | number
+A012	Wizard	campo	setFooter	—
+A012	Wizard	campo	setStep	—
+A012	Wizard	campo	shouldFocusContent	boolean
+A012	Wizard	campo	startIndex	number
+A012	Wizard	campo	status	'default' | 'error' | 'success' | 'warning'
+A012	Wizard	campo	stepIndex	number
+A012	Wizard	campo	steps	—
+A012	Wizard	campo	subStepIds	—
+A012	Wizard	campo	target	React.HTMLAttributeAnchorTarget
+A012	Wizard	campo	title	string
+A012	Wizard	campo	titleId	string
+A012	Wizard	campo	toggleNavExpanded	—
+A012	Wizard	campo	width	number | string
+A012	Wizard	evento	onBack	void
+A012	Wizard	evento	onClick	—
+A012	Wizard	evento	onClose	void
+A012	Wizard	evento	onNext	void
+A012	Wizard	evento	onSave	—
+A012	Wizard	evento	onStepChange	—
+A012	Wizard	método	goToStepById	void
+A012	Wizard	método	goToStepByIndex	void
+A012	Wizard	método	goToStepByName	void
+A013	NotificationDrawer	campo	actionHasNoOffset	boolean
+A013	NotificationDrawer	campo	aria-label	string
+A013	NotificationDrawer	campo	children	React.ReactNode
+A013	NotificationDrawer	campo	className	string
+A013	NotificationDrawer	campo	closeButtonAriaLabel	string
+A013	NotificationDrawer	campo	count	number
+A013	NotificationDrawer	campo	custom	—
+A013	NotificationDrawer	campo	customText	string
+A013	NotificationDrawer	campo	danger	—
+A013	NotificationDrawer	campo	headingLevel	'h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6'
+A013	NotificationDrawer	campo	icon	React.ReactNode
+A013	NotificationDrawer	campo	info	—
+A013	NotificationDrawer	campo	innerRef	—
+A013	NotificationDrawer	campo	isExpanded	boolean
+A013	NotificationDrawer	campo	isHidden	boolean
+A013	NotificationDrawer	campo	isHoverable	boolean
+A013	NotificationDrawer	campo	isRead	boolean
+A013	NotificationDrawer	campo	readStateScreenReaderText	string
+A013	NotificationDrawer	campo	srTitle	string
+A013	NotificationDrawer	campo	success	—
+A013	NotificationDrawer	campo	tabIndex	number
+A013	NotificationDrawer	campo	timestamp	React.ReactNode
+A013	NotificationDrawer	campo	title	React.ReactNode
+A013	NotificationDrawer	campo	tooltipPosition	TooltipPosition | 'auto' | 'top' | 'bottom' | 'left' | 'right' | 'top-start' | 'top-end' | 'bottom-start' | 'bottom-end' | 'left-start' | 'left-end' | 'right-start' | 'right-end'
+A013	NotificationDrawer	campo	truncateTitle	number
+A013	NotificationDrawer	campo	unreadText	string
+A013	NotificationDrawer	campo	variant	'custom' | 'success' | 'danger' | 'warning' | 'info'
+A013	NotificationDrawer	campo	warning	—
+A013	NotificationDrawer	evento	onClick	—
+A013	NotificationDrawer	evento	onClose	—
+A013	NotificationDrawer	evento	onExpand	—
+A018	DualListSelector	campo	actions	—
+A018	DualListSelector	campo	aria-label	string
+A018	DualListSelector	campo	aria-labelledby	string
+A018	DualListSelector	campo	ariaLabelledBy	string
+A018	DualListSelector	campo	badgeProps	any
+A018	DualListSelector	campo	checkProps	any
+A018	DualListSelector	campo	children	React.ReactNode
+A018	DualListSelector	campo	className	string
+A018	DualListSelector	campo	data	—
+A018	DualListSelector	campo	defaultAllExpanded	boolean
+A018	DualListSelector	campo	defaultExpanded	boolean
+A018	DualListSelector	campo	displayOption	—
+A018	DualListSelector	campo	draggableButtonAriaLabel	string
+A018	DualListSelector	campo	focusedOption	string
+A018	DualListSelector	campo	hasAnimations	boolean
+A018	DualListSelector	campo	hasBadge	boolean
+A018	DualListSelector	campo	hasBadges	boolean
+A018	DualListSelector	campo	icon	React.ReactNode
+A018	DualListSelector	campo	id	string
+A018	DualListSelector	campo	innerRef	—
+A018	DualListSelector	campo	isChecked	boolean
+A018	DualListSelector	campo	isChosen	boolean
+A018	DualListSelector	campo	isDisabled	boolean
+A018	DualListSelector	campo	isDraggable	boolean
+A018	DualListSelector	campo	isNested	boolean
+A018	DualListSelector	campo	isSelected	boolean
+A018	DualListSelector	campo	isTree	boolean
+A018	DualListSelector	campo	itemData	DualListSelectorTreeItemData
+A018	DualListSelector	campo	listMinHeight	string
+A018	DualListSelector	campo	options	—
+A018	DualListSelector	campo	orderIndex	number
+A018	DualListSelector	campo	ouiaId	number | string
+A018	DualListSelector	campo	ouiaSafe	boolean
+A018	DualListSelector	campo	parentId	string
+A018	DualListSelector	campo	searchInput	React.ReactNode
+A018	DualListSelector	campo	selectedOptions	—
+A018	DualListSelector	campo	setFocusedOption	—
+A018	DualListSelector	campo	status	string
+A018	DualListSelector	campo	text	string
+A018	DualListSelector	campo	title	React.ReactNode
+A018	DualListSelector	campo	tooltipContent	React.ReactNode
+A018	DualListSelector	campo	tooltipProps	any
+A018	DualListSelector	campo	useMemo	boolean
+A018	DualListSelector	evento	onClick	—
+A018	DualListSelector	evento	onOptionCheck	—
+A018	DualListSelector	evento	onOptionSelect	—
+A018	DualListSelector	evento	onSearch	—
+B001	ActionList	campo	children	React.ReactNode
+B001	ActionList	campo	className	string
+B001	ActionList	campo	isIconGroup	boolean
+B001	ActionList	campo	isIconList	boolean
+B001	ActionList	campo	isVertical	boolean
+B003	ToggleGroup	campo	areAllGroupsDisabled	boolean
+B003	ToggleGroup	campo	aria-label	string
+B003	ToggleGroup	campo	buttonId	string
+B003	ToggleGroup	campo	children	React.ReactNode
+B003	ToggleGroup	campo	className	string
+B003	ToggleGroup	campo	icon	React.ReactNode
+B003	ToggleGroup	campo	iconPosition	'start' | 'end'
+B003	ToggleGroup	campo	isCompact	boolean
+B003	ToggleGroup	campo	isDisabled	boolean
+B003	ToggleGroup	campo	isFill	boolean
+B003	ToggleGroup	campo	isSelected	boolean
+B003	ToggleGroup	campo	text	React.ReactNode
+B003	ToggleGroup	campo	variant	ToggleGroupItemVariant | 'icon' | 'text'
+B003	ToggleGroup	evento	onChange	—
+B005	Toolbar	campo	align	—
+B005	Toolbar	campo	alignItems	'start' | 'center' | 'baseline' | 'default' | 'end' | 'stretch'
+B005	Toolbar	campo	alignSelf	'start' | 'center' | 'baseline' | 'default' | 'end' | 'stretch'
+B005	Toolbar	campo	breakpoint	'md' | 'lg' | 'xl' | '2xl'
+B005	Toolbar	campo	categoryName	string | ToolbarLabelGroup
+B005	Toolbar	campo	children	React.ReactNode
+B005	Toolbar	campo	className	string
+B005	Toolbar	campo	cleanupResizeHandling	—
+B005	Toolbar	campo	clearAllFilters	—
+B005	Toolbar	campo	clearFiltersButtonText	string
+B005	Toolbar	campo	closeExpandableContent	—
+B005	Toolbar	campo	closeExpandableContentOnContainerResize	—
+B005	Toolbar	campo	collapseListedFiltersBreakpoint	'all' | 'md' | 'lg' | 'xl' | '2xl'
+B005	Toolbar	campo	colorVariant	ToolbarColorVariant | 'default' | 'no-background' | 'primary' | 'secondary'
+B005	Toolbar	campo	columnGap	—
+B005	Toolbar	campo	containerBreakpoint	—
+B005	Toolbar	campo	context	—
+B005	Toolbar	campo	customLabelGroupContent	React.ReactNode
+B005	Toolbar	campo	default	'columnGapNone' | 'columnGapXs' | 'columnGapSm' | 'columnGapMd' | 'columnGapLg' | 'columnGapXl' | 'columnGap_2xl' | 'columnGap_3xl' | 'columnGap_4xl'
+B005	Toolbar	campo	deleteLabel	—
+B005	Toolbar	campo	deleteLabelGroup	—
+B005	Toolbar	campo	expandableContentId	string
+B005	Toolbar	campo	expandableContentRef	—
+B005	Toolbar	campo	expandableLabelContainerRef	—
+B005	Toolbar	campo	filterInfo	FilterInfo
+B005	Toolbar	campo	flexGrow	—
+B005	Toolbar	campo	gap	—
+B005	Toolbar	campo	getNumberOfFilters	—
+B005	Toolbar	campo	hasNoPadding	boolean
+B005	Toolbar	campo	id	string
+B005	Toolbar	campo	innerRef	—
+B005	Toolbar	campo	inset	—
+B005	Toolbar	campo	isAllExpanded	boolean
+B005	Toolbar	campo	isContainer	boolean
+B005	Toolbar	campo	isContentPopup	—
+B005	Toolbar	campo	isExpanded	boolean
+B005	Toolbar	campo	isFullHeight	boolean
+B005	Toolbar	campo	isManagedToggleExpanded	boolean
+B005	Toolbar	campo	isMounted	boolean
+B005	Toolbar	campo	isOverflowContainer	boolean
+B005	Toolbar	campo	isStatic	boolean
+B005	Toolbar	campo	isSticky	boolean
+B005	Toolbar	campo	isStickyBase	boolean
+B005	Toolbar	campo	isStickyStuck	boolean
+B005	Toolbar	campo	isToggleManaged	—
+B005	Toolbar	campo	isVertical	boolean
+B005	Toolbar	campo	key	string
+B005	Toolbar	campo	labelContainerRef	—
+B005	Toolbar	campo	labelGroupCollapsedText	string
+B005	Toolbar	campo	labelGroupContentRef	—
+B005	Toolbar	campo	labelGroupExpandedText	string
+B005	Toolbar	campo	labels	—
+B005	Toolbar	campo	lg	'columnGapNone' | 'columnGapXs' | 'columnGapSm' | 'columnGapMd' | 'columnGapLg' | 'columnGapXl' | 'columnGap_2xl' | 'columnGap_3xl' | 'columnGap_4xl'
+B005	Toolbar	campo	md	'columnGapNone' | 'columnGapXs' | 'columnGapSm' | 'columnGapMd' | 'columnGapLg' | 'columnGapXl' | 'columnGap_2xl' | 'columnGap_3xl' | 'columnGap_4xl'
+B005	Toolbar	campo	name	string
+B005	Toolbar	campo	node	React.ReactNode
+B005	Toolbar	campo	numberOfFilters	number
+B005	Toolbar	campo	numberOfFiltersText	—
+B005	Toolbar	campo	ouiaId	number | string
+B005	Toolbar	campo	ouiaSafe	boolean
+B005	Toolbar	campo	renderToolbar	—
+B005	Toolbar	campo	resizeObserver	—
+B005	Toolbar	campo	rowGap	—
+B005	Toolbar	campo	rowWrap	—
+B005	Toolbar	campo	setupResizeHandling	—
+B005	Toolbar	campo	showClearFiltersButton	boolean
+B005	Toolbar	campo	showToolbarItem	boolean
+B005	Toolbar	campo	sm	'insetNone' | 'insetSm' | 'insetMd' | 'insetLg' | 'insetXl' | 'inset2xl'
+B005	Toolbar	campo	state	—
+B005	Toolbar	campo	staticFilterInfo	—
+B005	Toolbar	campo	toggleIcon	React.ReactNode
+B005	Toolbar	campo	toggleIsExpanded	—
+B005	Toolbar	campo	toggleRef	—
+B005	Toolbar	campo	toolbarId	string
+B005	Toolbar	campo	toolbarRef	—
+B005	Toolbar	campo	updateNumberFilters	—
+B005	Toolbar	campo	variant	ToolbarGroupVariant | 'filter-group' | 'action-group' | 'action-group-inline' | 'action-group-plain' | 'label-group'
+B005	Toolbar	campo	viewportWidth	number
+B005	Toolbar	campo	visibility	—
+B005	Toolbar	campo	visibilityAtHeight	—
+B005	Toolbar	campo	widths	—
+B005	Toolbar	campo	windowWidth	number
+B005	Toolbar	campo	xl	'columnGapNone' | 'columnGapXs' | 'columnGapSm' | 'columnGapMd' | 'columnGapLg' | 'columnGapXl' | 'columnGap_2xl' | 'columnGap_3xl' | 'columnGap_4xl'
+B005	Toolbar	evento	onToggle	—
+B007	ClipboardCopy	campo	additionalActions	React.ReactNode
+B007	ClipboardCopy	campo	aria-label	string
+B007	ClipboardCopy	campo	children	React.ReactNode
+B007	ClipboardCopy	campo	className	string
+B007	ClipboardCopy	campo	clickTip	string
+B007	ClipboardCopy	campo	contentId	string
+B007	ClipboardCopy	campo	copied	boolean
+B007	ClipboardCopy	campo	copyAriaLabel	string
+B007	ClipboardCopy	campo	entryDelay	number
+B007	ClipboardCopy	campo	exitDelay	number
+B007	ClipboardCopy	campo	expandContent	—
+B007	ClipboardCopy	campo	expanded	boolean
+B007	ClipboardCopy	campo	hasNoPadding	boolean
+B007	ClipboardCopy	campo	hoverTip	string
+B007	ClipboardCopy	campo	id	string
+B007	ClipboardCopy	campo	inputId	string
+B007	ClipboardCopy	campo	inputName	string
+B007	ClipboardCopy	campo	isBlock	boolean
+B007	ClipboardCopy	campo	isCode	boolean
+B007	ClipboardCopy	campo	isExpanded	boolean
+B007	ClipboardCopy	campo	isReadOnly	boolean
+B007	ClipboardCopy	campo	maxWidth	string
+B007	ClipboardCopy	campo	ouiaId	number | string
+B007	ClipboardCopy	campo	ouiaSafe	boolean
+B007	ClipboardCopy	campo	position	TooltipPosition | 'auto' | 'top' | 'bottom' | 'left' | 'right' | 'top-start' | 'top-end' | 'bottom-start' | 'bottom-end' | 'left-start' | 'left-end' | 'right-start' | 'right-end'
+B007	ClipboardCopy	campo	text	string
+B007	ClipboardCopy	campo	textAriaLabel	string
+B007	ClipboardCopy	campo	textId	string
+B007	ClipboardCopy	campo	textWhenExpanded	string
+B007	ClipboardCopy	campo	timer	number
+B007	ClipboardCopy	campo	toggleAriaLabel	string
+B007	ClipboardCopy	campo	truncation	—
+B007	ClipboardCopy	campo	updateText	—
+B007	ClipboardCopy	campo	updateTextWhenExpanded	—
+B007	ClipboardCopy	campo	variant	'control' | 'plain'
+B007	ClipboardCopy	evento	onChange	—
+B007	ClipboardCopy	evento	onClick	—
+B007	ClipboardCopy	evento	onCopy	—
+B007	ClipboardCopy	evento	onInputBlur	—
+B007	ClipboardCopy	evento	onInputFocus	—
+B007	ClipboardCopy	evento	onTooltipHidden	—
+B009	BackToTop	campo	className	string
+B009	BackToTop	campo	innerRef	—
+B009	BackToTop	campo	isAlwaysVisible	boolean
+B009	BackToTop	campo	scrollableSelector	string
+B009	BackToTop	campo	title	string
+B010	JumpLinks	campo	activeIndex	number
+B010	JumpLinks	campo	alwaysShowLabel	boolean
+B010	JumpLinks	campo	aria-label	string
+B010	JumpLinks	campo	children	React.ReactNode
+B010	JumpLinks	campo	className	string
+B010	JumpLinks	campo	default	'expandable' | 'nonExpandable'
+B010	JumpLinks	campo	expandable	—
+B010	JumpLinks	campo	href	string
+B010	JumpLinks	campo	isActive	boolean
+B010	JumpLinks	campo	isCentered	boolean
+B010	JumpLinks	campo	isExpanded	boolean
+B010	JumpLinks	campo	isVertical	boolean
+B010	JumpLinks	campo	label	React.ReactNode
+B010	JumpLinks	campo	labelId	string
+B010	JumpLinks	campo	lg	'expandable' | 'nonExpandable'
+B010	JumpLinks	campo	md	'expandable' | 'nonExpandable'
+B010	JumpLinks	campo	node	string | HTMLElement
+B010	JumpLinks	campo	offset	number
+B010	JumpLinks	campo	scrollableRef	—
+B010	JumpLinks	campo	scrollableSelector	string
+B010	JumpLinks	campo	shouldReplaceNavHistory	boolean
+B010	JumpLinks	campo	sm	'expandable' | 'nonExpandable'
+B010	JumpLinks	campo	toggleAriaLabel	string
+B010	JumpLinks	campo	xl	'expandable' | 'nonExpandable'
+B010	JumpLinks	evento	onClick	—
+B011	Accordion	campo	aria-label	string
+B011	Accordion	campo	aria-labelledby	string
+B011	Accordion	campo	asDefinitionList	boolean
+B011	Accordion	campo	children	React.ReactNode
+B011	Accordion	campo	className	string
+B011	Accordion	campo	component	React.ElementType
+B011	Accordion	campo	contentBodyProps	AccordionExpandableContentBodyProps
+B011	Accordion	campo	displaySize	'default' | 'lg'
+B011	Accordion	campo	headingLevel	'h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6'
+B011	Accordion	campo	id	string
+B011	Accordion	campo	isBordered	boolean
+B011	Accordion	campo	isCustomContent	React.ReactNode
+B011	Accordion	campo	isExpanded	boolean
+B011	Accordion	campo	isFixed	boolean
+B011	Accordion	campo	isNoPlainOnGlass	boolean
+B011	Accordion	campo	isPlain	boolean
+B011	Accordion	campo	togglePosition	'start' | 'end'
+B012	Drawer	campo	aria-label	string
+B012	Drawer	campo	aria-labelledby	string
+B012	Drawer	campo	buttonProps	—
+B012	Drawer	campo	children	React.ReactNode
+B012	Drawer	campo	className	string
+B012	Drawer	campo	colorVariant	DrawerContentColorVariant | 'default' | 'primary' | 'secondary'
+B012	Drawer	campo	default	'width_25' | 'width_33' | 'width_50' | 'width_66' | 'width_75' | 'width_100'
+B012	Drawer	campo	defaultSize	string
+B012	Drawer	campo	drawerContentRef	—
+B012	Drawer	campo	drawerRef	—
+B012	Drawer	campo	elementToFocusOnExpand	HTMLElement | SVGElement | string
+B012	Drawer	campo	enabled	boolean
+B012	Drawer	campo	focusTrap	DrawerPanelFocusTrapObject
+B012	Drawer	campo	hasNoBorder	boolean
+B012	Drawer	campo	hasNoGlass	boolean
+B012	Drawer	campo	hasNoPadding	boolean
+B012	Drawer	campo	hasPadding	boolean
+B012	Drawer	campo	id	string
+B012	Drawer	campo	increment	number
+B012	Drawer	campo	isExpanded	boolean
+B012	Drawer	campo	isGlass	boolean
+B012	Drawer	campo	isInline	boolean
+B012	Drawer	campo	isNoPlainOnGlass	boolean
+B012	Drawer	campo	isPill	boolean
+B012	Drawer	campo	isPlain	boolean
+B012	Drawer	campo	isResizable	boolean
+B012	Drawer	campo	isStatic	boolean
+B012	Drawer	campo	isViewport	boolean
+B012	Drawer	campo	lg	'width_25' | 'width_33' | 'width_50' | 'width_66' | 'width_75' | 'width_100'
+B012	Drawer	campo	maxSize	string
+B012	Drawer	campo	minSize	string
+B012	Drawer	campo	ouiaId	number | string
+B012	Drawer	campo	ouiaSafe	boolean
+B012	Drawer	campo	panelContent	React.ReactNode
+B012	Drawer	campo	position	'start' | 'end' | 'bottom' | 'left' | 'right'
+B012	Drawer	campo	resizeAriaLabel	string
+B012	Drawer	campo	widths	—
+B012	Drawer	campo	xl	'width_25' | 'width_33' | 'width_50' | 'width_66' | 'width_75' | 'width_100'
+B012	Drawer	evento	onClose	—
+B012	Drawer	evento	onExpand	—
+B012	Drawer	evento	onResize	—
+B013	Popover	campo	alertSeverityScreenReaderText	string
+B013	Popover	campo	alertSeverityVariant	'custom' | 'info' | 'warning' | 'success' | 'danger'
+B013	Popover	campo	animationDuration	number
+B013	Popover	campo	appendTo	—
+B013	Popover	campo	aria-label	string
+B013	Popover	campo	bodyContent	—
+B013	Popover	campo	bottom	string
+B013	Popover	campo	children	React.ReactNode
+B013	Popover	campo	className	string
+B013	Popover	campo	closeBtnAriaLabel	string
+B013	Popover	campo	distance	number
+B013	Popover	campo	elementToFocus	HTMLElement | SVGElement | string
+B013	Popover	campo	enableFlip	boolean
+B013	Popover	campo	flipBehavior	—
+B013	Popover	campo	footerContent	—
+B013	Popover	campo	hasAutoWidth	boolean
+B013	Popover	campo	hasNoPadding	boolean
+B013	Popover	campo	headerComponent	'h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6'
+B013	Popover	campo	headerContent	—
+B013	Popover	campo	headerIcon	React.ReactNode
+B013	Popover	campo	headingLevel	'h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6'
+B013	Popover	campo	hideOnOutsideClick	boolean
+B013	Popover	campo	icon	React.ReactNode
+B013	Popover	campo	id	string
+B013	Popover	campo	isVisible	boolean
+B013	Popover	campo	left	string
+B013	Popover	campo	maxWidth	string
+B013	Popover	campo	minWidth	string
+B013	Popover	campo	ouiaId	number | string
+B013	Popover	campo	ouiaSafe	boolean
+B013	Popover	campo	position	PopoverPosition | 'auto' | 'top' | 'bottom' | 'left' | 'right' | 'top-start' | 'top-end' | 'bottom-start' | 'bottom-end' | 'left-start' | 'left-end' | 'right-start' | 'right-end'
+B013	Popover	campo	right	string
+B013	Popover	campo	shouldClose	—
+B013	Popover	campo	shouldOpen	—
+B013	Popover	campo	showClose	boolean
+B013	Popover	campo	titleHeadingLevel	'h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6'
+B013	Popover	campo	top	string
+B013	Popover	campo	triggerAction	'click' | 'hover'
+B013	Popover	campo	triggerRef	—
+B013	Popover	campo	withFocusTrap	boolean
+B013	Popover	campo	zIndex	number
+B013	Popover	evento	onClose	—
+B013	Popover	evento	onHidden	—
+B013	Popover	evento	onHide	—
+B013	Popover	evento	onMount	—
+B013	Popover	evento	onShow	—
+B013	Popover	evento	onShown	—
+B014	Dropdown	campo	children	React.ReactNode
+B014	Dropdown	campo	className	string
+B014	Dropdown	campo	containerComponent	React.ReactNode
+B014	Dropdown	campo	containerOuiaId	number | string
+B014	Dropdown	campo	containerOuiaSafe	boolean
+B014	Dropdown	campo	description	React.ReactNode
+B014	Dropdown	campo	focusTimeoutDelay	number
+B014	Dropdown	campo	innerRef	—
+B014	Dropdown	campo	isAriaDisabled	boolean
+B014	Dropdown	campo	isDisabled	boolean
+B014	Dropdown	campo	isOpen	boolean
+B014	Dropdown	campo	isPlain	boolean
+B014	Dropdown	campo	isScrollable	boolean
+B014	Dropdown	campo	label	React.ReactNode
+B014	Dropdown	campo	maxMenuHeight	string
+B014	Dropdown	campo	menuHeight	string
+B014	Dropdown	campo	ouiaId	number | string
+B014	Dropdown	campo	ouiaSafe	boolean
+B014	Dropdown	campo	popperProps	PopperOptions
+B014	Dropdown	campo	shouldFocusFirstItemOnOpen	boolean
+B014	Dropdown	campo	shouldFocusToggleOnSelect	boolean
+B014	Dropdown	campo	shouldPreventScrollOnItemFocus	boolean
+B014	Dropdown	campo	toggle	—
+B014	Dropdown	campo	toggleNode	React.ReactNode
+B014	Dropdown	campo	toggleRef	—
+B014	Dropdown	campo	tooltipProps	TooltipProps
+B014	Dropdown	campo	value	any
+B014	Dropdown	campo	zIndex	number
+B014	Dropdown	evento	onClick	—
+B014	Dropdown	evento	onOpenChange	—
+B014	Dropdown	evento	onOpenChangeKeys	—
+B014	Dropdown	evento	onSelect	—
+B014	Dropdown	evento	onToggleKeydown	—
+B016	ProgressStepper	campo	aria-label	string
+B016	ProgressStepper	campo	children	React.ReactNode
+B016	ProgressStepper	campo	className	string
+B016	ProgressStepper	campo	description	React.ReactNode
+B016	ProgressStepper	campo	icon	React.ReactNode
+B016	ProgressStepper	campo	isCenterAligned	boolean
+B016	ProgressStepper	campo	isCompact	boolean
+B016	ProgressStepper	campo	isCurrent	boolean
+B016	ProgressStepper	campo	isVertical	boolean
+B016	ProgressStepper	campo	popoverRender	—
+B016	ProgressStepper	campo	titleId	string
+B016	ProgressStepper	campo	variant	'default' | 'success' | 'info' | 'pending' | 'warning' | 'danger'
+B028	TimePicker	campo	aria-label	string
+B028	TimePicker	campo	className	string
+B028	TimePicker	campo	delimiter	string
+B028	TimePicker	campo	focusSelection	—
+B028	TimePicker	campo	focusedIndex	number
+B028	TimePicker	campo	getIndexToScroll	—
+B028	TimePicker	campo	getOptions	—
+B028	TimePicker	campo	getRegExp	—
+B028	TimePicker	campo	id	string
+B028	TimePicker	campo	includeSeconds	boolean
+B028	TimePicker	campo	inputProps	TextInputProps
+B028	TimePicker	campo	invalidFormatErrorMessage	string
+B028	TimePicker	campo	invalidMinMaxErrorMessage	string
+B028	TimePicker	campo	is24Hour	boolean
+B028	TimePicker	campo	isDisabled	boolean
+B028	TimePicker	campo	isInvalid	boolean
+B028	TimePicker	campo	isOpen	boolean
+B028	TimePicker	campo	isTimeOptionsOpen	boolean
+B028	TimePicker	campo	isValid	—
+B028	TimePicker	campo	isValidFormat	—
+B028	TimePicker	campo	isValidTime	—
+B028	TimePicker	campo	maxTime	string | Date
+B028	TimePicker	campo	maxTimeState	string
+B028	TimePicker	campo	menuAppendTo	string
+B028	TimePicker	campo	minTime	string | Date
+B028	TimePicker	campo	minTimeState	string
+B028	TimePicker	campo	placeholder	string
+B028	TimePicker	campo	scrollIndex	number
+B028	TimePicker	campo	scrollToIndex	—
+B028	TimePicker	campo	scrollToSelection	—
+B028	TimePicker	campo	setIsOpen	—
+B028	TimePicker	campo	stepMinutes	number
+B028	TimePicker	campo	time	string | Date
+B028	TimePicker	campo	timeRegex	RegExp
+B028	TimePicker	campo	timeState	string
+B028	TimePicker	campo	updateFocusedIndex	—
+B028	TimePicker	campo	validateTime	—
+B028	TimePicker	campo	width	string
+B028	TimePicker	campo	zIndex	number
+B028	TimePicker	evento	onChange	—
+B028	TimePicker	evento	onDocClick	—
+B028	TimePicker	evento	onInputChange	—
+B028	TimePicker	evento	onInputClick	—
+B028	TimePicker	evento	onSelect	—
+B028	TimePicker	evento	onToggle	—
+B029	CalendarMonth	campo	ariaLabelledby	string
+B029	CalendarMonth	campo	cellAriaLabel	—
+B029	CalendarMonth	campo	className	string
+B029	CalendarMonth	campo	component	—
+B029	CalendarMonth	campo	date	Date
+B029	CalendarMonth	campo	dayFormat	—
+B029	CalendarMonth	campo	displayName	string
+B029	CalendarMonth	campo	inlineProps	CalendarMonthInlineProps
+B029	CalendarMonth	campo	isDateFocused	boolean
+B029	CalendarMonth	campo	locale	string
+B029	CalendarMonth	campo	longWeekdayFormat	—
+B029	CalendarMonth	campo	monthAppendTo	—
+B029	CalendarMonth	campo	monthFormat	—
+B029	CalendarMonth	campo	nextMonthAriaLabel	string
+B029	CalendarMonth	campo	ouiaId	number | string
+B029	CalendarMonth	campo	ouiaSafe	boolean
+B029	CalendarMonth	campo	prevMonthAriaLabel	string
+B029	CalendarMonth	campo	rangeStart	Date
+B029	CalendarMonth	campo	title	React.ReactNode
+B029	CalendarMonth	campo	validators	—
+B029	CalendarMonth	campo	weekStart	0 | 1 | 2 | 3 | 4 | 5 | 6 | Weekday
+B029	CalendarMonth	campo	weekdayFormat	—
+B029	CalendarMonth	campo	yearInputAriaLabel	string
+B029	CalendarMonth	evento	onChange	—
+B029	CalendarMonth	evento	onMonthChange	—
+B029	CalendarMonth	evento	onSelectToggle	—
+B031	Slider	campo	areCustomStepsContinuous	boolean
+B031	Slider	campo	aria-describedby	string
+B031	Slider	campo	aria-labelledby	string
+B031	Slider	campo	className	string
+B031	Slider	campo	customSteps	—
+B031	Slider	campo	endActions	React.ReactNode
+B031	Slider	campo	hasTooltipOverThumb	boolean
+B031	Slider	campo	inputAriaLabel	string
+B031	Slider	campo	inputLabel	string | number
+B031	Slider	campo	inputPosition	'aboveThumb' | 'right' | 'end'
+B031	Slider	campo	inputValue	number
+B031	Slider	campo	isActive	boolean
+B031	Slider	campo	isDisabled	boolean
+B031	Slider	campo	isInputLive	boolean
+B031	Slider	campo	isInputVisible	boolean
+B031	Slider	campo	isLabelHidden	boolean
+B031	Slider	campo	isTickHidden	boolean
+B031	Slider	campo	label	string
+B031	Slider	campo	leftActions	React.ReactNode
+B031	Slider	campo	max	number
+B031	Slider	campo	min	number
+B031	Slider	campo	ouiaId	number | string
+B031	Slider	campo	ouiaSafe	boolean
+B031	Slider	campo	rightActions	React.ReactNode
+B031	Slider	campo	showBoundaries	boolean
+B031	Slider	campo	showTicks	boolean
+B031	Slider	campo	startActions	React.ReactNode
+B031	Slider	campo	step	number
+B031	Slider	campo	thumbAriaLabel	string
+B031	Slider	campo	thumbAriaValueText	string
+B031	Slider	campo	tooltipContent	React.ReactNode
+B031	Slider	campo	tooltipProps	—
+B031	Slider	campo	value	number
+B031	Slider	evento	onChange	—
+B037	FileUpload	campo	allowEditingUploadedText	boolean
+B037	FileUpload	campo	aria-label	string
+B037	FileUpload	campo	browseButtonAriaDescribedby	string
+B037	FileUpload	campo	browseButtonText	string
+B037	FileUpload	campo	children	React.ReactNode
+B037	FileUpload	campo	className	string
+B037	FileUpload	campo	clearButtonText	string
+B037	FileUpload	campo	containerRef	—
+B037	FileUpload	campo	dropzoneProps	—
+B037	FileUpload	campo	filename	string
+B037	FileUpload	campo	filenameAriaLabel	string
+B037	FileUpload	campo	filenamePlaceholder	string
+B037	FileUpload	campo	hideDefaultPreview	boolean
+B037	FileUpload	campo	id	string
+B037	FileUpload	campo	isBrowseButtonDisabled	boolean
+B037	FileUpload	campo	isClearButtonDisabled	boolean
+B037	FileUpload	campo	isDisabled	boolean
+B037	FileUpload	campo	isDragActive	boolean
+B037	FileUpload	campo	isLoading	boolean
+B037	FileUpload	campo	isReadOnly	boolean
+B037	FileUpload	campo	isRequired	boolean
+B037	FileUpload	campo	name	string
+B037	FileUpload	campo	spinnerAriaValueText	string
+B037	FileUpload	campo	textAreaPlaceholder	string
+B037	FileUpload	campo	type	'text' | 'dataURL'
+B037	FileUpload	campo	validated	'success' | 'error' | 'default'
+B037	FileUpload	campo	value	string | File
+B037	FileUpload	evento	onBrowseButtonClick	—
+B037	FileUpload	evento	onClearButtonClick	—
+B037	FileUpload	evento	onClearClick	—
+B037	FileUpload	evento	onClick	—
+B037	FileUpload	evento	onDataChange	—
+B037	FileUpload	evento	onFileInputChange	—
+B037	FileUpload	evento	onReadFailed	—
+B037	FileUpload	evento	onReadFinished	—
+B037	FileUpload	evento	onReadStarted	—
+B037	FileUpload	evento	onTextAreaBlur	—
+B037	FileUpload	evento	onTextAreaClick	—
+B037	FileUpload	evento	onTextChange	—
+B037	MultipleFileUpload	campo	aria-label	string
+B037	MultipleFileUpload	campo	browseButtonText	string
+B037	MultipleFileUpload	campo	buttonAriaLabel	string
+B037	MultipleFileUpload	campo	children	React.ReactNode
+B037	MultipleFileUpload	campo	className	string
+B037	MultipleFileUpload	campo	customFileHandler	—
+B037	MultipleFileUpload	campo	dropzoneProps	DropzoneOptions
+B037	MultipleFileUpload	campo	file	File
+B037	MultipleFileUpload	campo	fileIcon	React.ReactNode
+B037	MultipleFileUpload	campo	fileName	string
+B037	MultipleFileUpload	campo	fileSize	number
+B037	MultipleFileUpload	campo	icon	React.ReactNode
+B037	MultipleFileUpload	campo	infoText	React.ReactNode
+B037	MultipleFileUpload	campo	isHorizontal	boolean
+B037	MultipleFileUpload	campo	isUploadButtonHidden	boolean
+B037	MultipleFileUpload	campo	open	—
+B037	MultipleFileUpload	campo	progressAriaDescribedBy	string
+B037	MultipleFileUpload	campo	progressAriaLabel	string
+B037	MultipleFileUpload	campo	progressAriaLabelledBy	string
+B037	MultipleFileUpload	campo	progressAriaLiveMessage	—
+B037	MultipleFileUpload	campo	progressHelperText	React.ReactNode
+B037	MultipleFileUpload	campo	progressId	string
+B037	MultipleFileUpload	campo	progressValue	number
+B037	MultipleFileUpload	campo	progressVariant	'danger' | 'success' | 'warning'
+B037	MultipleFileUpload	campo	statusToggleIcon	'danger' | 'success' | 'inProgress' | React.ReactNode
+B037	MultipleFileUpload	campo	statusToggleText	string
+B037	MultipleFileUpload	campo	text	React.ReactNode
+B037	MultipleFileUpload	campo	textSeparator	React.ReactNode
+B037	MultipleFileUpload	campo	titleIcon	React.ReactNode
+B037	MultipleFileUpload	campo	titleText	React.ReactNode
+B037	MultipleFileUpload	campo	titleTextSeparator	React.ReactNode
+B037	MultipleFileUpload	evento	onClearClick	—
+B037	MultipleFileUpload	evento	onFileDrop	—
+B037	MultipleFileUpload	evento	onReadFail	—
+B037	MultipleFileUpload	evento	onReadFinished	—
+B037	MultipleFileUpload	evento	onReadStarted	—
+B037	MultipleFileUpload	evento	onReadSuccess	—
+B041	DataList	campo	alignRight	boolean
+B041	DataList	campo	aria-controls	string
+B041	DataList	campo	aria-label	string
+B041	DataList	campo	aria-labelledby	string
+B041	DataList	campo	buttonProps	ButtonProps
+B041	DataList	campo	checked	boolean
+B041	DataList	campo	children	React.ReactNode
+B041	DataList	campo	className	string
+B041	DataList	campo	component	React.ReactNode
+B041	DataList	campo	dataListCells	React.ReactNode
+B041	DataList	campo	default	'hidden' | 'visible'
+B041	DataList	campo	defaultChecked	boolean
+B041	DataList	campo	gridBreakpoint	'none' | 'always' | 'sm' | 'md' | 'lg' | 'xl' | '2xl'
+B041	DataList	campo	hasNoPadding	boolean
+B041	DataList	campo	id	string
+B041	DataList	campo	innerRef	—
+B041	DataList	campo	isChecked	boolean
+B041	DataList	campo	isCompact	boolean
+B041	DataList	campo	isDisabled	boolean
+B041	DataList	campo	isExpanded	boolean
+B041	DataList	campo	isFilled	boolean
+B041	DataList	campo	isHidden	boolean
+B041	DataList	campo	isIcon	boolean
+B041	DataList	campo	isNoPlainOnGlass	boolean
+B041	DataList	campo	isPlain	boolean
+B041	DataList	campo	isSelectable	boolean
+B041	DataList	campo	isValid	boolean
+B041	DataList	campo	lg	'hidden' | 'visible'
+B041	DataList	campo	md	'hidden' | 'visible'
+B041	DataList	campo	otherControls	boolean
+B041	DataList	campo	rowid	string
+B041	DataList	campo	selectableInputAriaLabel	string
+B041	DataList	campo	selectedDataListItemId	string
+B041	DataList	campo	sm	'hidden' | 'visible'
+B041	DataList	campo	tooltip	string
+B041	DataList	campo	type	'button' | 'submit' | 'reset'
+B041	DataList	campo	updateSelectedDataListItem	—
+B041	DataList	campo	visibility	—
+B041	DataList	campo	width	1 | 2 | 3 | 4 | 5
+B041	DataList	campo	wrapModifier	DataListWrapModifier | 'nowrap' | 'truncate' | 'breakWord'
+B041	DataList	campo	xl	'hidden' | 'visible'
+B041	DataList	evento	onChange	—
+B041	DataList	evento	onMouseEnter	—
+B041	DataList	evento	onSelectDataListItem	—
+B041	DataList	evento	onSelectableRowChange	—
+B042	DescriptionList	campo	autoFitMinModifier	—
+B042	DescriptionList	campo	children	React.ReactNode
+B042	DescriptionList	campo	className	string
+B042	DescriptionList	campo	columnModifier	—
+B042	DescriptionList	campo	default	'1Col' | '2Col' | '3Col'
+B042	DescriptionList	campo	displaySize	'default' | 'lg' | '2xl'
+B042	DescriptionList	campo	horizontalTermWidthModifier	—
+B042	DescriptionList	campo	icon	React.ReactNode
+B042	DescriptionList	campo	isAutoColumnWidths	boolean
+B042	DescriptionList	campo	isAutoFit	boolean
+B042	DescriptionList	campo	isCompact	boolean
+B042	DescriptionList	campo	isFillColumns	boolean
+B042	DescriptionList	campo	isFluid	boolean
+B042	DescriptionList	campo	isHorizontal	boolean
+B042	DescriptionList	campo	isInlineGrid	boolean
+B042	DescriptionList	campo	lg	'vertical' | 'horizontal'
+B042	DescriptionList	campo	md	'vertical' | 'horizontal'
+B042	DescriptionList	campo	orientation	—
+B042	DescriptionList	campo	ouiaId	number | string
+B042	DescriptionList	campo	ouiaSafe	boolean
+B042	DescriptionList	campo	sm	'vertical' | 'horizontal'
+B042	DescriptionList	campo	termWidth	string
+B042	DescriptionList	campo	xl	'vertical' | 'horizontal'
+B043	TreeView	campo	action	React.ReactNode
+B043	TreeView	campo	activeItems	—
+B043	TreeView	campo	allExpanded	boolean
+B043	TreeView	campo	aria-label	string
+B043	TreeView	campo	aria-labelledby	string
+B043	TreeView	campo	badgeProps	any
+B043	TreeView	campo	checkProps	TreeViewCheckProps
+B043	TreeView	campo	checked	boolean | null
+B043	TreeView	campo	children	React.ReactNode
+B043	TreeView	campo	className	string
+B043	TreeView	campo	compareItems	—
+B043	TreeView	campo	customBadgeContent	React.ReactNode
+B043	TreeView	campo	data	—
+B043	TreeView	campo	defaultAllExpanded	boolean
+B043	TreeView	campo	defaultExpanded	boolean
+B043	TreeView	campo	displayName	string
+B043	TreeView	campo	expandedIcon	React.ReactNode
+B043	TreeView	campo	hasAnimations	boolean
+B043	TreeView	campo	hasBadge	boolean
+B043	TreeView	campo	hasBadges	boolean
+B043	TreeView	campo	hasCheckbox	boolean
+B043	TreeView	campo	hasCheckboxes	boolean
+B043	TreeView	campo	hasGuides	boolean
+B043	TreeView	campo	hasSelectableNodes	boolean
+B043	TreeView	campo	icon	React.ReactNode
+B043	TreeView	campo	id	string
+B043	TreeView	campo	inert	boolean
+B043	TreeView	campo	isCompact	boolean
+B043	TreeView	campo	isDisabled	boolean
+B043	TreeView	campo	isExpanded	boolean
+B043	TreeView	campo	isMultiSelectable	boolean
+B043	TreeView	campo	isNested	boolean
+B043	TreeView	campo	isSelectable	boolean
+B043	TreeView	campo	isToggleDisabled	boolean
+B043	TreeView	campo	itemData	TreeViewDataItem
+B043	TreeView	campo	name	React.ReactNode
+B043	TreeView	campo	parentItem	TreeViewDataItem
+B043	TreeView	campo	rootListId	string
+B043	TreeView	campo	title	React.ReactNode
+B043	TreeView	campo	toolbar	React.ReactNode
+B043	TreeView	campo	useMemo	boolean
+B043	TreeView	campo	variant	'default' | 'compact' | 'compactNoBackground'
+B043	TreeView	campo	variantStyleModifiers	—
+B043	TreeView	evento	onCheck	—
+B043	TreeView	evento	onCollapse	—
+B043	TreeView	evento	onExpand	—
+B043	TreeView	evento	onSearch	—
+B043	TreeView	evento	onSelect	—
+B050	CodeBlock	campo	actions	React.ReactNode
+B050	CodeBlock	campo	children	React.ReactNode
+B050	CodeBlock	campo	className	string
+B050	CodeBlock	campo	codeClassName	string
+B053	Truncate	campo	className	string
+B053	Truncate	campo	content	string
+B053	Truncate	campo	href	string
+B053	Truncate	campo	innerRef	—
+B053	Truncate	campo	maxCharsDisplayed	number
+B053	Truncate	campo	omissionContent	string
+B053	Truncate	campo	position	'start' | 'middle' | 'end'
+B053	Truncate	campo	tooltipPosition	TooltipPosition | 'auto' | 'top' | 'bottom' | 'left' | 'right' | 'top-start' | 'top-end' | 'bottom-start' | 'bottom-end' | 'left-start' | 'left-end' | 'right-start' | 'right-end'
+B053	Truncate	campo	tooltipProps	—
+B053	Truncate	campo	trailingNumChars	number
+B054	Timestamp	campo	children	React.ReactNode
+B054	Timestamp	campo	className	string
+B054	Timestamp	campo	content	React.ReactNode
+B054	Timestamp	campo	customFormat	—
+B054	Timestamp	campo	date	Date
+B054	Timestamp	campo	dateFormat	'full' | 'long' | 'medium' | 'short'
+B054	Timestamp	campo	displaySuffix	string
+B054	Timestamp	campo	is12Hour	boolean
+B054	Timestamp	campo	locale	string
+B054	Timestamp	campo	shouldDisplayUTC	boolean
+B054	Timestamp	campo	suffix	string
+B054	Timestamp	campo	timeFormat	'full' | 'long' | 'medium' | 'short'
+B054	Timestamp	campo	tooltip	TimestampTooltip
+B054	Timestamp	campo	tooltipProps	any
+B054	Timestamp	campo	variant	'default' | 'custom'
+B061	Banner	campo	children	React.ReactNode
+B061	Banner	campo	className	string
+B061	Banner	campo	color	BannerColor
+B061	Banner	campo	isPill	boolean
+B061	Banner	campo	isSticky	boolean
+B061	Banner	campo	screenReaderText	string
+B061	Banner	campo	status	BannerStatus
+B063	InputGroup	campo	children	React.ReactNode
+B063	InputGroup	campo	className	string
+B063	InputGroup	campo	component	React.ReactNode
+B063	InputGroup	campo	innerRef	—
+B063	InputGroup	campo	isBox	boolean
+B063	InputGroup	campo	isDisabled	boolean
+B063	InputGroup	campo	isFill	boolean
+B063	InputGroup	campo	isPlain	boolean
+B063	TextInputGroup	campo	aria-activedescendant	string
+B063	TextInputGroup	campo	aria-controls	string
+B063	TextInputGroup	campo	aria-label	string
+B063	TextInputGroup	campo	children	React.ReactNode
+B063	TextInputGroup	campo	className	string
+B063	TextInputGroup	campo	hint	string
+B063	TextInputGroup	campo	icon	React.ReactNode
+B063	TextInputGroup	campo	innerRef	—
+B063	TextInputGroup	campo	inputId	string
+B063	TextInputGroup	campo	inputProps	any
+B063	TextInputGroup	campo	isDisabled	boolean
+B063	TextInputGroup	campo	isExpanded	boolean
+B063	TextInputGroup	campo	isPlain	boolean
+B063	TextInputGroup	campo	isStatus	boolean
+B063	TextInputGroup	campo	name	string
+B063	TextInputGroup	campo	placeholder	string
+B063	TextInputGroup	campo	role	string
+B063	TextInputGroup	campo	type	'text' | 'date' | 'datetime-local' | 'email' | 'month' | 'number' | 'password' | 'search' | 'tel' | 'time' | 'url'
+B063	TextInputGroup	campo	validated	'success' | 'warning' | 'error' | 'default' | ValidatedOptions
+B063	TextInputGroup	campo	value	string | number
+B063	TextInputGroup	evento	onBlur	—
+B063	TextInputGroup	evento	onChange	—
+B063	TextInputGroup	evento	onFocus	—
+B070	Hero	campo	backgroundSrcDark	string
+B070	Hero	campo	backgroundSrcLight	string
+B070	Hero	campo	bodyMaxWidth	string
+B070	Hero	campo	bodyWidth	string
+B070	Hero	campo	children	React.ReactNode
+B070	Hero	campo	className	string
+B070	Hero	campo	gradientDark	—
+B070	Hero	campo	gradientLight	—
+B070	Hero	campo	isGlass	boolean
+B070	Hero	campo	stop1	string
+B070	Hero	campo	stop2	string
+B070	Hero	campo	stop3	string
+E001	Button	campo	aria-label	string
+E001	Button	campo	children	React.ReactNode
+E001	Button	campo	className	string
+E001	Button	campo	component	—
+E001	Button	campo	count	number
+E001	Button	campo	countOptions	BadgeCountObject
+E001	Button	campo	hamburgerVariant	'expand' | 'collapse'
+E001	Button	campo	hasNoPadding	boolean
+E001	Button	campo	icon	React.ReactNode | null
+E001	Button	campo	iconPosition	'start' | 'end' | 'left' | 'right'
+E001	Button	campo	innerRef	—
+E001	Button	campo	inoperableEvents	—
+E001	Button	campo	isAriaDisabled	boolean
+E001	Button	campo	isBlock	boolean
+E001	Button	campo	isCircle	boolean
+E001	Button	campo	isClicked	boolean
+E001	Button	campo	isDanger	boolean
+E001	Button	campo	isDisabled	boolean
+E001	Button	campo	isDocked	boolean
+E001	Button	campo	isExpanded	boolean
+E001	Button	campo	isFavorite	boolean
+E001	Button	campo	isFavorited	boolean
+E001	Button	campo	isHamburger	boolean
+E001	Button	campo	isInline	boolean
+E001	Button	campo	isLoading	boolean
+E001	Button	campo	isRead	boolean
+E001	Button	campo	isSettings	boolean
+E001	Button	campo	ouiaId	number | string
+E001	Button	campo	ouiaSafe	boolean
+E001	Button	campo	size	'default' | 'sm' | 'lg'
+E001	Button	campo	spinnerAriaLabel	string
+E001	Button	campo	spinnerAriaLabelledBy	string
+E001	Button	campo	spinnerAriaValueText	string
+E001	Button	campo	state	'read' | 'unread' | 'attention'
+E001	Button	campo	tabIndex	number
+E001	Button	campo	type	'button' | 'submit' | 'reset'
+E001	Button	campo	variant	'primary' | 'secondary' | 'tertiary' | 'danger' | 'warning' | 'link' | 'plain' | 'control' | 'stateful'
+E003	Menu	campo	actionId	any
+E003	Menu	campo	actions	React.ReactNode
+E003	Menu	campo	activeItemId	string | number
+E003	Menu	campo	activeMenu	string
+E003	Menu	campo	aria-label	string
+E003	Menu	campo	children	React.ReactNode
+E003	Menu	campo	className	string
+E003	Menu	campo	component	—
+E003	Menu	campo	containsDrilldown	boolean
+E003	Menu	campo	containsFlyout	boolean
+E003	Menu	campo	currentDrilldownMenuId	string
+E003	Menu	campo	description	React.ReactNode
+E003	Menu	campo	direction	'down' | 'up'
+E003	Menu	campo	disableHover	boolean
+E003	Menu	campo	download	string
+E003	Menu	campo	drilldownItemPath	—
+E003	Menu	campo	drilldownMenu	—
+E003	Menu	campo	drilledInMenus	—
+E003	Menu	campo	flyoutMenu	—
+E003	Menu	campo	flyoutRef	—
+E003	Menu	campo	focusTimeoutDelay	number
+E003	Menu	campo	getHeight	—
+E003	Menu	campo	hasCheckbox	boolean
+E003	Menu	campo	icon	'favorites' | React.ReactNode
+E003	Menu	campo	id	string
+E003	Menu	campo	innerRef	—
+E003	Menu	campo	isActive	boolean
+E003	Menu	campo	isAriaDisabled	boolean
+E003	Menu	campo	isAriaMultiselectable	boolean
+E003	Menu	campo	isDanger	boolean
+E003	Menu	campo	isDisabled	boolean
+E003	Menu	campo	isExternalLink	boolean
+E003	Menu	campo	isFavorited	boolean
+E003	Menu	campo	isFocused	boolean
+E003	Menu	campo	isLoadButton	boolean
+E003	Menu	campo	isLoading	boolean
+E003	Menu	campo	isMenuDrilledIn	boolean
+E003	Menu	campo	isNavFlyout	boolean
+E003	Menu	campo	isOnPath	boolean
+E003	Menu	campo	isOpen	boolean
+E003	Menu	campo	isPlain	boolean
+E003	Menu	campo	isRootMenu	boolean
+E003	Menu	campo	isScrollable	boolean
+E003	Menu	campo	isSelected	boolean
+E003	Menu	campo	itemId	any
+E003	Menu	campo	label	React.ReactNode
+E003	Menu	campo	labelHeadingLevel	'h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6'
+E003	Menu	campo	maxMenuHeight	string
+E003	Menu	campo	menu	—
+E003	Menu	campo	menuHeight	string
+E003	Menu	campo	menuId	string
+E003	Menu	campo	menuRef	—
+E003	Menu	campo	ouiaId	number | string
+E003	Menu	campo	ouiaSafe	boolean
+E003	Menu	campo	parentMenu	string
+E003	Menu	campo	popperProps	PopperOptions
+E003	Menu	campo	rel	string
+E003	Menu	campo	role	string
+E003	Menu	campo	selected	—
+E003	Menu	campo	setFlyoutRef	—
+E003	Menu	campo	shouldFocusFirstItemOnOpen	boolean
+E003	Menu	campo	shouldPreventScrollOnItemFocus	boolean
+E003	Menu	campo	target	string
+E003	Menu	campo	titleId	string
+E003	Menu	campo	to	string
+E003	Menu	campo	toggle	React.ReactNode
+E003	Menu	campo	toggleRef	—
+E003	Menu	campo	tooltipProps	TooltipProps
+E003	Menu	campo	transitionMoveTarget	HTMLElement
+E003	Menu	campo	zIndex	number
+E003	Menu	evento	onActionClick	—
+E003	Menu	evento	onClick	—
+E003	Menu	evento	onDrillIn	—
+E003	Menu	evento	onDrillOut	—
+E003	Menu	evento	onGetMenuHeight	—
+E003	Menu	evento	onOpenChange	—
+E003	Menu	evento	onOpenChangeKeys	—
+E003	Menu	evento	onSelect	—
+E003	Menu	evento	onShowFlyout	—
+E003	Menu	evento	onToggleKeydown	—
+E003	MenuToggle	campo	aria-haspopup	'menu' | 'listbox' | 'true' | 'false' | boolean
+E003	MenuToggle	campo	badge	BadgeProps | React.ReactNode
+E003	MenuToggle	campo	calculateChecked	—
+E003	MenuToggle	campo	children	React.ReactNode
+E003	MenuToggle	campo	className	string
+E003	MenuToggle	campo	defaultChecked	boolean
+E003	MenuToggle	campo	icon	React.ReactNode
+E003	MenuToggle	campo	id	string
+E003	MenuToggle	campo	innerRef	—
+E003	MenuToggle	campo	isChecked	boolean | null
+E003	MenuToggle	campo	isCircle	boolean
+E003	MenuToggle	campo	isDisabled	boolean
+E003	MenuToggle	campo	isDocked	boolean
+E003	MenuToggle	campo	isExpanded	boolean
+E003	MenuToggle	campo	isFullHeight	boolean
+E003	MenuToggle	campo	isFullWidth	boolean
+E003	MenuToggle	campo	isInForm	boolean
+E003	MenuToggle	campo	isPlaceholder	boolean
+E003	MenuToggle	campo	isSettings	boolean
+E003	MenuToggle	campo	isValid	boolean
+E003	MenuToggle	campo	ouiaId	number | string
+E003	MenuToggle	campo	ouiaSafe	boolean
+E003	MenuToggle	campo	size	'default' | 'sm'
+E003	MenuToggle	campo	splitButtonItems	—
+E003	MenuToggle	campo	status	'success' | 'warning' | 'danger'
+E003	MenuToggle	campo	statusIcon	React.ReactNode
+E003	MenuToggle	campo	variant	'default' | 'plain' | 'primary' | 'plainText' | 'secondary' | 'typeahead'
+E003	MenuToggle	evento	onChange	—
+E003	MenuToggle	evento	onClick	—
+E004	Nav	campo	anchorRef	—
+E004	Nav	campo	aria-label	string
+E004	Nav	campo	backScrollAriaLabel	string
+E004	Nav	campo	buttonProps	any
+E004	Nav	campo	children	React.ReactNode
+E004	Nav	campo	className	string
+E004	Nav	campo	component	—
+E004	Nav	campo	context	—
+E004	Nav	campo	expandedState	boolean
+E004	Nav	campo	flyout	—
+E004	Nav	campo	flyoutRef	—
+E004	Nav	campo	forwardScrollAriaLabel	string
+E004	Nav	campo	groupId	string | number | null
+E004	Nav	campo	hasExpandableIcon	boolean
+E004	Nav	campo	icon	React.ReactNode
+E004	Nav	campo	id	string
+E004	Nav	campo	innerRef	—
+E004	Nav	campo	isActive	boolean
+E004	Nav	campo	isExpanded	boolean
+E004	Nav	campo	isHorizontal	boolean
+E004	Nav	campo	isScrollable	boolean
+E004	Nav	campo	itemId	string | number | null
+E004	Nav	campo	navList	—
+E004	Nav	campo	navRef	—
+E004	Nav	campo	observer	any
+E004	Nav	campo	ouiaId	number | string
+E004	Nav	campo	ouiaSafe	boolean
+E004	Nav	campo	preventDefault	boolean
+E004	Nav	campo	scrollBack	—
+E004	Nav	campo	scrollForward	—
+E004	Nav	campo	scrollViewAtEnd	boolean
+E004	Nav	campo	scrollViewAtStart	boolean
+E004	Nav	campo	setFlyoutRef	—
+E004	Nav	campo	srText	string
+E004	Nav	campo	state	—
+E004	Nav	campo	styleChildren	boolean
+E004	Nav	campo	title	React.ReactNode
+E004	Nav	campo	to	string
+E004	Nav	campo	updateIsScrollable	—
+E004	Nav	campo	variant	'default' | 'horizontal' | 'horizontal-subnav' | 'docked'
+E004	Nav	campo	zIndex	number
+E004	Nav	evento	onClick	NavSelectClickHandler
+E004	Nav	evento	onExpand	—
+E004	Nav	evento	onSelect	void
+E004	Nav	evento	onShowFlyout	—
+E004	Nav	evento	onToggle	void
+E005	Breadcrumb	campo	aria-label	string
+E005	Breadcrumb	campo	ariaCurrent	'page' | undefined
+E005	Breadcrumb	campo	children	React.ReactNode
+E005	Breadcrumb	campo	className	string
+E005	Breadcrumb	campo	component	React.ElementType
+E005	Breadcrumb	campo	isActive	boolean
+E005	Breadcrumb	campo	isDropdown	boolean
+E005	Breadcrumb	campo	ouiaId	number | string
+E005	Breadcrumb	campo	ouiaSafe	boolean
+E005	Breadcrumb	campo	showDivider	boolean
+E005	Breadcrumb	campo	target	string
+E005	Breadcrumb	campo	to	string
+E006	Tabs	campo	actions	React.ReactNode
+E006	Tabs	campo	activeKey	number | string
+E006	Tabs	campo	addButtonAriaLabel	string
+E006	Tabs	campo	aria-label	string
+E006	Tabs	campo	backScrollAriaLabel	string
+E006	Tabs	campo	child	—
+E006	Tabs	campo	children	React.ReactNode
+E006	Tabs	campo	className	string
+E006	Tabs	campo	closeButtonAriaLabel	string
+E006	Tabs	campo	component	'div' | 'nav'
+E006	Tabs	campo	countOverflowingElements	—
+E006	Tabs	campo	currentLinkAccentLength	string
+E006	Tabs	campo	currentLinkAccentStart	string
+E006	Tabs	campo	default	'insetNone' | 'insetSm' | 'insetMd' | 'insetLg' | 'insetXl' | 'inset2xl'
+E006	Tabs	campo	defaultActiveKey	number | string
+E006	Tabs	campo	defaultIsExpanded	boolean
+E006	Tabs	campo	defaultTitleText	string
+E006	Tabs	campo	disableBackScrollButton	boolean
+E006	Tabs	campo	disableForwardScrollButton	boolean
+E006	Tabs	campo	enableScrollButtons	boolean
+E006	Tabs	campo	eventKey	number | string
+E006	Tabs	campo	expandable	—
+E006	Tabs	campo	focusTimeoutDelay	number
+E006	Tabs	campo	forwardScrollAriaLabel	string
+E006	Tabs	campo	hasNoBorderBottom	boolean
+E006	Tabs	campo	hasPadding	boolean
+E006	Tabs	campo	hideScrollButtons	—
+E006	Tabs	campo	href	string
+E006	Tabs	campo	id	string
+E006	Tabs	campo	initialActiveKey	number | string | undefined
+E006	Tabs	campo	innerRef	—
+E006	Tabs	campo	inoperableEvents	—
+E006	Tabs	campo	inset	—
+E006	Tabs	campo	isAddButtonDisabled	boolean
+E006	Tabs	campo	isAriaDisabled	boolean
+E006	Tabs	campo	isBox	boolean
+E006	Tabs	campo	isCloseDisabled	boolean
+E006	Tabs	campo	isDisabled	boolean
+E006	Tabs	campo	isExpanded	boolean
+E006	Tabs	campo	isFilled	boolean
+E006	Tabs	campo	isHidden	boolean
+E006	Tabs	campo	isInitializingAccent	boolean
+E006	Tabs	campo	isNav	boolean
+E006	Tabs	campo	isOverflowHorizontal	boolean | HorizontalOverflowObject
+E006	Tabs	campo	isSubtab	boolean
+E006	Tabs	campo	isVertical	boolean
+E006	Tabs	campo	leftScrollAriaLabel	string
+E006	Tabs	campo	leftScrollButtonRef	—
+E006	Tabs	campo	lg	'insetNone' | 'insetSm' | 'insetMd' | 'insetLg' | 'insetXl' | 'inset2xl'
+E006	Tabs	campo	localActiveKey	string | number
+E006	Tabs	campo	md	'insetNone' | 'insetSm' | 'insetMd' | 'insetLg' | 'insetXl' | 'inset2xl'
+E006	Tabs	campo	mountOnEnter	boolean
+E006	Tabs	campo	ouiaId	number | string
+E006	Tabs	campo	ouiaSafe	boolean
+E006	Tabs	campo	overflowingTabCount	number
+E006	Tabs	campo	overflowingTabs	—
+E006	Tabs	campo	parentInnerRef	—
+E006	Tabs	campo	popperProps	HorizontalOverflowPopperProps
+E006	Tabs	campo	renderScrollButtons	boolean
+E006	Tabs	campo	rightScrollAriaLabel	string
+E006	Tabs	campo	scrollBack	—
+E006	Tabs	campo	scrollForward	—
+E006	Tabs	campo	scrollTimeout	NodeJS.Timeout
+E006	Tabs	campo	setAccentStyles	—
+E006	Tabs	campo	shouldPreventScrollOnItemFocus	boolean
+E006	Tabs	campo	showScrollButtons	boolean
+E006	Tabs	campo	showTabCount	boolean
+E006	Tabs	campo	shownKeys	—
+E006	Tabs	campo	sm	'insetNone' | 'insetSm' | 'insetMd' | 'insetLg' | 'insetXl' | 'inset2xl'
+E006	Tabs	campo	tabContentId	string | number
+E006	Tabs	campo	tabContentRef	—
+E006	Tabs	campo	tabList	—
+E006	Tabs	campo	tabListAriaLabel	string
+E006	Tabs	campo	tabListAriaLabelledBy	string
+E006	Tabs	campo	title	React.ReactNode
+E006	Tabs	campo	toggleAriaLabel	string
+E006	Tabs	campo	toggleText	string
+E006	Tabs	campo	tooltip	—
+E006	Tabs	campo	uncontrolledActiveKey	number | string | undefined
+E006	Tabs	campo	uncontrolledIsExpandedLocal	boolean
+E006	Tabs	campo	uniqueId	string
+E006	Tabs	campo	unmountOnExit	boolean
+E006	Tabs	campo	usePageInsets	boolean
+E006	Tabs	campo	variant	'default' | 'secondary'
+E006	Tabs	campo	xl	'insetNone' | 'insetSm' | 'insetMd' | 'insetLg' | 'insetXl' | 'inset2xl'
+E006	Tabs	campo	zIndex	number
+E006	Tabs	evento	onAdd	—
+E006	Tabs	evento	onClick	—
+E006	Tabs	evento	onClose	—
+E006	Tabs	evento	onSelect	—
+E006	Tabs	evento	onToggle	—
+E007	Pagination	campo	appendTo	—
+E007	Pagination	campo	children	React.ReactNode
+E007	Pagination	campo	className	string
+E007	Pagination	campo	containerRef	—
+E007	Pagination	campo	currPageAriaLabel	string
+E007	Pagination	campo	default	'insetNone' | 'insetSm' | 'insetMd' | 'insetLg' | 'insetXl' | 'inset2xl'
+E007	Pagination	campo	dropDirection	'up' | 'down'
+E007	Pagination	campo	firstIndex	number
+E007	Pagination	campo	firstPage	number
+E007	Pagination	campo	focusTimeoutDelay	number
+E007	Pagination	campo	inset	—
+E007	Pagination	campo	isCompact	boolean
+E007	Pagination	campo	isDisabled	boolean
+E007	Pagination	campo	isLastFullPageShown	boolean
+E007	Pagination	campo	isStatic	boolean
+E007	Pagination	campo	isSticky	boolean
+E007	Pagination	campo	isStickyBase	boolean
+E007	Pagination	campo	isStickyStuck	boolean
+E007	Pagination	campo	itemCount	number
+E007	Pagination	campo	items	string
+E007	Pagination	campo	itemsEnd	number
+E007	Pagination	campo	itemsPerPage	string
+E007	Pagination	campo	itemsPerPageTitle	string
+E007	Pagination	campo	itemsStart	number
+E007	Pagination	campo	itemsTitle	string
+E007	Pagination	campo	lastIndex	number
+E007	Pagination	campo	lastPage	number
+E007	Pagination	campo	lg	'insetNone' | 'insetSm' | 'insetMd' | 'insetLg' | 'insetXl' | 'inset2xl'
+E007	Pagination	campo	md	'insetNone' | 'insetSm' | 'insetMd' | 'insetLg' | 'insetXl' | 'inset2xl'
+E007	Pagination	campo	menuAppendTo	—
+E007	Pagination	campo	minWidth	string | 'trigger'
+E007	Pagination	campo	ofWord	React.ReactNode
+E007	Pagination	campo	offset	number
+E007	Pagination	campo	optionsToggleAriaLabel	string
+E007	Pagination	campo	ouiaId	number | string
+E007	Pagination	campo	ouiaSafe	boolean
+E007	Pagination	campo	page	string
+E007	Pagination	campo	pages	string
+E007	Pagination	campo	pagesTitle	string
+E007	Pagination	campo	pagesTitlePlural	string
+E007	Pagination	campo	paginationAriaLabel	string
+E007	Pagination	campo	perPage	number
+E007	Pagination	campo	perPageOptions	—
+E007	Pagination	campo	perPageSuffix	string
+E007	Pagination	campo	shouldPreventScrollOnItemFocus	boolean
+E007	Pagination	campo	sm	'insetNone' | 'insetSm' | 'insetMd' | 'insetLg' | 'insetXl' | 'inset2xl'
+E007	Pagination	campo	title	string
+E007	Pagination	campo	titles	PaginationTitles
+E007	Pagination	campo	toFirstPageAriaLabel	string
+E007	Pagination	campo	toLastPageAriaLabel	string
+E007	Pagination	campo	toNextPageAriaLabel	string
+E007	Pagination	campo	toPreviousPageAriaLabel	string
+E007	Pagination	campo	toggleTemplate	—
+E007	Pagination	campo	usePageInsets	boolean
+E007	Pagination	campo	userInputPage	number | string
+E007	Pagination	campo	value	number
+E007	Pagination	campo	variant	'top' | 'bottom' | PaginationVariant
+E007	Pagination	campo	widgetId	string
+E007	Pagination	campo	xl	'insetNone' | 'insetSm' | 'insetMd' | 'insetLg' | 'insetXl' | 'inset2xl'
+E007	Pagination	evento	onFirstClick	—
+E007	Pagination	evento	onLastClick	—
+E007	Pagination	evento	onNextClick	—
+E007	Pagination	evento	onPageInput	—
+E007	Pagination	evento	onPerPageSelect	OnPerPageSelect
+E007	Pagination	evento	onPreviousClick	—
+E007	Pagination	evento	onSetPage	OnSetPage
+E008	Icon	campo	children	React.ReactNode
+E008	Icon	campo	className	string
+E008	Icon	campo	defaultProgressArialabel	string
+E008	Icon	campo	iconSize	IconSize
+E008	Icon	campo	isInProgress	boolean
+E008	Icon	campo	isInline	boolean
+E008	Icon	campo	progressIcon	React.ReactNode
+E008	Icon	campo	progressIconSize	IconSize
+E008	Icon	campo	shouldMirrorRTL	boolean
+E008	Icon	campo	size	IconSize
+E008	Icon	campo	status	'custom' | 'info' | 'success' | 'warning' | 'danger'
+E009	Content	campo	children	React.ReactNode
+E009	Content	campo	className	string
+E009	Content	campo	component	'h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'p' | 'a' | 'small' | 'blockquote' | 'pre' | 'hr' | 'ul' | 'ol' | 'dl' | 'li' | 'dt' | 'dd'
+E009	Content	campo	isEditorial	boolean
+E009	Content	campo	isPlainList	boolean
+E009	Content	campo	isVisitedLink	boolean
+E009	Content	campo	ouiaId	number | string
+E009	Content	campo	ouiaSafe	boolean
+E009	Title	campo	children	React.ReactNode
+E009	Title	campo	className	string
+E009	Title	campo	headingLevel	'h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6'
+E009	Title	campo	ouiaId	number | string
+E009	Title	campo	ouiaSafe	boolean
+E009	Title	campo	size	Size
+E010	BackgroundImage	campo	className	string
+E010	BackgroundImage	campo	src	string
+E010	Brand	campo	alt	string
+E010	Brand	campo	children	React.ReactNode
+E010	Brand	campo	className	string
+E010	Brand	campo	default	string
+E010	Brand	campo	heights	—
+E010	Brand	campo	lg	string
+E010	Brand	campo	md	string
+E010	Brand	campo	sm	string
+E010	Brand	campo	src	string
+E010	Brand	campo	widths	—
+E010	Brand	campo	xl	string
+E011	Avatar	campo	alt	string
+E011	Avatar	campo	children	React.ReactNode
+E011	Avatar	campo	className	string
+E011	Avatar	campo	color	'red' | 'orangered' | 'orange' | 'yellow' | 'green' | 'teal' | 'blue' | 'purple' | 'gray'
+E011	Avatar	campo	initials	string
+E011	Avatar	campo	isBordered	boolean
+E011	Avatar	campo	size	'sm' | 'md' | 'lg' | 'xl'
+E011	Avatar	campo	src	string
+E012	Divider	campo	className	string
+E012	Divider	campo	component	'hr' | 'li' | 'div'
+E012	Divider	campo	default	'insetNone' | 'insetXs' | 'insetSm' | 'insetMd' | 'insetLg' | 'insetXl' | 'inset2xl' | 'inset3xl'
+E012	Divider	campo	inset	—
+E012	Divider	campo	lg	'insetNone' | 'insetXs' | 'insetSm' | 'insetMd' | 'insetLg' | 'insetXl' | 'inset2xl' | 'inset3xl'
+E012	Divider	campo	md	'insetNone' | 'insetXs' | 'insetSm' | 'insetMd' | 'insetLg' | 'insetXl' | 'inset2xl' | 'inset3xl'
+E012	Divider	campo	orientation	—
+E012	Divider	campo	role	'separator' | 'presentation'
+E012	Divider	campo	sm	'insetNone' | 'insetXs' | 'insetSm' | 'insetMd' | 'insetLg' | 'insetXl' | 'inset2xl' | 'inset3xl'
+E012	Divider	campo	xl	'insetNone' | 'insetXs' | 'insetSm' | 'insetMd' | 'insetLg' | 'insetXl' | 'inset2xl' | 'inset3xl'
+E013	Card	campo	actions	CardHeaderActionsObject
+E013	Card	campo	cardId	string
+E013	Card	campo	children	React.ReactNode
+E013	Card	campo	className	string
+E013	Card	campo	component	—
+E013	Card	campo	hasNoOffset	boolean
+E013	Card	campo	hasWrap	boolean
+E013	Card	campo	id	string
+E013	Card	campo	innerRef	—
+E013	Card	campo	isChecked	boolean
+E013	Card	campo	isClickable	boolean
+E013	Card	campo	isClicked	boolean
+E013	Card	campo	isCompact	boolean
+E013	Card	campo	isDisabled	boolean
+E013	Card	campo	isExpanded	boolean
+E013	Card	campo	isExternalLink	boolean
+E013	Card	campo	isFilled	boolean
+E013	Card	campo	isFullHeight	boolean
+E013	Card	campo	isGlass	boolean
+E013	Card	campo	isHidden	boolean
+E013	Card	campo	isLarge	boolean
+E013	Card	campo	isPlain	boolean
+E013	Card	campo	isSelectable	boolean
+E013	Card	campo	isSelected	boolean
+E013	Card	campo	isToggleRightAligned	boolean
+E013	Card	campo	name	string
+E013	Card	campo	ouiaId	number | string
+E013	Card	campo	ouiaSafe	boolean
+E013	Card	campo	selectableActionAriaLabel	string
+E013	Card	campo	selectableActionAriaLabelledby	string
+E013	Card	campo	selectableActionId	string
+E013	Card	campo	selectableActionProps	any
+E013	Card	campo	selectableActions	CardHeaderSelectableActionsObject
+E013	Card	campo	subtitle	React.ReactNode
+E013	Card	campo	to	string
+E013	Card	campo	toggleButtonProps	any
+E013	Card	campo	variant	'default' | 'secondary'
+E013	Card	evento	onChange	—
+E013	Card	evento	onClickAction	—
+E013	Card	evento	onExpand	—
+E014	List	campo	aria-label	string
+E014	List	campo	children	React.ReactNode
+E014	List	campo	className	string
+E014	List	campo	component	'ol' | 'ul'
+E014	List	campo	icon	React.ReactNode | null
+E014	List	campo	iconSize	'default' | 'large'
+E014	List	campo	isBordered	boolean
+E014	List	campo	isPlain	boolean
+E014	List	campo	type	OrderType
+E014	List	campo	variant	ListVariant.inline
+E014	SimpleList	campo	aria-label	string
+E014	SimpleList	campo	children	React.ReactNode
+E014	SimpleList	campo	className	string
+E014	SimpleList	campo	component	'button' | 'a'
+E014	SimpleList	campo	componentClassName	string
+E014	SimpleList	campo	componentProps	any
+E014	SimpleList	campo	currentRef	—
+E014	SimpleList	campo	href	string
+E014	SimpleList	campo	id	string
+E014	SimpleList	campo	isActive	boolean
+E014	SimpleList	campo	isControlled	boolean
+E014	SimpleList	campo	itemId	number | string
+E014	SimpleList	campo	ref	—
+E014	SimpleList	campo	state	—
+E014	SimpleList	campo	title	React.ReactNode
+E014	SimpleList	campo	titleClassName	string
+E014	SimpleList	campo	type	'button' | 'submit' | 'reset'
+E014	SimpleList	campo	updateCurrentRef	—
+E014	SimpleList	evento	onClick	—
+E014	SimpleList	evento	onSelect	—
+E016	Form	campo	actions	React.ReactNode
+E016	Form	campo	aria-label	string
+E016	Form	campo	aria-labelledby	string
+E016	Form	campo	children	React.ReactNode
+E016	Form	campo	className	string
+E016	Form	campo	errors	—
+E016	Form	campo	fieldId	string
+E016	Form	campo	hasAnimations	boolean
+E016	Form	campo	hasNoPaddingTop	boolean
+E016	Form	campo	header	React.ReactNode
+E016	Form	campo	id	string
+E016	Form	campo	initialValues	—
+E016	Form	campo	innerRef	—
+E016	Form	campo	isActionGroup	boolean
+E016	Form	campo	isExpandable	boolean
+E016	Form	campo	isExpanded	boolean
+E016	Form	campo	isHorizontal	boolean
+E016	Form	campo	isInline	boolean
+E016	Form	campo	isRequired	boolean
+E016	Form	campo	isStack	boolean
+E016	Form	campo	isValid	boolean
+E016	Form	campo	isWidthLimited	boolean
+E016	Form	campo	label	React.ReactNode
+E016	Form	campo	labelHelp	—
+E016	Form	campo	labelInfo	React.ReactNode
+E016	Form	campo	maxWidth	string
+E016	Form	campo	ouiaId	number | string
+E016	Form	campo	ouiaSafe	boolean
+E016	Form	campo	role	string
+E016	Form	campo	setErrors	—
+E016	Form	campo	setValues	—
+E016	Form	campo	text	React.ReactNode
+E016	Form	campo	title	React.ReactNode
+E016	Form	campo	titleDescription	React.ReactNode
+E016	Form	campo	titleElement	'div' | 'h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6'
+E016	Form	campo	titleText	FormFieldGroupHeaderTitleTextObject
+E016	Form	campo	toggleAriaLabel	string
+E016	Form	campo	toggleId	string
+E016	Form	campo	touched	—
+E016	Form	campo	values	—
+E016	Form	evento	onToggle	—
+E016	Form	método	getError	string
+E016	Form	método	getValue	string
+E016	Form	método	isTouched	boolean
+E016	Form	método	setError	void
+E016	Form	método	setTouched	void
+E016	Form	método	setValidator	void
+E016	Form	método	setValue	void
+E016	Form	método	validate	—
+E017	FormControl	campo	className	string
+E017	FormControl	campo	customIcon	React.ReactNode
+E017	FormControl	campo	error	—
+E017	FormControl	campo	status	'success' | 'error' | 'warning'
+E017	FormControl	campo	success	—
+E017	FormControl	campo	warning	—
+E017	HelperText	campo	aria-label	string
+E017	HelperText	campo	children	React.ReactNode
+E017	HelperText	campo	className	string
+E017	HelperText	campo	component	'div' | 'ul'
+E017	HelperText	campo	icon	React.ReactNode
+E017	HelperText	campo	id	string
+E017	HelperText	campo	isLiveRegion	boolean
+E017	HelperText	campo	screenReaderText	string
+E017	HelperText	campo	variant	'default' | 'indeterminate' | 'warning' | 'success' | 'error'
+E017	Label	campo	addLabelControl	React.ReactNode
+E017	Label	campo	aria-label	string
+E017	Label	campo	categoryName	string
+E017	Label	campo	children	React.ReactNode
+E017	Label	campo	className	string
+E017	Label	campo	closeBtn	React.ReactNode
+E017	Label	campo	closeBtnAriaLabel	string
+E017	Label	campo	closeBtnProps	any
+E017	Label	campo	collapsedText	string
+E017	Label	campo	color	'blue' | 'teal' | 'green' | 'orange' | 'purple' | 'red' | 'orangered' | 'grey' | 'yellow' | LabelColor
+E017	Label	campo	componentRef	any
+E017	Label	campo	content	React.ReactNode
+E017	Label	campo	defaultIsOpen	boolean
+E017	Label	campo	editableProps	any
+E017	Label	campo	editableTextAreaProps	any
+E017	Label	campo	expandedText	string
+E017	Label	campo	hasEditableTextArea	boolean
+E017	Label	campo	href	string
+E017	Label	campo	icon	React.ReactNode
+E017	Label	campo	isClickable	boolean
+E017	Label	campo	isClosable	boolean
+E017	Label	campo	isCompact	boolean
+E017	Label	campo	isDisabled	boolean
+E017	Label	campo	isEditable	boolean
+E017	Label	campo	isOpen	boolean
+E017	Label	campo	isTooltipVisible	boolean
+E017	Label	campo	isVertical	boolean
+E017	Label	campo	numLabels	number
+E017	Label	campo	status	'success' | 'warning' | 'danger' | 'info' | 'custom'
+E017	Label	campo	textMaxWidth	string
+E017	Label	campo	toggleCollapse	—
+E017	Label	campo	tooltipPosition	TooltipPosition | 'auto' | 'top' | 'bottom' | 'left' | 'right' | 'top-start' | 'top-end' | 'bottom-start' | 'bottom-end' | 'left-start' | 'left-end' | 'right-start' | 'right-end'
+E017	Label	campo	variant	'outline' | 'filled' | 'overflow' | 'add'
+E017	Label	evento	onClick	—
+E017	Label	evento	onClose	—
+E017	Label	evento	onEditCancel	—
+E017	Label	evento	onEditComplete	—
+E017	Label	método	renderLabel	—
+E019	TextInput	campo	aria-label	string
+E019	TextInput	campo	ariaControls	string
+E019	TextInput	campo	className	string
+E019	TextInput	campo	customIcon	React.ReactNode
+E019	TextInput	campo	expandedProps	TextInputExpandedObj
+E019	TextInput	campo	innerRef	—
+E019	TextInput	campo	inputRef	—
+E019	TextInput	campo	isDisabled	boolean
+E019	TextInput	campo	isExpanded	boolean
+E019	TextInput	campo	isLeftTruncated	boolean
+E019	TextInput	campo	isRequired	boolean
+E019	TextInput	campo	isStartTruncated	boolean
+E019	TextInput	campo	observer	any
+E019	TextInput	campo	ouiaId	number | string
+E019	TextInput	campo	ouiaSafe	boolean
+E019	TextInput	campo	placeholder	string
+E019	TextInput	campo	readOnlyVariant	'plain' | 'default'
+E019	TextInput	campo	restoreText	—
+E019	TextInput	campo	type	'text' | 'date' | 'datetime-local' | 'email' | 'month' | 'number' | 'password' | 'search' | 'tel' | 'time' | 'url'
+E019	TextInput	campo	validated	'success' | 'warning' | 'error' | 'default'
+E019	TextInput	campo	value	string | number
+E019	TextInput	evento	onBlur	—
+E019	TextInput	evento	onChange	—
+E019	TextInput	evento	onFocus	—
+E020	TextArea	campo	aria-label	string
+E020	TextArea	campo	autoResize	boolean
+E020	TextArea	campo	className	string
+E020	TextArea	campo	innerRef	—
+E020	TextArea	campo	isDisabled	boolean
+E020	TextArea	campo	isRequired	boolean
+E020	TextArea	campo	readOnlyVariant	'default' | 'plain'
+E020	TextArea	campo	resizeOrientation	'horizontal' | 'vertical' | 'both' | 'none'
+E020	TextArea	campo	validated	'success' | 'warning' | 'error' | 'default'
+E020	TextArea	campo	value	string | number
+E020	TextArea	evento	onChange	—
+E021	SearchInput	campo	advancedSearchDelimiter	string
+E021	SearchInput	campo	appendTo	—
+E021	SearchInput	campo	areUtilitiesDisplayed	boolean
+E021	SearchInput	campo	aria-label	string
+E021	SearchInput	campo	attr	string
+E021	SearchInput	campo	attributes	—
+E021	SearchInput	campo	className	string
+E021	SearchInput	campo	display	React.ReactNode
+E021	SearchInput	campo	expandableInput	SearchInputExpandable
+E021	SearchInput	campo	formAdditionalItems	React.ReactNode
+E021	SearchInput	campo	getAttrValueMap	—
+E021	SearchInput	campo	hasAnimations	boolean
+E021	SearchInput	campo	hasWordsAttrLabel	React.ReactNode
+E021	SearchInput	campo	hint	string
+E021	SearchInput	campo	innerRef	—
+E021	SearchInput	campo	inputProps	any
+E021	SearchInput	campo	isAdvancedSearchOpen	boolean
+E021	SearchInput	campo	isDisabled	boolean
+E021	SearchInput	campo	isExpanded	boolean
+E021	SearchInput	campo	isNextNavigationButtonDisabled	boolean
+E021	SearchInput	campo	isPreviousNavigationButtonDisabled	boolean
+E021	SearchInput	campo	isSearchMenuOpen	boolean
+E021	SearchInput	campo	name	string
+E021	SearchInput	campo	nextNavigationButtonAriaLabel	string
+E021	SearchInput	campo	openMenuButtonAriaLabel	string
+E021	SearchInput	campo	parentInputRef	—
+E021	SearchInput	campo	parentRef	—
+E021	SearchInput	campo	placeholder	string
+E021	SearchInput	campo	previousNavigationButtonAriaLabel	string
+E021	SearchInput	campo	resetButtonLabel	string
+E021	SearchInput	campo	resultsCount	number | string
+E021	SearchInput	campo	resultsCountContext	string
+E021	SearchInput	campo	searchInputId	string
+E021	SearchInput	campo	submitSearchButtonLabel	string
+E021	SearchInput	campo	toggleAriaLabel	string
+E021	SearchInput	campo	value	string
+E021	SearchInput	campo	zIndex	number
+E021	SearchInput	evento	onChange	—
+E021	SearchInput	evento	onClear	—
+E021	SearchInput	evento	onNextClick	—
+E021	SearchInput	evento	onPreviousClick	—
+E021	SearchInput	evento	onSearch	—
+E021	SearchInput	evento	onToggleAdvancedMenu	—
+E021	SearchInput	evento	onToggleAdvancedSearch	—
+E021	SearchInput	evento	onToggleExpand	—
+E023	NumberInput	campo	className	string
+E023	NumberInput	campo	inputAriaLabel	string
+E023	NumberInput	campo	inputName	string
+E023	NumberInput	campo	inputProps	any
+E023	NumberInput	campo	isDisabled	boolean
+E023	NumberInput	campo	max	number
+E023	NumberInput	campo	min	number
+E023	NumberInput	campo	minusBtnAriaLabel	string
+E023	NumberInput	campo	minusBtnProps	ButtonProps
+E023	NumberInput	campo	plusBtnAriaLabel	string
+E023	NumberInput	campo	plusBtnProps	ButtonProps
+E023	NumberInput	campo	unit	React.ReactNode
+E023	NumberInput	campo	unitPosition	'before' | 'after'
+E023	NumberInput	campo	validated	'default' | 'error' | 'warning' | 'success' | ValidatedOptions
+E023	NumberInput	campo	value	—
+E023	NumberInput	campo	widthChars	number
+E023	NumberInput	evento	onBlur	—
+E023	NumberInput	evento	onChange	—
+E023	NumberInput	evento	onMinus	—
+E023	NumberInput	evento	onPlus	—
+E024	FormSelect	campo	aria-label	string
+E024	FormSelect	campo	children	React.ReactNode
+E024	FormSelect	campo	className	string
+E024	FormSelect	campo	isDisabled	boolean
+E024	FormSelect	campo	isPlaceholder	boolean
+E024	FormSelect	campo	isRequired	boolean
+E024	FormSelect	campo	label	string
+E024	FormSelect	campo	ouiaId	number | string
+E024	FormSelect	campo	ouiaSafe	boolean
+E024	FormSelect	campo	validated	'success' | 'warning' | 'error' | 'default'
+E024	FormSelect	campo	value	any
+E024	FormSelect	evento	onBlur	—
+E024	FormSelect	evento	onChange	—
+E024	FormSelect	evento	onFocus	—
+E024	Select	campo	children	React.ReactNode
+E024	Select	campo	className	string
+E024	Select	campo	description	React.ReactNode
+E024	Select	campo	focusTimeoutDelay	number
+E024	Select	campo	hasCheckbox	boolean
+E024	Select	campo	icon	React.ReactNode
+E024	Select	campo	innerRef	—
+E024	Select	campo	isAriaMultiselectable	boolean
+E024	Select	campo	isDisabled	boolean
+E024	Select	campo	isExternalLink	boolean
+E024	Select	campo	isFocused	boolean
+E024	Select	campo	isOpen	boolean
+E024	Select	campo	isPlain	boolean
+E024	Select	campo	isScrollable	boolean
+E024	Select	campo	isSelected	boolean
+E024	Select	campo	label	React.ReactNode
+E024	Select	campo	maxMenuHeight	string
+E024	Select	campo	menuHeight	string
+E024	Select	campo	popperProps	PopperOptions
+E024	Select	campo	role	string
+E024	Select	campo	selected	—
+E024	Select	campo	shouldFocusFirstItemOnOpen	boolean
+E024	Select	campo	shouldFocusToggleOnSelect	boolean
+E024	Select	campo	shouldPreventScrollOnItemFocus	boolean
+E024	Select	campo	toggle	—
+E024	Select	campo	toggleNode	React.ReactNode
+E024	Select	campo	toggleRef	—
+E024	Select	campo	value	any
+E024	Select	campo	variant	'default' | 'typeahead'
+E024	Select	campo	zIndex	number
+E024	Select	evento	onOpenChange	—
+E024	Select	evento	onOpenChangeKeys	—
+E024	Select	evento	onSelect	—
+E024	Select	evento	onToggleKeydown	—
+E026	Checkbox	campo	aria-describedby	string
+E026	Checkbox	campo	aria-label	string
+E026	Checkbox	campo	body	React.ReactNode
+E026	Checkbox	campo	checked	boolean
+E026	Checkbox	campo	className	string
+E026	Checkbox	campo	component	React.ElementType
+E026	Checkbox	campo	description	React.ReactNode
+E026	Checkbox	campo	id	string
+E026	Checkbox	campo	inputClassName	string
+E026	Checkbox	campo	isChecked	boolean | null
+E026	Checkbox	campo	isDisabled	boolean
+E026	Checkbox	campo	isLabelWrapped	boolean
+E026	Checkbox	campo	isRequired	boolean
+E026	Checkbox	campo	isValid	boolean
+E026	Checkbox	campo	label	React.ReactNode
+E026	Checkbox	campo	labelPosition	'start' | 'end'
+E026	Checkbox	campo	ouiaId	number | string
+E026	Checkbox	campo	ouiaSafe	boolean
+E026	Checkbox	evento	onChange	—
+E027	Radio	campo	aria-describedby	string
+E027	Radio	campo	aria-label	string
+E027	Radio	campo	body	React.ReactNode
+E027	Radio	campo	checked	boolean
+E027	Radio	campo	className	string
+E027	Radio	campo	component	React.ElementType
+E027	Radio	campo	description	React.ReactNode
+E027	Radio	campo	id	string
+E027	Radio	campo	inputClassName	string
+E027	Radio	campo	isChecked	boolean
+E027	Radio	campo	isDisabled	boolean
+E027	Radio	campo	isLabelWrapped	boolean
+E027	Radio	campo	isValid	boolean
+E027	Radio	campo	label	React.ReactNode
+E027	Radio	campo	labelPosition	'start' | 'end'
+E027	Radio	campo	name	string
+E027	Radio	campo	ouiaId	number | string
+E027	Radio	campo	ouiaSafe	boolean
+E027	Radio	evento	onChange	—
+E028	Switch	campo	aria-label	string
+E028	Switch	campo	aria-labelledby	string
+E028	Switch	campo	className	string
+E028	Switch	campo	defaultChecked	boolean
+E028	Switch	campo	hasCheckIcon	boolean
+E028	Switch	campo	id	string
+E028	Switch	campo	isChecked	boolean
+E028	Switch	campo	isDisabled	boolean
+E028	Switch	campo	isReversed	boolean
+E028	Switch	campo	label	React.ReactNode
+E028	Switch	campo	ouiaId	number | string
+E028	Switch	campo	ouiaSafe	boolean
+E028	Switch	evento	onChange	—
+E030	DatePicker	campo	appendTo	—
+E030	DatePicker	campo	aria-label	string
+E030	DatePicker	campo	buttonAriaLabel	string
+E030	DatePicker	campo	className	string
+E030	DatePicker	campo	dateFormat	—
+E030	DatePicker	campo	dateParse	—
+E030	DatePicker	campo	emptyDateText	string
+E030	DatePicker	campo	helperText	React.ReactNode
+E030	DatePicker	campo	inputProps	TextInputProps
+E030	DatePicker	campo	invalidFormatText	string
+E030	DatePicker	campo	isCalendarOpen	boolean
+E030	DatePicker	campo	isDisabled	boolean
+E030	DatePicker	campo	isRequired	boolean
+E030	DatePicker	campo	placeholder	string
+E030	DatePicker	campo	popoverProps	—
+E030	DatePicker	campo	requiredDateOptions	DatePickerRequiredObject
+E030	DatePicker	campo	setCalendarOpen	—
+E030	DatePicker	campo	toggleCalendar	—
+E030	DatePicker	campo	validators	—
+E030	DatePicker	campo	value	string
+E030	DatePicker	evento	onBlur	—
+E030	DatePicker	evento	onChange	—
+E032	AboutModal	campo	alt	string
+E032	AboutModal	campo	appendTo	—
+E032	AboutModal	campo	aria-label	string
+E032	AboutModal	campo	backgroundImageSrc	string
+E032	AboutModal	campo	brandImageAlt	string
+E032	AboutModal	campo	brandImageSrc	string
+E032	AboutModal	campo	children	React.ReactNode
+E032	AboutModal	campo	className	string
+E032	AboutModal	campo	closeButtonAriaLabel	string
+E032	AboutModal	campo	disableFocusTrap	boolean
+E032	AboutModal	campo	hasNoContentContainer	boolean
+E032	AboutModal	campo	id	string
+E032	AboutModal	campo	isOpen	boolean
+E032	AboutModal	campo	productName	string
+E032	AboutModal	campo	src	string
+E032	AboutModal	campo	trademark	string
+E032	AboutModal	evento	onClose	—
+E032	Modal	campo	appendTo	—
+E032	Modal	campo	aria-describedby	string
+E032	Modal	campo	aria-label	string
+E032	Modal	campo	aria-labelledby	string
+E032	Modal	campo	backdropClassName	string
+E032	Modal	campo	backdropId	string
+E032	Modal	campo	boxId	string
+E032	Modal	campo	children	React.ReactNode
+E032	Modal	campo	className	string
+E032	Modal	campo	description	React.ReactNode
+E032	Modal	campo	descriptorId	string
+E032	Modal	campo	disableFocusTrap	boolean
+E032	Modal	campo	elementToFocus	HTMLElement | SVGElement | string
+E032	Modal	campo	focusTrapId	string
+E032	Modal	campo	getElement	—
+E032	Modal	campo	hasAnimations	boolean
+E032	Modal	campo	help	React.ReactNode
+E032	Modal	campo	id	string
+E032	Modal	campo	isEmpty	—
+E032	Modal	campo	isOpen	boolean
+E032	Modal	campo	labelId	string
+E032	Modal	campo	maxWidth	number | string
+E032	Modal	campo	mounted	boolean
+E032	Modal	campo	ouiaId	number | string
+E032	Modal	campo	ouiaSafe	boolean
+E032	Modal	campo	position	'default' | 'top'
+E032	Modal	campo	positionOffset	string
+E032	Modal	campo	role	string
+E032	Modal	campo	title	React.ReactNode
+E032	Modal	campo	titleIconVariant	—
+E032	Modal	campo	titleScreenReaderText	string
+E032	Modal	campo	toggleSiblingsFromScreenReaders	—
+E032	Modal	campo	variant	'small' | 'medium' | 'large' | 'default'
+E032	Modal	campo	width	number | string
+E032	Modal	evento	onClose	—
+E032	Modal	evento	onEscapePress	—
+E033	ExpandableSection	campo	checkToggleVisibility	—
+E033	ExpandableSection	campo	children	React.ReactNode
+E033	ExpandableSection	campo	className	string
+E033	ExpandableSection	campo	contentId	string
+E033	ExpandableSection	campo	direction	'up' | 'down'
+E033	ExpandableSection	campo	displaySize	'default' | 'lg'
+E033	ExpandableSection	campo	expandableContentRef	—
+E033	ExpandableSection	campo	hasToggle	boolean
+E033	ExpandableSection	campo	hasToggleIcon	boolean
+E033	ExpandableSection	campo	hasTruncatedContent	boolean
+E033	ExpandableSection	campo	isDetached	boolean
+E033	ExpandableSection	campo	isExpanded	boolean
+E033	ExpandableSection	campo	isIndented	boolean
+E033	ExpandableSection	campo	isWidthLimited	boolean
+E033	ExpandableSection	campo	observer	any
+E033	ExpandableSection	campo	ouiaId	number | string
+E033	ExpandableSection	campo	ouiaSafe	boolean
+E033	ExpandableSection	campo	previousWidth	number
+E033	ExpandableSection	campo	resize	—
+E033	ExpandableSection	campo	toggleAriaLabel	string
+E033	ExpandableSection	campo	toggleAriaLabelledBy	string
+E033	ExpandableSection	campo	toggleContent	—
+E033	ExpandableSection	campo	toggleIcon	React.ReactNode
+E033	ExpandableSection	campo	toggleId	string
+E033	ExpandableSection	campo	toggleText	string
+E033	ExpandableSection	campo	toggleTextCollapsed	string
+E033	ExpandableSection	campo	toggleTextExpanded	string
+E033	ExpandableSection	campo	toggleWrapper	'div' | 'h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6'
+E033	ExpandableSection	campo	truncateMaxLines	number
+E033	ExpandableSection	campo	variant	'default' | 'truncate'
+E033	ExpandableSection	evento	onToggle	—
+E034	Tooltip	campo	animationDuration	number
+E034	Tooltip	campo	appendTo	—
+E034	Tooltip	campo	aria	'describedby' | 'labelledby' | 'none'
+E034	Tooltip	campo	aria-live	'off' | 'polite'
+E034	Tooltip	campo	children	React.ReactNode
+E034	Tooltip	campo	className	string
+E034	Tooltip	campo	content	React.ReactNode
+E034	Tooltip	campo	distance	number
+E034	Tooltip	campo	enableFlip	boolean
+E034	Tooltip	campo	entryDelay	number
+E034	Tooltip	campo	exitDelay	number
+E034	Tooltip	campo	flipBehavior	—
+E034	Tooltip	campo	id	string
+E034	Tooltip	campo	isContentLeftAligned	boolean
+E034	Tooltip	campo	isLeftAligned	boolean
+E034	Tooltip	campo	isVisible	boolean
+E034	Tooltip	campo	maxWidth	string
+E034	Tooltip	campo	minWidth	string | 'trigger'
+E034	Tooltip	campo	position	TooltipPosition | 'auto' | 'top' | 'bottom' | 'left' | 'right' | 'top-start' | 'top-end' | 'bottom-start' | 'bottom-end' | 'left-start' | 'left-end' | 'right-start' | 'right-end'
+E034	Tooltip	campo	trigger	string
+E034	Tooltip	campo	triggerRef	—
+E034	Tooltip	campo	zIndex	number
+E034	Tooltip	evento	onTooltipHidden	—
+E035	Alert	campo	actionClose	React.ReactNode
+E035	Alert	campo	actionLinks	React.ReactNode
+E035	Alert	campo	appendTo	—
+E035	Alert	campo	aria-label	string
+E035	Alert	campo	children	React.ReactNode
+E035	Alert	campo	className	string
+E035	Alert	campo	component	—
+E035	Alert	campo	custom	—
+E035	Alert	campo	customIcon	React.ReactNode
+E035	Alert	campo	danger	—
+E035	Alert	campo	hasAnimations	boolean
+E035	Alert	campo	id	string
+E035	Alert	campo	info	—
+E035	Alert	campo	isExpandable	boolean
+E035	Alert	campo	isExpanded	boolean
+E035	Alert	campo	isInline	boolean
+E035	Alert	campo	isLiveRegion	boolean
+E035	Alert	campo	isPlain	boolean
+E035	Alert	campo	isToast	boolean
+E035	Alert	campo	ouiaId	number | string
+E035	Alert	campo	ouiaSafe	boolean
+E035	Alert	campo	overflowMessage	string
+E035	Alert	campo	success	—
+E035	Alert	campo	timeout	number | boolean
+E035	Alert	campo	timeoutAnimation	number
+E035	Alert	campo	title	React.ReactNode
+E035	Alert	campo	toggleAriaLabel	string
+E035	Alert	campo	tooltipPosition	TooltipPosition | 'auto' | 'top' | 'bottom' | 'left' | 'right' | 'top-start' | 'top-end' | 'bottom-start' | 'bottom-end' | 'left-start' | 'left-end' | 'right-start' | 'right-end'
+E035	Alert	campo	truncateTitle	number
+E035	Alert	campo	updateTransitionEnd	—
+E035	Alert	campo	variant	'success' | 'danger' | 'warning' | 'info' | 'custom'
+E035	Alert	campo	variantLabel	string
+E035	Alert	campo	warning	—
+E035	Alert	evento	onClose	—
+E035	Alert	evento	onOverflowClick	—
+E035	Alert	evento	onTimeout	—
+E035	Alert	evento	onToggleExpand	—
+E035	Hint	campo	actions	React.ReactNode
+E035	Hint	campo	children	React.ReactNode
+E035	Hint	campo	className	string
+E035	Hint	campo	hasNoActionsOffset	boolean
+E037	Badge	campo	children	React.ReactNode
+E037	Badge	campo	className	string
+E037	Badge	campo	isDisabled	boolean
+E037	Badge	campo	isRead	boolean
+E037	Badge	campo	screenReaderText	string
+E037	NotificationBadge	campo	aria-label	string
+E037	NotificationBadge	campo	attentionIcon	React.ReactNode
+E037	NotificationBadge	campo	children	React.ReactNode
+E037	NotificationBadge	campo	className	string
+E037	NotificationBadge	campo	count	number
+E037	NotificationBadge	campo	icon	React.ReactNode
+E037	NotificationBadge	campo	isExpanded	boolean
+E037	NotificationBadge	campo	shouldNotify	boolean
+E037	NotificationBadge	campo	variant	NotificationBadgeVariant | 'read' | 'unread' | 'attention' | 'plain'
+E037	NotificationBadge	evento	onAnimationEnd	—
+E038	Spinner	campo	aria-label	string
+E038	Spinner	campo	aria-labelledBy	string
+E038	Spinner	campo	aria-labelledby	string
+E038	Spinner	campo	aria-valuetext	string
+E038	Spinner	campo	className	string
+E038	Spinner	campo	diameter	string
+E038	Spinner	campo	isInline	boolean
+E038	Spinner	campo	size	'sm' | 'md' | 'lg' | 'xl'
+E039	Progress	campo	aria-describedby	string
+E039	Progress	campo	aria-label	string
+E039	Progress	campo	aria-labelledby	string
+E039	Progress	campo	aria-valuemax	number
+E039	Progress	campo	aria-valuemin	number
+E039	Progress	campo	aria-valuenow	number
+E039	Progress	campo	aria-valuetext	string
+E039	Progress	campo	children	React.ReactNode
+E039	Progress	campo	className	string
+E039	Progress	campo	helperText	React.ReactNode
+E039	Progress	campo	hideStatusIcon	boolean
+E039	Progress	campo	id	string
+E039	Progress	campo	isTitleTruncated	boolean
+E039	Progress	campo	label	React.ReactNode
+E039	Progress	campo	max	number
+E039	Progress	campo	measureLocation	'outside' | 'inside' | 'top' | 'none'
+E039	Progress	campo	min	number
+E039	Progress	campo	ouiaId	number | string
+E039	Progress	campo	ouiaSafe	boolean
+E039	Progress	campo	parentId	string
+E039	Progress	campo	progressBarAriaProps	AriaProps
+E039	Progress	campo	size	'sm' | 'md' | 'lg'
+E039	Progress	campo	title	React.ReactNode
+E039	Progress	campo	tooltipPosition	TooltipPosition | 'auto' | 'top' | 'bottom' | 'left' | 'right' | 'top-start' | 'top-end' | 'bottom-start' | 'bottom-end' | 'left-start' | 'left-end' | 'right-start' | 'right-end'
+E039	Progress	campo	value	number
+E039	Progress	campo	valueText	string
+E039	Progress	campo	variant	'danger' | 'success' | 'warning'
+E040	Skeleton	campo	className	string
+E040	Skeleton	campo	fontSize	'sm' | 'md' | 'lg' | 'xl' | '2xl' | '3xl' | '4xl'
+E040	Skeleton	campo	height	string
+E040	Skeleton	campo	screenreaderText	string
+E040	Skeleton	campo	shape	'circle' | 'square'
+E040	Skeleton	campo	width	string
+E041	EmptyState	campo	children	React.ReactNode
+E041	EmptyState	campo	className	string
+E041	EmptyState	campo	headerClassName	string
+E041	EmptyState	campo	headingLevel	'h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6'
+E041	EmptyState	campo	icon	—
+E041	EmptyState	campo	isFullHeight	boolean
+E041	EmptyState	campo	status	'danger' | 'warning' | 'success' | 'info' | 'custom'
+E041	EmptyState	campo	titleClassName	string
+E041	EmptyState	campo	titleText	React.ReactNode
+E041	EmptyState	campo	variant	'xs' | 'sm' | 'lg' | 'xl' | 'full'
+E042	SkipToContent	campo	children	React.ReactNode
+E042	SkipToContent	campo	className	string
+E042	SkipToContent	campo	href	string

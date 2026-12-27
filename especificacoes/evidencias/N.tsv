@@ -1,0 +1,3425 @@
+ID	entrada	grupo	identificador	tipo ou padrão observado
+A001	ActionBar	campo	aria-label	string
+A001	ActionBar	campo	children	React.ReactNode
+A001	ActionBar	campo	classNames	—
+A001	ActionBar	campo	closeOnEscape	boolean
+A001	ActionBar	campo	compound	true
+A001	ActionBar	campo	keepMounted	boolean
+A001	ActionBar	campo	opened	boolean
+A001	ActionBar	campo	radius	MantineRadius
+A001	ActionBar	campo	ref	HTMLButtonElement
+A001	ActionBar	campo	shadow	MantineShadow
+A001	ActionBar	campo	staticComponents	—
+A001	ActionBar	campo	styles	—
+A001	ActionBar	campo	transitionProps	TransitionOverride
+A001	ActionBar	evento	onClick	—
+A001	ActionBar	evento	onClose	—
+A005	Menubar	campo	children	React.ReactNode
+A005	Menubar	campo	data-disabled	boolean
+A005	Menubar	campo	defaultOpenIndex	number | null
+A005	Menubar	campo	loop	boolean
+A005	Menubar	campo	openIndex	number | null
+A005	Menubar	campo	position	FloatingPosition
+A005	Menubar	campo	ref	HTMLDivElement
+A005	Menubar	campo	refProp	string
+A005	Menubar	campo	staticComponents	—
+A005	Menubar	campo	style	MantineStyleProp
+A005	Menubar	campo	trigger	'click' | 'hover'
+A005	Menubar	evento	onOpenChange	—
+A009	OverflowList	campo	bottom	number
+A009	OverflowList	campo	children	—
+A009	OverflowList	campo	collapseFrom	'start' | 'end'
+A009	OverflowList	campo	data	—
+A009	OverflowList	campo	displayName	string
+A009	OverflowList	campo	elements	—
+A009	OverflowList	campo	gap	MantineSpacing
+A009	OverflowList	campo	getItemKey	—
+A009	OverflowList	campo	itemsSizesMap	—
+A009	OverflowList	campo	maxRows	number
+A009	OverflowList	campo	maxVisibleItems	number
+A009	OverflowList	campo	ref	HTMLDivElement
+A009	OverflowList	campo	renderItem	—
+A009	OverflowList	campo	renderOverflow	—
+A009	OverflowList	campo	root	'--ol-gap'
+A009	OverflowList	campo	rowPositions	—
+A009	OverflowList	campo	signature	—
+A009	OverflowList	campo	top	number
+A009	OverflowList	campo	vars	OverflowListCssVariables
+A009	OverflowList	campo	varsResolver	—
+A010	HoverCard	campo	assignTarget	—
+A010	HoverCard	campo	children	React.ReactNode
+A010	HoverCard	campo	clickOutsideEvents	—
+A010	HoverCard	campo	closeDelay	number
+A010	HoverCard	campo	closeDropdown	—
+A010	HoverCard	campo	closeOnClickOutside	boolean
+A010	HoverCard	campo	closeOnEscape	boolean
+A010	HoverCard	campo	defaultOpened	boolean
+A010	HoverCard	campo	dropdownId	string
+A010	HoverCard	campo	eventPropsWrapperName	string
+A010	HoverCard	campo	events	HoverCardEvents
+A010	HoverCard	campo	floating	—
+A010	HoverCard	campo	focus	boolean
+A010	HoverCard	campo	getFloatingProps	—
+A010	HoverCard	campo	getReferenceProps	—
+A010	HoverCard	campo	hover	boolean
+A010	HoverCard	campo	id	string
+A010	HoverCard	campo	initiallyOpened	boolean
+A010	HoverCard	campo	interactive	boolean
+A010	HoverCard	campo	openDelay	number
+A010	HoverCard	campo	openDropdown	—
+A010	HoverCard	campo	opened	boolean | undefined
+A010	HoverCard	campo	reference	—
+A010	HoverCard	campo	returnFocus	boolean
+A010	HoverCard	campo	role	'dialog' | 'tooltip'
+A010	HoverCard	campo	touch	boolean
+A010	HoverCard	campo	vars	PopoverCssVariables
+A010	HoverCard	evento	onClose	—
+A010	HoverCard	evento	onDismiss	—
+A010	HoverCard	evento	onOpen	—
+A011	Tour	campo	active	boolean | undefined
+A011	Tour	campo	ariaLabel	string
+A011	Tour	campo	autoFocus	boolean
+A011	Tour	campo	back	string
+A011	Tour	campo	beacon	string
+A011	Tour	campo	beaconOpenStep	number | null
+A011	Tour	campo	children	React.ReactNode
+A011	Tour	campo	className	string
+A011	Tour	campo	clearExitedTarget	—
+A011	Tour	campo	close	string
+A011	Tour	campo	closeOnEscape	boolean | undefined
+A011	Tour	campo	closeOnOverlayClick	boolean
+A011	Tour	campo	color	MantineColor
+A011	Tour	campo	compound	true
+A011	Tour	campo	constrainedWidth	number
+A011	Tour	campo	currentStep	number
+A011	Tour	campo	defaultStep	number | undefined
+A011	Tour	campo	displayStep	TourStepProps | null
+A011	Tour	campo	displayStepIndex	number
+A011	Tour	campo	floatingRefs	—
+A011	Tour	campo	floatingStyles	React.CSSProperties
+A011	Tour	campo	height	number
+A011	Tour	campo	isCentered	boolean
+A011	Tour	campo	labels	—
+A011	Tour	campo	left	number
+A011	Tour	campo	maxWidth	number
+A011	Tour	campo	mode	'guided' | 'beacon'
+A011	Tour	campo	mounted	boolean
+A011	Tour	campo	next	string
+A011	Tour	campo	openBeaconStep	—
+A011	Tour	campo	opened	boolean
+A011	Tour	campo	overlayColor	string
+A011	Tour	campo	portalProps	—
+A011	Tour	campo	position	FloatingPosition | 'center'
+A011	Tour	campo	pulseStyles	—
+A011	Tour	campo	rect	TargetRect | null
+A011	Tour	campo	ref	HTMLHeadingElement
+A011	Tour	campo	root	'--tour-z-index' | '--tour-overlay-color' | '--tour-tooltip-radius' | '--tour-tooltip-shadow' | '--tour-beacon-size' | '--tour-beacon-color' | '--tour-color'
+A011	Tour	campo	scrollToHandler	—
+A011	Tour	campo	setStep	—
+A011	Tour	campo	showTooltip	boolean
+A011	Tour	campo	skip	string
+A011	Tour	campo	spotlightPadding	number
+A011	Tour	campo	spotlightRadius	number
+A011	Tour	campo	staticComponents	—
+A011	Tour	campo	step	number | undefined
+A011	Tour	campo	stepComponent	—
+A011	Tour	campo	stepCounter	—
+A011	Tour	campo	stepMoving	boolean
+A011	Tour	campo	stepTransitionDuration	number
+A011	Tour	campo	steps	—
+A011	Tour	campo	stepsCount	number
+A011	Tour	campo	style	React.CSSProperties
+A011	Tour	campo	target	TourTarget
+A011	Tour	campo	targetElement	HTMLElement | null
+A011	Tour	campo	targetRect	TargetRect | null
+A011	Tour	campo	targetRef	—
+A011	Tour	campo	title	React.ReactNode
+A011	Tour	campo	tooltipShadow	string
+A011	Tour	campo	top	number
+A011	Tour	campo	transitionProps	TransitionOverride
+A011	Tour	campo	updateRect	—
+A011	Tour	campo	vars	TourCssVariables
+A011	Tour	campo	width	number
+A011	Tour	campo	withBeacon	boolean
+A011	Tour	campo	withCloseButton	boolean
+A011	Tour	campo	withInitialFocus	boolean
+A011	Tour	campo	withInteraction	boolean
+A011	Tour	campo	withKeyboardNavigation	boolean | undefined
+A011	Tour	campo	withOverlay	boolean
+A011	Tour	campo	withOverlayInteraction	boolean
+A011	Tour	campo	withScrollIntoView	boolean
+A011	Tour	campo	withinPortal	boolean
+A011	Tour	campo	zIndex	string | number
+A011	Tour	evento	onClick	—
+A011	Tour	evento	onClose	—
+A011	Tour	evento	onInitialFocus	—
+A011	Tour	evento	onStepChange	—
+A011	Tour	evento	onStepClose	—
+A011	Tour	evento	onStepOpen	—
+A014	FloatingWindow	campo	dimensions	FloatingWindowDimensions
+A014	FloatingWindow	campo	height	number
+A014	FloatingWindow	campo	initialHeight	number
+A014	FloatingWindow	campo	initialWidth	number
+A014	FloatingWindow	campo	maxHeight	number
+A014	FloatingWindow	campo	maxWidth	number
+A014	FloatingWindow	campo	minHeight	number
+A014	FloatingWindow	campo	minWidth	number
+A014	FloatingWindow	campo	portalProps	—
+A014	FloatingWindow	campo	ref	HTMLDivElement
+A014	FloatingWindow	campo	setPositionRef	—
+A014	FloatingWindow	campo	staticComponents	—
+A014	FloatingWindow	campo	width	number
+A014	FloatingWindow	campo	withinPortal	boolean
+A014	FloatingWindow	campo	zIndex	—
+A014	FloatingWindow	evento	onResizeEnd	—
+A014	FloatingWindow	evento	onResizeStart	—
+A014	FloatingWindow	evento	onSizeChange	—
+A015	Splitter	campo	children	React.ReactNode
+A015	Splitter	campo	collapseThreshold	SplitterPaneSize
+A015	Splitter	campo	collapsible	boolean
+A015	Splitter	campo	compound	true
+A015	Splitter	campo	defaultSize	SplitterPaneSize
+A015	Splitter	campo	disabled	boolean
+A015	Splitter	campo	getHandleProps	—
+A015	Splitter	campo	lineSize	number | string
+A015	Splitter	campo	max	SplitterPaneSize
+A015	Splitter	campo	min	SplitterPaneSize
+A015	Splitter	campo	orientation	'horizontal' | 'vertical'
+A015	Splitter	campo	redistribute	'nearest' | 'equal' | UseSplitterRedistributeFn
+A015	Splitter	campo	ref	HTMLDivElement
+A015	Splitter	campo	resetOnDoubleClick	boolean
+A015	Splitter	campo	root	'--splitter-line-size' | '--splitter-handle-color'
+A015	Splitter	campo	shiftStep	SplitterStep
+A015	Splitter	campo	sizes	—
+A015	Splitter	campo	splitterRef	—
+A015	Splitter	campo	staticComponents	—
+A015	Splitter	campo	step	SplitterStep
+A015	Splitter	campo	vars	SplitterCssVariables
+A015	Splitter	campo	withHandle	boolean
+A015	Splitter	evento	onCollapseChange	—
+A015	Splitter	evento	onResizeEnd	—
+A015	Splitter	evento	onResizeStart	—
+A015	Splitter	evento	onSizeChange	—
+A016	Cascader	campo	activePath	—
+A016	Cascader	campo	allowDeselect	boolean | undefined
+A016	Cascader	campo	arm	—
+A016	Cascader	campo	changeOnSelect	boolean | undefined
+A016	Cascader	campo	checkIconPosition	'left' | 'right' | undefined
+A016	Cascader	campo	chevronColor	MantineColor
+A016	Cascader	campo	children	—
+A016	Cascader	campo	clearButtonProps	InputClearButtonProps
+A016	Cascader	campo	clearPending	—
+A016	Cascader	campo	clearSectionMode	ClearSectionMode
+A016	Cascader	campo	clearable	boolean
+A016	Cascader	campo	clientX	number
+A016	Cascader	campo	clientY	number
+A016	Cascader	campo	closeOnSelect	boolean
+A016	Cascader	campo	columnWidth	number | string | undefined
+A016	Cascader	campo	comboboxProps	—
+A016	Cascader	campo	data	—
+A016	Cascader	campo	defaultDropdownOpened	boolean
+A016	Cascader	campo	defaultSearchValue	string
+A016	Cascader	campo	defaultValue	—
+A016	Cascader	campo	disabled	boolean
+A016	Cascader	campo	disarm	—
+A016	Cascader	campo	dropdownOpened	boolean
+A016	Cascader	campo	enabled	boolean
+A016	Cascader	campo	expandKey	string
+A016	Cascader	campo	expandTrigger	'click' | 'hover' | undefined
+A016	Cascader	campo	filter	—
+A016	Cascader	campo	floating	HTMLElement
+A016	Cascader	campo	formatValue	CascaderFormatValue
+A016	Cascader	campo	getStyles	CascaderColumnsGetStyles
+A016	Cascader	campo	hiddenInputProps	—
+A016	Cascader	campo	isBlocked	—
+A016	Cascader	campo	keyboardNav	boolean
+A016	Cascader	campo	label	React.ReactNode
+A016	Cascader	campo	leaf	boolean
+A016	Cascader	campo	level	number
+A016	Cascader	campo	listId	string | undefined
+A016	Cascader	campo	maxDisplayedLevels	number | undefined
+A016	Cascader	campo	maxDropdownHeight	number | string | undefined
+A016	Cascader	campo	nextLevelsControlLabel	string | undefined
+A016	Cascader	campo	nothingFoundMessage	React.ReactNode
+A016	Cascader	campo	openOnFocus	boolean
+A016	Cascader	campo	options	—
+A016	Cascader	campo	path	—
+A016	Cascader	campo	pathOptions	—
+A016	Cascader	campo	previousLevelsControlLabel	string | undefined
+A016	Cascader	campo	ref	HTMLInputElement
+A016	Cascader	campo	reference	HTMLElement
+A016	Cascader	campo	renderOption	—
+A016	Cascader	campo	renderSearchOption	—
+A016	Cascader	campo	resetActivePath	—
+A016	Cascader	campo	safeAreaPolygon	boolean | CascaderSafeAreaPolygonOptions | undefined
+A016	Cascader	campo	scrollAreaProps	ScrollAreaProps | undefined
+A016	Cascader	campo	searchValue	string
+A016	Cascader	campo	searchable	boolean
+A016	Cascader	campo	selectPath	—
+A016	Cascader	campo	separator	React.ReactNode
+A016	Cascader	campo	setActivePath	—
+A016	Cascader	campo	setKeyboardNav	—
+A016	Cascader	campo	setPending	—
+A016	Cascader	campo	setValue	—
+A016	Cascader	campo	unstyled	boolean | undefined
+A016	Cascader	campo	value	string
+A016	Cascader	campo	variant	InputVariant
+A016	Cascader	campo	withCheckIcon	boolean | undefined
+A016	Cascader	campo	withColumns	boolean
+A016	Cascader	evento	onChange	—
+A016	Cascader	evento	onClear	—
+A016	Cascader	evento	onColumnsMouseLeave	—
+A016	Cascader	evento	onDropdownClose	—
+A016	Cascader	evento	onDropdownOpen	—
+A016	Cascader	evento	onFlush	—
+A016	Cascader	evento	onLeafSelect	—
+A016	Cascader	evento	onOptionClick	—
+A016	Cascader	evento	onOptionMouseEnter	—
+A016	Cascader	evento	onPointerActivity	—
+A016	Cascader	evento	onSearchChange	—
+A017	TreeSelect	campo	allowDeselect	boolean
+A017	TreeSelect	campo	checkStrictly	boolean
+A017	TreeSelect	campo	checked	boolean
+A017	TreeSelect	campo	checkedStrategy	CheckedStrategy
+A017	TreeSelect	campo	chevronAriaLabels	TreeSelectChevronAriaLabels
+A017	TreeSelect	campo	chevronColor	MantineColor
+A017	TreeSelect	campo	clearButtonProps	InputClearButtonProps
+A017	TreeSelect	campo	clearSearchOnChange	boolean
+A017	TreeSelect	campo	clearSectionMode	ClearSectionMode
+A017	TreeSelect	campo	clearable	boolean
+A017	TreeSelect	campo	collapse	string
+A017	TreeSelect	campo	comboboxProps	—
+A017	TreeSelect	campo	data	—
+A017	TreeSelect	campo	defaultDropdownOpened	boolean
+A017	TreeSelect	campo	defaultExpandAll	boolean
+A017	TreeSelect	campo	defaultExpandedValues	—
+A017	TreeSelect	campo	defaultSearchValue	string
+A017	TreeSelect	campo	defaultValue	—
+A017	TreeSelect	campo	disabled	boolean
+A017	TreeSelect	campo	displayName	string
+A017	TreeSelect	campo	dropdownOpened	boolean
+A017	TreeSelect	campo	expand	string
+A017	TreeSelect	campo	expandOnClick	boolean
+A017	TreeSelect	campo	expanded	boolean
+A017	TreeSelect	campo	expandedValues	—
+A017	TreeSelect	campo	filter	—
+A017	TreeSelect	campo	hasChildren	boolean
+A017	TreeSelect	campo	hiddenInputProps	—
+A017	TreeSelect	campo	hiddenInputValuesDivider	string
+A017	TreeSelect	campo	indeterminate	boolean
+A017	TreeSelect	campo	isLastChild	boolean
+A017	TreeSelect	campo	level	number
+A017	TreeSelect	campo	lineGuides	—
+A017	TreeSelect	campo	maxDisplayedValues	number
+A017	TreeSelect	campo	maxDisplayedValuesContent	—
+A017	TreeSelect	campo	maxDropdownHeight	number | string
+A017	TreeSelect	campo	maxValues	number
+A017	TreeSelect	campo	mode	Mode
+A017	TreeSelect	campo	node	TreeNodeData
+A017	TreeSelect	campo	nothingFoundMessage	React.ReactNode
+A017	TreeSelect	campo	openOnFocus	boolean
+A017	TreeSelect	campo	parent	string | null
+A017	TreeSelect	campo	readOnly	boolean
+A017	TreeSelect	campo	ref	HTMLInputElement
+A017	TreeSelect	campo	renderNode	—
+A017	TreeSelect	campo	renderPill	—
+A017	TreeSelect	campo	scrollAreaProps	ScrollAreaProps
+A017	TreeSelect	campo	searchValue	string
+A017	TreeSelect	campo	searchable	boolean
+A017	TreeSelect	campo	selected	boolean
+A017	TreeSelect	campo	showCheckbox	boolean
+A017	TreeSelect	campo	signature	—
+A017	TreeSelect	campo	value	string
+A017	TreeSelect	campo	variant	InputVariant
+A017	TreeSelect	campo	withLines	boolean
+A017	TreeSelect	evento	onChange	—
+A017	TreeSelect	evento	onClear	—
+A017	TreeSelect	evento	onDropdownClose	—
+A017	TreeSelect	evento	onDropdownOpen	—
+A017	TreeSelect	evento	onExpandedChange	—
+A017	TreeSelect	evento	onRemove	—
+A017	TreeSelect	evento	onSearchChange	—
+A017	TreeSelect	evento	onToggleExpand	—
+A019	Mentions	campo	a11ySuggestionsListLabel	string
+A019	Mentions	campo	activeDescendant	string | undefined
+A019	Mentions	campo	allowSpaceInQuery	boolean
+A019	Mentions	campo	anchorMode	'caret' | 'left'
+A019	Mentions	campo	appendSpace	boolean
+A019	Mentions	campo	appendSpaceOnAdd	boolean
+A019	Mentions	campo	applyEdit	—
+A019	Mentions	campo	caret	number
+A019	Mentions	campo	caretPlainTextIndex	number
+A019	Mentions	campo	caretStyle	—
+A019	Mentions	campo	children	React.ReactNode
+A019	Mentions	campo	className	string
+A019	Mentions	campo	combobox	ComboboxStore
+A019	Mentions	campo	comboboxProps	ComboboxProps
+A019	Mentions	campo	commitEdit	—
+A019	Mentions	campo	completion	string
+A019	Mentions	campo	compositionHandlers	—
+A019	Mentions	campo	config	MentionConfig
+A019	Mentions	campo	configs	—
+A019	Mentions	campo	controlProps	—
+A019	Mentions	campo	controlRef	—
+A019	Mentions	campo	data	—
+A019	Mentions	campo	debounceMs	number
+A019	Mentions	campo	defaultValue	string | undefined
+A019	Mentions	campo	display	string | null
+A019	Mentions	campo	displayTransform	MentionDisplayTransform
+A019	Mentions	campo	dropdownOpened	boolean
+A019	Mentions	campo	enabled	boolean
+A019	Mentions	campo	end	number
+A019	Mentions	campo	endPos	number
+A019	Mentions	campo	error	unknown
+A019	Mentions	campo	errorMessage	React.ReactNode
+A019	Mentions	campo	filter	false | MentionsFilter | undefined
+A019	Mentions	campo	findAll	—
+A019	Mentions	campo	generation	number
+A019	Mentions	campo	getStyles	—
+A019	Mentions	campo	hasOptions	boolean
+A019	Mentions	campo	height	number
+A019	Mentions	campo	highlight	'--mentions-highlight-color' | '--mentions-highlight-bg'
+A019	Mentions	campo	highlighted	boolean
+A019	Mentions	campo	id	string | number
+A019	Mentions	campo	idValue	string
+A019	Mentions	campo	ignoreAccents	boolean | undefined
+A019	Mentions	campo	index	number
+A019	Mentions	campo	inlineCompletion	string
+A019	Mentions	campo	inlineItem	—
+A019	Mentions	campo	insert	—
+A019	Mentions	campo	interactive	boolean
+A019	Mentions	campo	isCaretRestorePending	—
+A019	Mentions	campo	item	MentionItem
+A019	Mentions	campo	items	—
+A019	Mentions	campo	key	string
+A019	Mentions	campo	label	string | undefined
+A019	Mentions	campo	left	number
+A019	Mentions	campo	listId	string | null
+A019	Mentions	campo	loading	boolean
+A019	Mentions	campo	loadingMessage	React.ReactNode
+A019	Mentions	campo	markup	string | MentionSerializer
+A019	Mentions	campo	markupEnd	number
+A019	Mentions	campo	markupStart	number
+A019	Mentions	campo	maxDropdownHeight	number | string
+A019	Mentions	campo	maxHeight	number | string | undefined
+A019	Mentions	campo	maxRows	number
+A019	Mentions	campo	maxSuggestions	number
+A019	Mentions	campo	mentionId	string
+A019	Mentions	campo	mentions	—
+A019	Mentions	campo	minRows	number
+A019	Mentions	campo	mode	'interactive' | 'static'
+A019	Mentions	campo	nativeEvent	Event
+A019	Mentions	campo	nothingFoundMessage	React.ReactNode
+A019	Mentions	campo	optionIdPrefix	string
+A019	Mentions	campo	optionsKey	string
+A019	Mentions	campo	overlayRefs	—
+A019	Mentions	campo	plainEnd	number
+A019	Mentions	campo	plainStart	number
+A019	Mentions	campo	plainText	string
+A019	Mentions	campo	plainTextIndex	number
+A019	Mentions	campo	plainTextValue	string
+A019	Mentions	campo	popupVisible	boolean
+A019	Mentions	campo	prefix	string
+A019	Mentions	campo	previousValue	string
+A019	Mentions	campo	push	—
+A019	Mentions	campo	query	ActiveMentionQuery | null
+A019	Mentions	campo	queryEnd	number
+A019	Mentions	campo	queryStart	number
+A019	Mentions	campo	queryState	MentionsQueryState
+A019	Mentions	campo	readLiveSelection	—
+A019	Mentions	campo	reason	MentionsChangeReason
+A019	Mentions	campo	redo	—
+A019	Mentions	campo	ref	HTMLTextAreaElement | HTMLInputElement
+A019	Mentions	campo	regex	RegExp
+A019	Mentions	campo	removedMention	boolean
+A019	Mentions	campo	renderEmpty	—
+A019	Mentions	campo	renderError	—
+A019	Mentions	campo	renderMention	—
+A019	Mentions	campo	renderSuggestion	—
+A019	Mentions	campo	rendered	string
+A019	Mentions	campo	segments	—
+A019	Mentions	campo	selectNext	—
+A019	Mentions	campo	selectPrevious	—
+A019	Mentions	campo	selectedOptionId	string | null
+A019	Mentions	campo	selection	MentionsSelectionRange
+A019	Mentions	campo	selectionEndAfter	number
+A019	Mentions	campo	selectionEndBefore	number
+A019	Mentions	campo	selectionRef	—
+A019	Mentions	campo	selectionStartBefore	number
+A019	Mentions	campo	selectionState	MentionSelectionState | null
+A019	Mentions	campo	serializer	MentionSerializer
+A019	Mentions	campo	setCaret	—
+A019	Mentions	campo	shouldOpen	boolean
+A019	Mentions	campo	signal	AbortSignal
+A019	Mentions	campo	singleLine	boolean
+A019	Mentions	campo	source	ResolvedMentionSource | null
+A019	Mentions	campo	sourceIndex	number
+A019	Mentions	campo	spans	—
+A019	Mentions	campo	start	number
+A019	Mentions	campo	startPos	number
+A019	Mentions	campo	staticComponents	—
+A019	Mentions	campo	style	React.CSSProperties
+A019	Mentions	campo	suggestionsDisplay	'overlay' | 'inline'
+A019	Mentions	campo	suggestionsPlacement	'auto' | 'above' | 'below'
+A019	Mentions	campo	syncExternal	—
+A019	Mentions	campo	syncSelection	—
+A019	Mentions	campo	text	string
+A019	Mentions	campo	top	number
+A019	Mentions	campo	trailingNewline	boolean
+A019	Mentions	campo	trigger	string | RegExp
+A019	Mentions	campo	type	MentionsChangeReasonType
+A019	Mentions	campo	undo	—
+A019	Mentions	campo	unstyled	boolean | undefined
+A019	Mentions	campo	value	string | undefined
+A019	Mentions	campo	vars	MentionsCssVariables
+A019	Mentions	campo	walk	MentionWalk
+A019	Mentions	campo	withTrigger	boolean
+A019	Mentions	campo	wrapperProps	—
+A019	Mentions	evento	onAccept	—
+A019	Mentions	evento	onAdd	—
+A019	Mentions	evento	onChange	—
+A019	Mentions	evento	onCompositionEnd	—
+A019	Mentions	evento	onCompositionStart	—
+A019	Mentions	evento	onCopy	ClipboardHandler | undefined
+A019	Mentions	evento	onCut	ClipboardHandler | undefined
+A019	Mentions	evento	onMentionPress	—
+A019	Mentions	evento	onPaste	ClipboardHandler | undefined
+A019	Mentions	evento	onSelectionChange	—
+A021	JsonInput	campo	defaultValue	string
+A021	JsonInput	campo	deserialize	—
+A021	JsonInput	campo	formatOnBlur	boolean
+A021	JsonInput	campo	indentSpaces	number
+A021	JsonInput	campo	ref	HTMLTextAreaElement
+A021	JsonInput	campo	serialize	—
+A021	JsonInput	campo	validationError	React.ReactNode
+A021	JsonInput	campo	value	string
+A021	JsonInput	evento	onChange	—
+A025	AngleSlider	campo	defaultValue	number
+A025	AngleSlider	campo	disabled	boolean
+A025	AngleSlider	campo	formatLabel	—
+A025	AngleSlider	campo	hiddenInputProps	—
+A025	AngleSlider	campo	label	string
+A025	AngleSlider	campo	marks	—
+A025	AngleSlider	campo	name	string
+A025	AngleSlider	campo	ref	HTMLDivElement
+A025	AngleSlider	campo	restrictToMarks	boolean
+A025	AngleSlider	campo	root	'--slider-size' | '--thumb-size'
+A025	AngleSlider	campo	size	number
+A025	AngleSlider	campo	step	number
+A025	AngleSlider	campo	thumbSize	number
+A025	AngleSlider	campo	value	number
+A025	AngleSlider	campo	vars	AngleSliderCssVariables
+A025	AngleSlider	campo	withLabel	boolean
+A025	AngleSlider	evento	onChange	—
+A025	AngleSlider	evento	onChangeEnd	—
+A025	AngleSlider	evento	onScrubEnd	—
+A025	AngleSlider	evento	onScrubStart	—
+A028	ColorWheel	campo	defaultValue	number
+A028	ColorWheel	campo	disabled	boolean
+A028	ColorWheel	campo	hiddenInputProps	—
+A028	ColorWheel	campo	lightness	number
+A028	ColorWheel	campo	name	string
+A028	ColorWheel	campo	ref	HTMLDivElement
+A028	ColorWheel	campo	root	'--cw-size' | '--cw-thickness' | '--cw-thumb-size' | '--cw-ring-background'
+A028	ColorWheel	campo	saturation	number
+A028	ColorWheel	campo	size	number | string
+A028	ColorWheel	campo	step	number
+A028	ColorWheel	campo	thickness	number
+A028	ColorWheel	campo	thumbSize	number
+A028	ColorWheel	campo	value	number
+A028	ColorWheel	campo	vars	ColorWheelCssVariables
+A028	ColorWheel	campo	withThumbIndicator	boolean
+A028	ColorWheel	evento	onChange	—
+A028	ColorWheel	evento	onChangeEnd	—
+A028	ColorWheel	evento	onScrubEnd	—
+A028	ColorWheel	evento	onScrubStart	—
+A043	CompareSlider	campo	after	React.ReactNode
+A043	CompareSlider	campo	before	React.ReactNode
+A043	CompareSlider	campo	changePositionOnHover	boolean
+A043	CompareSlider	campo	defaultPosition	number
+A043	CompareSlider	campo	disabled	boolean
+A043	CompareSlider	campo	handle	React.ReactNode
+A043	CompareSlider	campo	keyboardStep	number
+A043	CompareSlider	campo	orientation	'horizontal' | 'vertical'
+A043	CompareSlider	campo	position	number
+A043	CompareSlider	campo	ref	HTMLDivElement
+A043	CompareSlider	campo	root	'--compare-divider-width' | '--compare-divider-color' | '--compare-handle-size'
+A043	CompareSlider	campo	transition	boolean | number
+A043	CompareSlider	campo	vars	CompareSliderCssVariables
+A043	CompareSlider	campo	withHandle	boolean
+A043	CompareSlider	evento	onPositionChange	—
+A057	LoadingOverlay	campo	loaderProps	LoaderProps
+A057	LoadingOverlay	campo	overlayProps	OverlayProps
+A057	LoadingOverlay	campo	ref	HTMLDivElement
+A057	LoadingOverlay	campo	root	'--lo-z-index'
+A057	LoadingOverlay	campo	transitionProps	TransitionOverride
+A057	LoadingOverlay	campo	vars	LoadingOverlayCssVariables
+A057	LoadingOverlay	campo	visible	boolean
+A057	LoadingOverlay	campo	zIndex	string | number
+A057	LoadingOverlay	evento	onEnter	—
+A057	LoadingOverlay	evento	onEntered	—
+A057	LoadingOverlay	evento	onExit	—
+A057	LoadingOverlay	evento	onExited	—
+A059	Marquee	campo	children	React.ReactNode
+A059	Marquee	campo	duration	number
+A059	Marquee	campo	fadeEdgeColor	string
+A059	Marquee	campo	fadeEdgeSize	string
+A059	Marquee	campo	fadeEdges	boolean
+A059	Marquee	campo	gap	MantineSpacing
+A059	Marquee	campo	orientation	'horizontal' | 'vertical'
+A059	Marquee	campo	pauseOnHover	boolean
+A059	Marquee	campo	ref	HTMLDivElement
+A059	Marquee	campo	repeat	number
+A059	Marquee	campo	reverse	boolean
+A059	Marquee	campo	root	'--marquee-duration' | '--marquee-gap' | '--marquee-repeat' | '--marquee-fade-color' | '--marquee-fade-size'
+A059	Marquee	campo	vars	MarqueeCssVariables
+A060	RollingNumber	campo	animationDuration	number
+A060	RollingNumber	campo	char	string
+A060	RollingNumber	campo	current	DigitParts
+A060	RollingNumber	campo	decimalScale	number
+A060	RollingNumber	campo	decimalSeparator	string
+A060	RollingNumber	campo	digit	string
+A060	RollingNumber	campo	empty	boolean
+A060	RollingNumber	campo	fixedDecimalScale	boolean
+A060	RollingNumber	campo	fracDigits	—
+A060	RollingNumber	campo	getStyles	—
+A060	RollingNumber	campo	hasDecimal	boolean
+A060	RollingNumber	campo	intDigits	—
+A060	RollingNumber	campo	key	string
+A060	RollingNumber	campo	negative	boolean
+A060	RollingNumber	campo	prefix	string
+A060	RollingNumber	campo	previous	DigitParts
+A060	RollingNumber	campo	previousDigit	string | null
+A060	RollingNumber	campo	previousValue	number
+A060	RollingNumber	campo	ref	HTMLDivElement
+A060	RollingNumber	campo	root	'--rn-duration' | '--rn-timing-function'
+A060	RollingNumber	campo	suffix	string
+A060	RollingNumber	campo	tabularNumbers	boolean
+A060	RollingNumber	campo	thousandSeparator	string | boolean
+A060	RollingNumber	campo	timingFunction	string
+A060	RollingNumber	campo	type	'digit'
+A060	RollingNumber	campo	value	number
+A060	RollingNumber	campo	valueDirection	'up' | 'down'
+A060	RollingNumber	campo	vars	RollingNumberCssVariables
+A060	RollingNumber	campo	withLiveRegion	boolean
+A065	FocusTrap	campo	active	boolean
+A065	FocusTrap	campo	children	any
+A065	FocusTrap	campo	innerRef	—
+A065	FocusTrap	campo	refProp	string
+B002	Toggle	campo	active	boolean
+B002	Toggle	campo	autoContrast	boolean
+B002	Toggle	campo	autoWidth	boolean
+B002	Toggle	campo	color	MantineColor
+B002	Toggle	campo	component	React.ElementType
+B002	Toggle	campo	defaultActive	boolean
+B002	Toggle	campo	disabled	boolean
+B002	Toggle	campo	radius	MantineRadius
+B002	Toggle	campo	ref	any
+B002	Toggle	campo	renderRoot	—
+B002	Toggle	campo	root	'--toggle-size' | '--toggle-radius' | '--toggle-active-bg' | '--toggle-active-hover' | '--toggle-active-color'
+B002	Toggle	campo	size	—
+B002	Toggle	campo	variant	ToggleVariant
+B002	Toggle	campo	vars	ToggleCssVariables
+B002	Toggle	campo	varsResolver	—
+B002	Toggle	evento	onActiveChange	—
+B004	SegmentedControl	campo	autoContrast	boolean
+B004	SegmentedControl	campo	color	MantineColor
+B004	SegmentedControl	campo	data	—
+B004	SegmentedControl	campo	defaultValue	Value
+B004	SegmentedControl	campo	disabled	boolean
+B004	SegmentedControl	campo	displayName	string
+B004	SegmentedControl	campo	fullWidth	boolean
+B004	SegmentedControl	campo	label	React.ReactNode
+B004	SegmentedControl	campo	name	string
+B004	SegmentedControl	campo	orientation	'vertical' | 'horizontal'
+B004	SegmentedControl	campo	radius	MantineRadius
+B004	SegmentedControl	campo	readOnly	boolean
+B004	SegmentedControl	campo	ref	HTMLDivElement
+B004	SegmentedControl	campo	root	'--sc-radius' | '--sc-color' | '--sc-font-size' | '--sc-padding' | '--sc-shadow' | '--sc-transition-duration' | '--sc-transition-timing-function'
+B004	SegmentedControl	campo	signature	—
+B004	SegmentedControl	campo	size	—
+B004	SegmentedControl	campo	transitionDuration	number
+B004	SegmentedControl	campo	transitionTimingFunction	string
+B004	SegmentedControl	campo	value	Value
+B004	SegmentedControl	campo	vars	SegmentedControlCssVariables
+B004	SegmentedControl	campo	varsResolver	—
+B004	SegmentedControl	campo	withItemsBorders	boolean
+B004	SegmentedControl	evento	onChange	—
+B005	Toolbar	campo	active	boolean
+B005	Toolbar	campo	autoContrast	boolean
+B005	Toolbar	campo	autoWidth	boolean
+B005	Toolbar	campo	children	React.ReactNode
+B005	Toolbar	campo	color	MantineColor
+B005	Toolbar	campo	component	React.ElementType
+B005	Toolbar	campo	compound	true
+B005	Toolbar	campo	defaultValue	string | null
+B005	Toolbar	campo	dir	'ltr' | 'rtl'
+B005	Toolbar	campo	disabled	boolean
+B005	Toolbar	campo	loop	boolean
+B005	Toolbar	campo	orientation	'horizontal' | 'vertical'
+B005	Toolbar	campo	radius	MantineRadius
+B005	Toolbar	campo	ref	HTMLButtonElement
+B005	Toolbar	campo	renderRoot	—
+B005	Toolbar	campo	root	'--toolbar-toggle-size' | '--toolbar-padding' | '--toolbar-gap' | '--toolbar-radius'
+B005	Toolbar	campo	size	—
+B005	Toolbar	campo	staticComponents	—
+B005	Toolbar	campo	toggle	'--toolbar-toggle-active-bg' | '--toolbar-toggle-active-hover' | '--toolbar-toggle-active-color'
+B005	Toolbar	campo	toolbarRef	—
+B005	Toolbar	campo	type	'multiple'
+B005	Toolbar	campo	value	string | null
+B005	Toolbar	campo	variant	ToggleVariant
+B005	Toolbar	campo	vars	ToolbarCssVariables
+B005	Toolbar	campo	withBorder	boolean
+B005	Toolbar	evento	onChange	—
+B007	CopyButton	campo	children	—
+B007	CopyButton	campo	copied	boolean
+B007	CopyButton	campo	copy	—
+B007	CopyButton	campo	timeout	number
+B007	CopyButton	campo	value	string
+B008	DownloadTrigger	campo	children	—
+B008	DownloadTrigger	campo	data	DownloadTriggerData
+B008	DownloadTrigger	campo	download	—
+B008	DownloadTrigger	campo	fileName	string
+B008	DownloadTrigger	campo	loading	boolean
+B008	DownloadTrigger	campo	mimeType	string
+B008	DownloadTrigger	evento	onDownloadComplete	—
+B008	DownloadTrigger	evento	onError	—
+B010	TableOfContents	campo	active	boolean
+B010	TableOfContents	campo	autoContrast	boolean
+B010	TableOfContents	campo	color	MantineColor
+B010	TableOfContents	campo	data	UseScrollSpyHeadingData
+B010	TableOfContents	campo	depth	number
+B010	TableOfContents	campo	depthOffset	number | string
+B010	TableOfContents	campo	getControlProps	—
+B010	TableOfContents	campo	id	string
+B010	TableOfContents	campo	initialData	—
+B010	TableOfContents	campo	minDepthToOffset	number
+B010	TableOfContents	campo	radius	MantineRadius
+B010	TableOfContents	campo	ref	HTMLDivElement
+B010	TableOfContents	campo	reinitializeRef	—
+B010	TableOfContents	campo	root	'--toc-bg' | '--toc-color' | '--toc-size' | '--toc-depth-offset' | '--toc-radius'
+B010	TableOfContents	campo	scrollSpyOptions	UseScrollSpyOptions
+B010	TableOfContents	campo	size	—
+B010	TableOfContents	campo	value	string
+B010	TableOfContents	campo	variant	TableOfContentsVariant
+B010	TableOfContents	campo	vars	TableOfContentsCssVariables
+B011	Accordion	campo	chevron	React.ReactNode
+B011	Accordion	campo	chevronIconSize	number | string
+B011	Accordion	campo	chevronPosition	AccordionChevronPosition
+B011	Accordion	campo	chevronSize	number | string
+B011	Accordion	campo	children	React.ReactNode
+B011	Accordion	campo	compound	true
+B011	Accordion	campo	defaultValue	—
+B011	Accordion	campo	disableChevronRotation	boolean
+B011	Accordion	campo	disableCollapse	boolean
+B011	Accordion	campo	disabled	boolean
+B011	Accordion	campo	displayName	string
+B011	Accordion	campo	icon	React.ReactNode
+B011	Accordion	campo	keepMounted	boolean
+B011	Accordion	campo	keepMountedMode	'activity' | 'display-none'
+B011	Accordion	campo	loop	boolean
+B011	Accordion	campo	multiple	Multiple
+B011	Accordion	campo	order	AccordionHeadingOrder
+B011	Accordion	campo	radius	MantineRadius
+B011	Accordion	campo	ref	HTMLButtonElement
+B011	Accordion	campo	root	'--accordion-transition-duration' | '--accordion-chevron-size' | '--accordion-radius'
+B011	Accordion	campo	signature	—
+B011	Accordion	campo	size	number | string
+B011	Accordion	campo	staticComponents	—
+B011	Accordion	campo	transitionDuration	number
+B011	Accordion	campo	value	string
+B011	Accordion	campo	variant	AccordionVariant
+B011	Accordion	campo	vars	AccordionCssVariables
+B011	Accordion	campo	varsResolver	—
+B011	Accordion	evento	onChange	—
+B011	Accordion	evento	onTransitionEnd	—
+B011	Accordion	evento	onTransitionStart	—
+B012	Drawer	campo	addModal	—
+B012	Drawer	campo	children	React.ReactNode
+B012	Drawer	campo	closeButtonProps	ModalBaseCloseButtonProps
+B012	Drawer	campo	compound	true
+B012	Drawer	campo	currentId	string
+B012	Drawer	campo	getZIndex	—
+B012	Drawer	campo	handledEscapeEvents	—
+B012	Drawer	campo	maxZIndex	string | number
+B012	Drawer	campo	offset	number | string
+B012	Drawer	campo	overlayProps	ModalBaseOverlayProps
+B012	Drawer	campo	position	DrawerPosition
+B012	Drawer	campo	radius	MantineRadius
+B012	Drawer	campo	ref	HTMLHeadingElement
+B012	Drawer	campo	removeModal	—
+B012	Drawer	campo	root	'--drawer-size' | '--drawer-flex' | '--drawer-height' | '--drawer-align' | '--drawer-justify' | '--drawer-offset'
+B012	Drawer	campo	scrollAreaComponent	ScrollAreaComponent
+B012	Drawer	campo	stack	—
+B012	Drawer	campo	stackId	string
+B012	Drawer	campo	staticComponents	—
+B012	Drawer	campo	title	React.ReactNode
+B012	Drawer	campo	vars	DrawerRootCssVariables
+B012	Drawer	campo	withCloseButton	boolean
+B012	Drawer	campo	withOverlay	boolean
+B013	Popover	campo	arrowOffset	number
+B013	Popover	campo	arrowPosition	ArrowPosition
+B013	Popover	campo	arrowRadius	number
+B013	Popover	campo	arrowRef	—
+B013	Popover	campo	arrowSize	number
+B013	Popover	campo	children	React.ReactNode
+B013	Popover	campo	clickOutsideCapture	boolean
+B013	Popover	campo	clickOutsideEvents	—
+B013	Popover	campo	closeOnClickOutside	boolean
+B013	Popover	campo	closeOnEscape	boolean
+B013	Popover	campo	compound	true
+B013	Popover	campo	context	—
+B013	Popover	campo	controlled	boolean
+B013	Popover	campo	dataRef	—
+B013	Popover	campo	defaultOpened	boolean | undefined
+B013	Popover	campo	disabled	boolean | undefined
+B013	Popover	campo	displayName	string
+B013	Popover	campo	dropdown	'--popover-radius' | '--popover-shadow'
+B013	Popover	campo	elements	—
+B013	Popover	campo	events	—
+B013	Popover	campo	extend	—
+B013	Popover	campo	flip	boolean | FlipOptions
+B013	Popover	campo	floating	HTMLElement | null
+B013	Popover	campo	floatingId	string | undefined
+B013	Popover	campo	floatingStrategy	FloatingStrategy
+B013	Popover	campo	floatingStyles	React.CSSProperties
+B013	Popover	campo	hideDetached	boolean
+B013	Popover	campo	id	string
+B013	Popover	campo	inline	boolean | InlineOptions
+B013	Popover	campo	isPositioned	boolean
+B013	Popover	campo	keepMounted	boolean | undefined
+B013	Popover	campo	keepMountedMode	'activity' | 'display-none' | undefined
+B013	Popover	campo	longPressDelay	number
+B013	Popover	campo	middlewareData	—
+B013	Popover	campo	middlewares	PopoverMiddlewares | undefined
+B013	Popover	campo	nodeId	string | undefined
+B013	Popover	campo	offset	number | FloatingAxesOffsets
+B013	Popover	campo	open	boolean
+B013	Popover	campo	opened	boolean | undefined
+B013	Popover	campo	overlayProps	—
+B013	Popover	campo	placement	—
+B013	Popover	campo	popupType	string
+B013	Popover	campo	portalProps	BasePortalProps
+B013	Popover	campo	position	FloatingPosition
+B013	Popover	campo	preventPositionChangeWhenVisible	boolean | undefined
+B013	Popover	campo	radius	MantineRadius
+B013	Popover	campo	ref	HTMLDivElement
+B013	Popover	campo	refProp	string
+B013	Popover	campo	reference	—
+B013	Popover	campo	refs	—
+B013	Popover	campo	resetLockedPlacement	—
+B013	Popover	campo	returnFocus	boolean
+B013	Popover	campo	setFloating	—
+B013	Popover	campo	setReference	—
+B013	Popover	campo	shadow	MantineShadow
+B013	Popover	campo	shift	boolean | ShiftOptions
+B013	Popover	campo	size	boolean | SizeOptions
+B013	Popover	campo	strategy	FloatingStrategy
+B013	Popover	campo	transitionProps	TransitionOverride
+B013	Popover	campo	trapFocus	boolean
+B013	Popover	campo	update	—
+B013	Popover	campo	vars	PopoverCssVariables
+B013	Popover	campo	width	PopoverWidth
+B013	Popover	campo	withArrow	boolean
+B013	Popover	campo	withOverlay	boolean
+B013	Popover	campo	withRoles	boolean
+B013	Popover	campo	withinPortal	boolean
+B013	Popover	campo	x	number
+B013	Popover	campo	y	number
+B013	Popover	campo	zIndex	string | number
+B013	Popover	evento	onChange	—
+B013	Popover	evento	onClose	—
+B013	Popover	evento	onDismiss	—
+B013	Popover	evento	onEnterTransitionEnd	—
+B013	Popover	evento	onExitTransitionEnd	—
+B013	Popover	evento	onOpen	—
+B013	Popover	evento	onOpenChange	—
+B013	Popover	evento	onPositionChange	—
+B013	Popover	evento	onToggle	—
+B016	Stepper	campo	active	number
+B016	Stepper	campo	allowNextStepsSelect	boolean
+B016	Stepper	campo	allowStepClick	boolean
+B016	Stepper	campo	allowStepSelect	boolean
+B016	Stepper	campo	autoContrast	boolean
+B016	Stepper	campo	children	React.ReactNode
+B016	Stepper	campo	color	MantineColor
+B016	Stepper	campo	completedIcon	React.ReactNode | StepFragmentComponent
+B016	Stepper	campo	compound	true
+B016	Stepper	campo	contentPadding	MantineSpacing
+B016	Stepper	campo	description	React.ReactNode | StepFragmentComponent
+B016	Stepper	campo	icon	React.ReactNode | StepFragmentComponent
+B016	Stepper	campo	iconPosition	'right' | 'left'
+B016	Stepper	campo	iconSize	number | string
+B016	Stepper	campo	keepMounted	boolean
+B016	Stepper	campo	label	React.ReactNode | StepFragmentComponent
+B016	Stepper	campo	labelPosition	'right' | 'bottom'
+B016	Stepper	campo	loading	boolean
+B016	Stepper	campo	orientation	'vertical' | 'horizontal'
+B016	Stepper	campo	progressIcon	React.ReactNode | StepFragmentComponent
+B016	Stepper	campo	radius	MantineRadius
+B016	Stepper	campo	ref	HTMLButtonElement
+B016	Stepper	campo	root	'--stepper-color' | '--stepper-icon-color' | '--stepper-icon-size' | '--stepper-content-padding' | '--stepper-radius' | '--stepper-fz' | '--stepper-spacing'
+B016	Stepper	campo	size	MantineSize
+B016	Stepper	campo	state	'stepInactive' | 'stepProgress' | 'stepCompleted'
+B016	Stepper	campo	staticComponents	—
+B016	Stepper	campo	step	number
+B016	Stepper	campo	vars	StepperCssVariables
+B016	Stepper	campo	withIcon	boolean
+B016	Stepper	campo	wrap	boolean
+B016	Stepper	evento	onStepClick	—
+B017	Timeline	campo	active	number
+B017	Timeline	campo	align	'right' | 'left'
+B017	Timeline	campo	alternate	boolean
+B017	Timeline	campo	autoContrast	boolean
+B017	Timeline	campo	bullet	React.ReactNode
+B017	Timeline	campo	bulletSize	number | string
+B017	Timeline	campo	children	React.ReactNode
+B017	Timeline	campo	color	MantineColor
+B017	Timeline	campo	compound	true
+B017	Timeline	campo	lineVariant	'solid' | 'dashed' | 'dotted'
+B017	Timeline	campo	lineWidth	number | string
+B017	Timeline	campo	opposite	React.ReactNode
+B017	Timeline	campo	radius	MantineRadius
+B017	Timeline	campo	ref	HTMLDivElement
+B017	Timeline	campo	reverseActive	boolean
+B017	Timeline	campo	root	'--tl-line-width' | '--tl-bullet-size' | '--tl-color' | '--tl-icon-color' | '--tl-radius'
+B017	Timeline	campo	staticComponents	—
+B017	Timeline	campo	title	React.ReactNode
+B017	Timeline	campo	vars	TimelineCssVariables
+B020	MultiSelect	campo	checkIconPosition	'left' | 'right'
+B020	MultiSelect	campo	chevronColor	MantineColor
+B020	MultiSelect	campo	clearButtonProps	InputClearButtonProps
+B020	MultiSelect	campo	clearSearchOnChange	boolean
+B020	MultiSelect	campo	clearSectionMode	ClearSectionMode
+B020	MultiSelect	campo	clearable	boolean
+B020	MultiSelect	campo	data	—
+B020	MultiSelect	campo	defaultSearchValue	string
+B020	MultiSelect	campo	defaultValue	—
+B020	MultiSelect	campo	displayName	string
+B020	MultiSelect	campo	hiddenInputProps	—
+B020	MultiSelect	campo	hiddenInputValuesDivider	string
+B020	MultiSelect	campo	hidePickedOptions	boolean
+B020	MultiSelect	campo	maxValues	number
+B020	MultiSelect	campo	nothingFoundMessage	React.ReactNode
+B020	MultiSelect	campo	openOnFocus	boolean
+B020	MultiSelect	campo	ref	HTMLInputElement
+B020	MultiSelect	campo	renderOption	—
+B020	MultiSelect	campo	renderPill	—
+B020	MultiSelect	campo	scrollAreaProps	ScrollAreaProps
+B020	MultiSelect	campo	searchValue	string
+B020	MultiSelect	campo	searchable	boolean
+B020	MultiSelect	campo	signature	—
+B020	MultiSelect	campo	value	—
+B020	MultiSelect	campo	withAlignedLabels	boolean
+B020	MultiSelect	campo	withCheckIcon	boolean
+B020	MultiSelect	campo	withPillsReorder	boolean
+B020	MultiSelect	evento	onChange	—
+B020	MultiSelect	evento	onClear	—
+B020	MultiSelect	evento	onMaxValues	—
+B020	MultiSelect	evento	onRemove	—
+B020	MultiSelect	evento	onSearchChange	—
+B021	Autocomplete	campo	autoSelectOnBlur	boolean
+B021	Autocomplete	campo	clearButtonProps	InputClearButtonProps
+B021	Autocomplete	campo	clearSectionMode	ClearSectionMode
+B021	Autocomplete	campo	clearable	boolean
+B021	Autocomplete	campo	data	ComboboxGenericData
+B021	Autocomplete	campo	defaultValue	string
+B021	Autocomplete	campo	openOnFocus	boolean
+B021	Autocomplete	campo	ref	HTMLInputElement
+B021	Autocomplete	campo	renderOption	RenderAutocompleteOption
+B021	Autocomplete	campo	scrollAreaProps	ScrollAreaProps
+B021	Autocomplete	campo	value	string
+B021	Autocomplete	campo	variant	InputVariant
+B021	Autocomplete	evento	onChange	—
+B021	Autocomplete	evento	onClear	—
+B022	PillsInput	campo	pointer	boolean
+B022	PillsInput	campo	ref	HTMLInputElement
+B022	PillsInput	campo	staticComponents	—
+B022	PillsInput	campo	type	'auto' | 'visible' | 'hidden'
+B022	TagsInput	campo	acceptValueOnBlur	boolean
+B022	TagsInput	campo	allowDuplicates	boolean | undefined
+B022	TagsInput	campo	clearButtonProps	InputClearButtonProps
+B022	TagsInput	campo	clearSectionMode	ClearSectionMode
+B022	TagsInput	campo	clearable	boolean
+B022	TagsInput	campo	currentTags	—
+B022	TagsInput	campo	data	ComboboxGenericData
+B022	TagsInput	campo	defaultSearchValue	string
+B022	TagsInput	campo	defaultValue	—
+B022	TagsInput	campo	hiddenInputProps	—
+B022	TagsInput	campo	hiddenInputValuesDivider	string
+B022	TagsInput	campo	isDuplicate	—
+B022	TagsInput	campo	maxTags	number | undefined
+B022	TagsInput	campo	openOnFocus	boolean
+B022	TagsInput	campo	ref	HTMLInputElement
+B022	TagsInput	campo	renderOption	—
+B022	TagsInput	campo	renderPill	—
+B022	TagsInput	campo	scrollAreaProps	ScrollAreaProps
+B022	TagsInput	campo	searchValue	string
+B022	TagsInput	campo	splitChars	—
+B022	TagsInput	campo	value	string
+B022	TagsInput	campo	withPillsReorder	boolean
+B022	TagsInput	evento	onChange	—
+B022	TagsInput	evento	onClear	—
+B022	TagsInput	evento	onDuplicate	—
+B022	TagsInput	evento	onMaxTags	—
+B022	TagsInput	evento	onRemove	—
+B022	TagsInput	evento	onSearchChange	—
+B023	Chip	campo	autoContrast	boolean
+B023	Chip	campo	checked	boolean
+B023	Chip	campo	children	React.ReactNode
+B023	Chip	campo	color	MantineColor
+B023	Chip	campo	defaultChecked	boolean
+B023	Chip	campo	defaultValue	—
+B023	Chip	campo	displayName	string
+B023	Chip	campo	icon	React.ReactNode
+B023	Chip	campo	id	string
+B023	Chip	campo	multiple	Multiple
+B023	Chip	campo	name	string
+B023	Chip	campo	radius	MantineRadius
+B023	Chip	campo	ref	HTMLInputElement
+B023	Chip	campo	root	—
+B023	Chip	campo	rootRef	—
+B023	Chip	campo	signature	—
+B023	Chip	campo	size	MantineSize
+B023	Chip	campo	staticComponents	—
+B023	Chip	campo	type	'radio' | 'checkbox'
+B023	Chip	campo	value	—
+B023	Chip	campo	variant	ChipVariant
+B023	Chip	campo	vars	ChipCssVariables
+B023	Chip	campo	wrapperProps	—
+B023	Chip	evento	onChange	—
+B023	Pill	campo	ctx	—
+B023	Pill	campo	disabled	boolean
+B023	Pill	campo	gap	—
+B023	Pill	campo	group	'--pg-gap'
+B023	Pill	campo	radius	MantineRadius
+B023	Pill	campo	ref	HTMLDivElement
+B023	Pill	campo	removeButtonProps	—
+B023	Pill	campo	root	'--pill-fz' | '--pill-radius' | '--pill-height'
+B023	Pill	campo	size	MantineSize
+B023	Pill	campo	staticComponents	—
+B023	Pill	campo	variant	PillVariant
+B023	Pill	campo	vars	PillGroupCssVariables
+B023	Pill	campo	withRemoveButton	boolean
+B023	Pill	evento	onRemove	—
+B025	PhoneInput	campo	areaCodes	—
+B025	PhoneInput	campo	canAutoDetect	boolean
+B025	PhoneInput	campo	comboboxProps	ComboboxProps
+B025	PhoneInput	campo	countries	—
+B025	PhoneInput	campo	country	PhoneInputCountryData | null
+B025	PhoneInput	campo	defaultCountry	string
+B025	PhoneInput	campo	defaultValue	string
+B025	PhoneInput	campo	dialCode	string
+B025	PhoneInput	campo	dropdownOpened	boolean
+B025	PhoneInput	campo	excludeCountries	—
+B025	PhoneInput	campo	extension	string | undefined
+B025	PhoneInput	campo	forceNationalPrefix	boolean
+B025	PhoneInput	campo	format	string
+B025	PhoneInput	campo	formattedValue	string
+B025	PhoneInput	campo	getCountryLabel	—
+B025	PhoneInput	campo	getStyles	—
+B025	PhoneInput	campo	international	boolean
+B025	PhoneInput	campo	iso2	string
+B025	PhoneInput	campo	maxDropdownHeight	number | string
+B025	PhoneInput	campo	name	string
+B025	PhoneInput	campo	nationalPrefix	string
+B025	PhoneInput	campo	nationalPrefixBehavior	'auto' | 'strip' | 'preserve'
+B025	PhoneInput	campo	normalizeNationalPrefix	boolean
+B025	PhoneInput	campo	nothingFoundMessage	React.ReactNode
+B025	PhoneInput	campo	onlyCountries	—
+B025	PhoneInput	campo	pastedWholeNumber	boolean
+B025	PhoneInput	campo	phoneNumber	string
+B025	PhoneInput	campo	preferSelectedCountry	boolean
+B025	PhoneInput	campo	preferredCountries	—
+B025	PhoneInput	campo	preferredList	—
+B025	PhoneInput	campo	priority	number
+B025	PhoneInput	campo	ref	HTMLInputElement
+B025	PhoneInput	campo	renderCountryOption	—
+B025	PhoneInput	campo	renderFlag	—
+B025	PhoneInput	campo	resolveCountry	—
+B025	PhoneInput	campo	searchPlaceholder	string
+B025	PhoneInput	campo	searchable	boolean
+B025	PhoneInput	campo	selectCountryLabel	string
+B025	PhoneInput	campo	selectedCountry	PhoneInputCountryData | null
+B025	PhoneInput	campo	value	string
+B025	PhoneInput	campo	valueFormat	'international' | 'national'
+B025	PhoneInput	campo	variant	InputVariant
+B025	PhoneInput	campo	withChevron	boolean
+B025	PhoneInput	campo	withCountryAutoDetect	boolean
+B025	PhoneInput	campo	withExtension	boolean
+B025	PhoneInput	evento	onChange	—
+B025	PhoneInput	evento	onCountryChange	—
+B025	PhoneInput	evento	onDropdownClose	—
+B025	PhoneInput	evento	onDropdownOpen	—
+B026	MaskInput	campo	about	string | undefined | undefined
+B026	MaskInput	campo	accept	string | undefined | undefined
+B026	MaskInput	campo	accessKey	string | undefined | undefined
+B026	MaskInput	campo	alt	string | undefined | undefined
+B026	MaskInput	campo	alwaysShowMask	boolean
+B026	MaskInput	campo	aria-activedescendant	string | undefined | undefined
+B026	MaskInput	campo	aria-atomic	—
+B026	MaskInput	campo	aria-autocomplete	"none" | "inline" | "list" | "both" | undefined | undefined
+B026	MaskInput	campo	aria-braillelabel	string | undefined | undefined
+B026	MaskInput	campo	aria-brailleroledescription	string | undefined | undefined
+B026	MaskInput	campo	aria-busy	—
+B026	MaskInput	campo	aria-checked	boolean | "false" | "mixed" | "true" | undefined | undefined
+B026	MaskInput	campo	aria-colcount	number | undefined | undefined
+B026	MaskInput	campo	aria-colindex	number | undefined | undefined
+B026	MaskInput	campo	aria-colindextext	string | undefined | undefined
+B026	MaskInput	campo	aria-colspan	number | undefined | undefined
+B026	MaskInput	campo	aria-controls	string | undefined | undefined
+B026	MaskInput	campo	aria-current	boolean | "false" | "true" | "page" | "step" | "location" | "date" | "time" | undefined | undefined
+B026	MaskInput	campo	aria-describedby	string | undefined | undefined
+B026	MaskInput	campo	aria-description	string | undefined | undefined
+B026	MaskInput	campo	aria-details	string | undefined | undefined
+B026	MaskInput	campo	aria-disabled	—
+B026	MaskInput	campo	aria-dropeffect	"none" | "copy" | "execute" | "link" | "move" | "popup" | undefined | undefined
+B026	MaskInput	campo	aria-errormessage	string | undefined | undefined
+B026	MaskInput	campo	aria-expanded	—
+B026	MaskInput	campo	aria-flowto	string | undefined | undefined
+B026	MaskInput	campo	aria-grabbed	—
+B026	MaskInput	campo	aria-haspopup	boolean | "false" | "true" | "menu" | "listbox" | "tree" | "grid" | "dialog" | undefined | undefined
+B026	MaskInput	campo	aria-hidden	—
+B026	MaskInput	campo	aria-invalid	boolean | "false" | "true" | "grammar" | "spelling" | undefined | undefined
+B026	MaskInput	campo	aria-keyshortcuts	string | undefined | undefined
+B026	MaskInput	campo	aria-label	string | undefined | undefined
+B026	MaskInput	campo	aria-labelledby	string | undefined | undefined
+B026	MaskInput	campo	aria-level	number | undefined | undefined
+B026	MaskInput	campo	aria-live	"off" | "assertive" | "polite" | undefined | undefined
+B026	MaskInput	campo	aria-modal	—
+B026	MaskInput	campo	aria-multiline	—
+B026	MaskInput	campo	aria-multiselectable	—
+B026	MaskInput	campo	aria-orientation	"horizontal" | "vertical" | undefined | undefined
+B026	MaskInput	campo	aria-owns	string | undefined | undefined
+B026	MaskInput	campo	aria-placeholder	string | undefined | undefined
+B026	MaskInput	campo	aria-posinset	number | undefined | undefined
+B026	MaskInput	campo	aria-pressed	boolean | "false" | "mixed" | "true" | undefined | undefined
+B026	MaskInput	campo	aria-readonly	—
+B026	MaskInput	campo	aria-relevant	—
+B026	MaskInput	campo	aria-required	—
+B026	MaskInput	campo	aria-roledescription	string | undefined | undefined
+B026	MaskInput	campo	aria-rowcount	number | undefined | undefined
+B026	MaskInput	campo	aria-rowindex	number | undefined | undefined
+B026	MaskInput	campo	aria-rowindextext	string | undefined | undefined
+B026	MaskInput	campo	aria-rowspan	number | undefined | undefined
+B026	MaskInput	campo	aria-selected	—
+B026	MaskInput	campo	aria-setsize	number | undefined | undefined
+B026	MaskInput	campo	aria-sort	"none" | "ascending" | "descending" | "other" | undefined | undefined
+B026	MaskInput	campo	aria-valuemax	number | undefined | undefined
+B026	MaskInput	campo	aria-valuemin	number | undefined | undefined
+B026	MaskInput	campo	aria-valuenow	number | undefined | undefined
+B026	MaskInput	campo	aria-valuetext	string | undefined | undefined
+B026	MaskInput	campo	attributes	—
+B026	MaskInput	campo	autoCapitalize	—
+B026	MaskInput	campo	autoClear	boolean
+B026	MaskInput	campo	autoComplete	—
+B026	MaskInput	campo	autoCorrect	string | undefined | undefined
+B026	MaskInput	campo	autoFocus	boolean | undefined | undefined
+B026	MaskInput	campo	autoSave	string | undefined | undefined
+B026	MaskInput	campo	bd	—
+B026	MaskInput	campo	bdrs	—
+B026	MaskInput	campo	beforeMaskedStateChange	—
+B026	MaskInput	campo	bg	—
+B026	MaskInput	campo	bga	—
+B026	MaskInput	campo	bgp	—
+B026	MaskInput	campo	bgr	—
+B026	MaskInput	campo	bgsz	—
+B026	MaskInput	campo	bottom	—
+B026	MaskInput	campo	bottomSection	—
+B026	MaskInput	campo	c	—
+B026	MaskInput	campo	capture	boolean | "user" | "environment" | undefined | undefined
+B026	MaskInput	campo	checked	boolean | undefined | undefined
+B026	MaskInput	campo	children	—
+B026	MaskInput	campo	className	string | undefined
+B026	MaskInput	campo	classNames	—
+B026	MaskInput	campo	color	string | undefined | undefined
+B026	MaskInput	campo	content	string | undefined | undefined
+B026	MaskInput	campo	contentEditable	—
+B026	MaskInput	campo	contextMenu	string | undefined | undefined
+B026	MaskInput	campo	currentState	—
+B026	MaskInput	campo	dangerouslySetInnerHTML	—
+B026	MaskInput	campo	darkHidden	boolean
+B026	MaskInput	campo	datatype	string | undefined | undefined
+B026	MaskInput	campo	defaultChecked	boolean | undefined | undefined
+B026	MaskInput	campo	defaultValue	—
+B026	MaskInput	campo	description	React.ReactNode
+B026	MaskInput	campo	descriptionProps	—
+B026	MaskInput	campo	dir	string | undefined | undefined
+B026	MaskInput	campo	disabled	boolean | undefined
+B026	MaskInput	campo	display	—
+B026	MaskInput	campo	draggable	—
+B026	MaskInput	campo	elementProps	—
+B026	MaskInput	campo	end	number
+B026	MaskInput	campo	enterKeyHint	"enter" | "done" | "go" | "next" | "previous" | "search" | "send" | undefined | undefined
+B026	MaskInput	campo	error	React.ReactNode
+B026	MaskInput	campo	errorProps	—
+B026	MaskInput	campo	exportparts	string | undefined | undefined
+B026	MaskInput	campo	ff	—
+B026	MaskInput	campo	flex	—
+B026	MaskInput	campo	form	string | undefined | undefined
+B026	MaskInput	campo	formAction	—
+B026	MaskInput	campo	formEncType	string | undefined | undefined
+B026	MaskInput	campo	formMethod	string | undefined | undefined
+B026	MaskInput	campo	formNoValidate	boolean | undefined | undefined
+B026	MaskInput	campo	formTarget	string | undefined | undefined
+B026	MaskInput	campo	fs	—
+B026	MaskInput	campo	fw	—
+B026	MaskInput	campo	fz	—
+B026	MaskInput	campo	h	—
+B026	MaskInput	campo	height	number | string | undefined | undefined
+B026	MaskInput	campo	hidden	boolean | undefined | undefined
+B026	MaskInput	campo	hiddenFrom	—
+B026	MaskInput	campo	id	string | undefined | undefined
+B026	MaskInput	campo	inert	boolean | undefined | undefined
+B026	MaskInput	campo	inlist	any
+B026	MaskInput	campo	input	—
+B026	MaskInput	campo	inputContainer	—
+B026	MaskInput	campo	inputMode	"none" | "text" | "tel" | "url" | "email" | "numeric" | "decimal" | "search" | undefined | undefined
+B026	MaskInput	campo	inputSize	string
+B026	MaskInput	campo	inputWrapperOrder	—
+B026	MaskInput	campo	inset	—
+B026	MaskInput	campo	is	string | undefined | undefined
+B026	MaskInput	campo	itemID	string | undefined | undefined
+B026	MaskInput	campo	itemProp	string | undefined | undefined
+B026	MaskInput	campo	itemRef	string | undefined | undefined
+B026	MaskInput	campo	itemScope	boolean | undefined | undefined
+B026	MaskInput	campo	itemType	string | undefined | undefined
+B026	MaskInput	campo	key	—
+B026	MaskInput	campo	label	React.ReactNode
+B026	MaskInput	campo	labelProps	—
+B026	MaskInput	campo	lang	string | undefined | undefined
+B026	MaskInput	campo	left	—
+B026	MaskInput	campo	leftSection	React.ReactNode
+B026	MaskInput	campo	leftSectionPointerEvents	—
+B026	MaskInput	campo	leftSectionProps	—
+B026	MaskInput	campo	leftSectionWidth	—
+B026	MaskInput	campo	lh	—
+B026	MaskInput	campo	lightHidden	boolean
+B026	MaskInput	campo	list	string | undefined | undefined
+B026	MaskInput	campo	loaderProps	—
+B026	MaskInput	campo	loading	boolean
+B026	MaskInput	campo	loadingPosition	"left" | "right"
+B026	MaskInput	campo	lts	—
+B026	MaskInput	campo	m	—
+B026	MaskInput	campo	mah	—
+B026	MaskInput	campo	mask	—
+B026	MaskInput	campo	maskRef	—
+B026	MaskInput	campo	maw	—
+B026	MaskInput	campo	max	number | string | undefined | undefined
+B026	MaskInput	campo	maxLength	number | undefined | undefined
+B026	MaskInput	campo	mb	—
+B026	MaskInput	campo	me	—
+B026	MaskInput	campo	mie	—
+B026	MaskInput	campo	mih	—
+B026	MaskInput	campo	min	number | string | undefined | undefined
+B026	MaskInput	campo	minLength	number | undefined | undefined
+B026	MaskInput	campo	mis	—
+B026	MaskInput	campo	miw	—
+B026	MaskInput	campo	ml	—
+B026	MaskInput	campo	mod	—
+B026	MaskInput	campo	modify	—
+B026	MaskInput	campo	mr	—
+B026	MaskInput	campo	ms	—
+B026	MaskInput	campo	mt	—
+B026	MaskInput	campo	multiple	boolean | undefined | undefined
+B026	MaskInput	campo	mx	—
+B026	MaskInput	campo	my	—
+B026	MaskInput	campo	name	string | undefined | undefined
+B026	MaskInput	campo	nextState	—
+B026	MaskInput	campo	nonce	string | undefined | undefined
+B026	MaskInput	campo	opacity	—
+B026	MaskInput	campo	p	—
+B026	MaskInput	campo	part	string | undefined | undefined
+B026	MaskInput	campo	pattern	string | undefined | undefined
+B026	MaskInput	campo	pb	—
+B026	MaskInput	campo	pe	—
+B026	MaskInput	campo	pie	—
+B026	MaskInput	campo	pis	—
+B026	MaskInput	campo	pl	—
+B026	MaskInput	campo	placeholder	string | undefined | undefined
+B026	MaskInput	campo	pointer	boolean
+B026	MaskInput	campo	popover	—
+B026	MaskInput	campo	popoverTarget	string | undefined | undefined
+B026	MaskInput	campo	popoverTargetAction	"toggle" | "show" | "hide" | undefined | undefined
+B026	MaskInput	campo	pos	—
+B026	MaskInput	campo	pr	—
+B026	MaskInput	campo	prefix	string | undefined | undefined
+B026	MaskInput	campo	previousState	—
+B026	MaskInput	campo	property	string | undefined | undefined
+B026	MaskInput	campo	ps	—
+B026	MaskInput	campo	pt	—
+B026	MaskInput	campo	px	—
+B026	MaskInput	campo	py	—
+B026	MaskInput	campo	radioGroup	string | undefined | undefined
+B026	MaskInput	campo	radius	—
+B026	MaskInput	campo	readOnly	boolean | undefined | undefined
+B026	MaskInput	campo	ref	HTMLInputElement
+B026	MaskInput	campo	rel	string | undefined | undefined
+B026	MaskInput	campo	required	boolean | undefined
+B026	MaskInput	campo	resetRef	—
+B026	MaskInput	campo	resource	string | undefined | undefined
+B026	MaskInput	campo	results	number | undefined | undefined
+B026	MaskInput	campo	rev	string | undefined | undefined
+B026	MaskInput	campo	right	—
+B026	MaskInput	campo	rightSection	React.ReactNode
+B026	MaskInput	campo	rightSectionPointerEvents	—
+B026	MaskInput	campo	rightSectionProps	—
+B026	MaskInput	campo	rightSectionWidth	—
+B026	MaskInput	campo	role	—
+B026	MaskInput	campo	root	—
+B026	MaskInput	campo	section	—
+B026	MaskInput	campo	security	string | undefined | undefined
+B026	MaskInput	campo	selection	—
+B026	MaskInput	campo	separate	boolean
+B026	MaskInput	campo	showMaskOnFocus	boolean
+B026	MaskInput	campo	size	—
+B026	MaskInput	campo	slot	string | undefined | undefined
+B026	MaskInput	campo	slotChar	string | null
+B026	MaskInput	campo	spellCheck	—
+B026	MaskInput	campo	src	string | undefined | undefined
+B026	MaskInput	campo	start	number
+B026	MaskInput	campo	step	number | string | undefined | undefined
+B026	MaskInput	campo	style	—
+B026	MaskInput	campo	styles	—
+B026	MaskInput	campo	success	React.ReactNode
+B026	MaskInput	campo	successProps	—
+B026	MaskInput	campo	suppressContentEditableWarning	boolean | undefined | undefined
+B026	MaskInput	campo	suppressHydrationWarning	boolean | undefined | undefined
+B026	MaskInput	campo	ta	—
+B026	MaskInput	campo	tabIndex	number | undefined | undefined
+B026	MaskInput	campo	td	—
+B026	MaskInput	campo	title	string | undefined | undefined
+B026	MaskInput	campo	tokens	—
+B026	MaskInput	campo	top	—
+B026	MaskInput	campo	transform	—
+B026	MaskInput	campo	translate	"yes" | "no" | undefined | undefined
+B026	MaskInput	campo	tt	—
+B026	MaskInput	campo	type	—
+B026	MaskInput	campo	typeof	string | undefined | undefined
+B026	MaskInput	campo	unselectable	"on" | "off" | undefined | undefined
+B026	MaskInput	campo	unstyled	boolean
+B026	MaskInput	campo	value	string
+B026	MaskInput	campo	variant	InputVariant
+B026	MaskInput	campo	vars	—
+B026	MaskInput	campo	visibleFrom	—
+B026	MaskInput	campo	vocab	string | undefined | undefined
+B026	MaskInput	campo	w	—
+B026	MaskInput	campo	width	number | string | undefined | undefined
+B026	MaskInput	campo	withAsterisk	boolean
+B026	MaskInput	campo	withErrorStyles	boolean
+B026	MaskInput	campo	withSuccessStyles	boolean
+B026	MaskInput	campo	wrapper	—
+B026	MaskInput	campo	wrapperProps	—
+B026	MaskInput	evento	onAbort	—
+B026	MaskInput	evento	onAbortCapture	—
+B026	MaskInput	evento	onAnimationEnd	—
+B026	MaskInput	evento	onAnimationEndCapture	—
+B026	MaskInput	evento	onAnimationIteration	—
+B026	MaskInput	evento	onAnimationIterationCapture	—
+B026	MaskInput	evento	onAnimationStart	—
+B026	MaskInput	evento	onAnimationStartCapture	—
+B026	MaskInput	evento	onAuxClick	—
+B026	MaskInput	evento	onAuxClickCapture	—
+B026	MaskInput	evento	onBeforeInput	—
+B026	MaskInput	evento	onBeforeInputCapture	—
+B026	MaskInput	evento	onBeforeToggle	—
+B026	MaskInput	evento	onBlur	—
+B026	MaskInput	evento	onBlurCapture	—
+B026	MaskInput	evento	onCanPlay	—
+B026	MaskInput	evento	onCanPlayCapture	—
+B026	MaskInput	evento	onCanPlayThrough	—
+B026	MaskInput	evento	onCanPlayThroughCapture	—
+B026	MaskInput	evento	onChange	—
+B026	MaskInput	evento	onChangeCapture	—
+B026	MaskInput	evento	onChangeRaw	—
+B026	MaskInput	evento	onClick	—
+B026	MaskInput	evento	onClickCapture	—
+B026	MaskInput	evento	onComplete	—
+B026	MaskInput	evento	onCompositionEnd	—
+B026	MaskInput	evento	onCompositionEndCapture	—
+B026	MaskInput	evento	onCompositionStart	—
+B026	MaskInput	evento	onCompositionStartCapture	—
+B026	MaskInput	evento	onCompositionUpdate	—
+B026	MaskInput	evento	onCompositionUpdateCapture	—
+B026	MaskInput	evento	onContextMenu	—
+B026	MaskInput	evento	onContextMenuCapture	—
+B026	MaskInput	evento	onCopy	—
+B026	MaskInput	evento	onCopyCapture	—
+B026	MaskInput	evento	onCut	—
+B026	MaskInput	evento	onCutCapture	—
+B026	MaskInput	evento	onDoubleClick	—
+B026	MaskInput	evento	onDoubleClickCapture	—
+B026	MaskInput	evento	onDrag	—
+B026	MaskInput	evento	onDragCapture	—
+B026	MaskInput	evento	onDragEnd	—
+B026	MaskInput	evento	onDragEndCapture	—
+B026	MaskInput	evento	onDragEnter	—
+B026	MaskInput	evento	onDragEnterCapture	—
+B026	MaskInput	evento	onDragExit	—
+B026	MaskInput	evento	onDragExitCapture	—
+B026	MaskInput	evento	onDragLeave	—
+B026	MaskInput	evento	onDragLeaveCapture	—
+B026	MaskInput	evento	onDragOver	—
+B026	MaskInput	evento	onDragOverCapture	—
+B026	MaskInput	evento	onDragStart	—
+B026	MaskInput	evento	onDragStartCapture	—
+B026	MaskInput	evento	onDrop	—
+B026	MaskInput	evento	onDropCapture	—
+B026	MaskInput	evento	onDurationChange	—
+B026	MaskInput	evento	onDurationChangeCapture	—
+B026	MaskInput	evento	onEmptied	—
+B026	MaskInput	evento	onEmptiedCapture	—
+B026	MaskInput	evento	onEncrypted	—
+B026	MaskInput	evento	onEncryptedCapture	—
+B026	MaskInput	evento	onEnded	—
+B026	MaskInput	evento	onEndedCapture	—
+B026	MaskInput	evento	onError	—
+B026	MaskInput	evento	onErrorCapture	—
+B026	MaskInput	evento	onFocus	—
+B026	MaskInput	evento	onFocusCapture	—
+B026	MaskInput	evento	onGotPointerCapture	—
+B026	MaskInput	evento	onGotPointerCaptureCapture	—
+B026	MaskInput	evento	onInput	—
+B026	MaskInput	evento	onInputCapture	—
+B026	MaskInput	evento	onInvalid	—
+B026	MaskInput	evento	onInvalidCapture	—
+B026	MaskInput	evento	onKeyDown	—
+B026	MaskInput	evento	onKeyDownCapture	—
+B026	MaskInput	evento	onKeyPress	—
+B026	MaskInput	evento	onKeyPressCapture	—
+B026	MaskInput	evento	onKeyUp	—
+B026	MaskInput	evento	onKeyUpCapture	—
+B026	MaskInput	evento	onLoad	—
+B026	MaskInput	evento	onLoadCapture	—
+B026	MaskInput	evento	onLoadStart	—
+B026	MaskInput	evento	onLoadStartCapture	—
+B026	MaskInput	evento	onLoadedData	—
+B026	MaskInput	evento	onLoadedDataCapture	—
+B026	MaskInput	evento	onLoadedMetadata	—
+B026	MaskInput	evento	onLoadedMetadataCapture	—
+B026	MaskInput	evento	onLostPointerCapture	—
+B026	MaskInput	evento	onLostPointerCaptureCapture	—
+B026	MaskInput	evento	onMouseDown	—
+B026	MaskInput	evento	onMouseDownCapture	—
+B026	MaskInput	evento	onMouseEnter	—
+B026	MaskInput	evento	onMouseLeave	—
+B026	MaskInput	evento	onMouseMove	—
+B026	MaskInput	evento	onMouseMoveCapture	—
+B026	MaskInput	evento	onMouseOut	—
+B026	MaskInput	evento	onMouseOutCapture	—
+B026	MaskInput	evento	onMouseOver	—
+B026	MaskInput	evento	onMouseOverCapture	—
+B026	MaskInput	evento	onMouseUp	—
+B026	MaskInput	evento	onMouseUpCapture	—
+B026	MaskInput	evento	onPaste	—
+B026	MaskInput	evento	onPasteCapture	—
+B026	MaskInput	evento	onPause	—
+B026	MaskInput	evento	onPauseCapture	—
+B026	MaskInput	evento	onPlay	—
+B026	MaskInput	evento	onPlayCapture	—
+B026	MaskInput	evento	onPlaying	—
+B026	MaskInput	evento	onPlayingCapture	—
+B026	MaskInput	evento	onPointerCancel	—
+B026	MaskInput	evento	onPointerCancelCapture	—
+B026	MaskInput	evento	onPointerDown	—
+B026	MaskInput	evento	onPointerDownCapture	—
+B026	MaskInput	evento	onPointerEnter	—
+B026	MaskInput	evento	onPointerLeave	—
+B026	MaskInput	evento	onPointerMove	—
+B026	MaskInput	evento	onPointerMoveCapture	—
+B026	MaskInput	evento	onPointerOut	—
+B026	MaskInput	evento	onPointerOutCapture	—
+B026	MaskInput	evento	onPointerOver	—
+B026	MaskInput	evento	onPointerOverCapture	—
+B026	MaskInput	evento	onPointerUp	—
+B026	MaskInput	evento	onPointerUpCapture	—
+B026	MaskInput	evento	onProgress	—
+B026	MaskInput	evento	onProgressCapture	—
+B026	MaskInput	evento	onRateChange	—
+B026	MaskInput	evento	onRateChangeCapture	—
+B026	MaskInput	evento	onReset	—
+B026	MaskInput	evento	onResetCapture	—
+B026	MaskInput	evento	onScroll	—
+B026	MaskInput	evento	onScrollCapture	—
+B026	MaskInput	evento	onScrollEnd	—
+B026	MaskInput	evento	onScrollEndCapture	—
+B026	MaskInput	evento	onSeeked	—
+B026	MaskInput	evento	onSeekedCapture	—
+B026	MaskInput	evento	onSeeking	—
+B026	MaskInput	evento	onSeekingCapture	—
+B026	MaskInput	evento	onSelect	—
+B026	MaskInput	evento	onSelectCapture	—
+B026	MaskInput	evento	onStalled	—
+B026	MaskInput	evento	onStalledCapture	—
+B026	MaskInput	evento	onSubmit	—
+B026	MaskInput	evento	onSubmitCapture	—
+B026	MaskInput	evento	onSuspend	—
+B026	MaskInput	evento	onSuspendCapture	—
+B026	MaskInput	evento	onTimeUpdate	—
+B026	MaskInput	evento	onTimeUpdateCapture	—
+B026	MaskInput	evento	onToggle	—
+B026	MaskInput	evento	onTouchCancel	—
+B026	MaskInput	evento	onTouchCancelCapture	—
+B026	MaskInput	evento	onTouchEnd	—
+B026	MaskInput	evento	onTouchEndCapture	—
+B026	MaskInput	evento	onTouchMove	—
+B026	MaskInput	evento	onTouchMoveCapture	—
+B026	MaskInput	evento	onTouchStart	—
+B026	MaskInput	evento	onTouchStartCapture	—
+B026	MaskInput	evento	onTransitionCancel	—
+B026	MaskInput	evento	onTransitionCancelCapture	—
+B026	MaskInput	evento	onTransitionEnd	—
+B026	MaskInput	evento	onTransitionEndCapture	—
+B026	MaskInput	evento	onTransitionRun	—
+B026	MaskInput	evento	onTransitionRunCapture	—
+B026	MaskInput	evento	onTransitionStart	—
+B026	MaskInput	evento	onTransitionStartCapture	—
+B026	MaskInput	evento	onVolumeChange	—
+B026	MaskInput	evento	onVolumeChangeCapture	—
+B026	MaskInput	evento	onWaiting	—
+B026	MaskInput	evento	onWaitingCapture	—
+B026	MaskInput	evento	onWheel	—
+B026	MaskInput	evento	onWheelCapture	—
+B027	PinInput	campo	ariaLabel	string
+B027	PinInput	campo	autoFocus	boolean
+B027	PinInput	campo	defaultValue	string
+B027	PinInput	campo	disabled	boolean
+B027	PinInput	campo	error	boolean
+B027	PinInput	campo	form	string
+B027	PinInput	campo	gap	MantineSpacing
+B027	PinInput	campo	getInputProps	—
+B027	PinInput	campo	hiddenInputProps	—
+B027	PinInput	campo	id	string
+B027	PinInput	campo	inputMode	'none' | 'text' | 'tel' | 'url' | 'email' | 'numeric' | 'decimal' | 'search' | undefined
+B027	PinInput	campo	inputType	React.HTMLInputTypeAttribute
+B027	PinInput	campo	length	number
+B027	PinInput	campo	manageFocus	boolean
+B027	PinInput	campo	mask	boolean
+B027	PinInput	campo	name	string
+B027	PinInput	campo	oneTimeCode	boolean
+B027	PinInput	campo	placeholder	string
+B027	PinInput	campo	radius	MantineRadius
+B027	PinInput	campo	readOnly	boolean
+B027	PinInput	campo	ref	HTMLDivElement
+B027	PinInput	campo	root	'--pin-input-size'
+B027	PinInput	campo	rootRef	—
+B027	PinInput	campo	size	MantineSize
+B027	PinInput	campo	success	boolean
+B027	PinInput	campo	type	'alphanumeric' | 'number' | RegExp
+B027	PinInput	campo	value	string
+B027	PinInput	campo	vars	PinInputCssVariables
+B027	PinInput	evento	onChange	—
+B027	PinInput	evento	onComplete	—
+B031	Slider	campo	children	React.ReactNode
+B031	Slider	campo	className	string | undefined
+B031	Slider	campo	color	MantineColor
+B031	Slider	campo	containerProps	—
+B031	Slider	campo	containerWidth	number
+B031	Slider	campo	defaultValue	RangeSliderValue
+B031	Slider	campo	disabled	boolean | undefined
+B031	Slider	campo	domain	—
+B031	Slider	campo	dragging	boolean
+B031	Slider	campo	filled	number
+B031	Slider	campo	hidden	boolean
+B031	Slider	campo	hiddenInputProps	—
+B031	Slider	campo	inverted	boolean | undefined
+B031	Slider	campo	isHovered	boolean
+B031	Slider	campo	label	React.ReactNode
+B031	Slider	campo	labelAlwaysOn	boolean | undefined
+B031	Slider	campo	labelTransitionProps	TransitionOverride | undefined
+B031	Slider	campo	largeStep	number
+B031	Slider	campo	mark	—
+B031	Slider	campo	marks	—
+B031	Slider	campo	marksOffset	number
+B031	Slider	campo	max	number
+B031	Slider	campo	maxRange	number
+B031	Slider	campo	min	number
+B031	Slider	campo	minRange	number
+B031	Slider	campo	name	string
+B031	Slider	campo	offset	number | undefined
+B031	Slider	campo	orientation	'horizontal' | 'vertical'
+B031	Slider	campo	position	number
+B031	Slider	campo	precision	number
+B031	Slider	campo	pushOnOverlap	boolean
+B031	Slider	campo	radius	MantineRadius
+B031	Slider	campo	ref	HTMLDivElement
+B031	Slider	campo	restrictToMarks	boolean
+B031	Slider	campo	root	'--slider-size' | '--slider-color' | '--slider-thumb-size' | '--slider-radius'
+B031	Slider	campo	scale	—
+B031	Slider	campo	showLabelOnHover	boolean | undefined
+B031	Slider	campo	size	—
+B031	Slider	campo	startPointValue	number
+B031	Slider	campo	step	number
+B031	Slider	campo	style	React.CSSProperties
+B031	Slider	campo	thumbChildren	React.ReactNode
+B031	Slider	campo	thumbFromLabel	string
+B031	Slider	campo	thumbLabel	string | undefined
+B031	Slider	campo	thumbProps	—
+B031	Slider	campo	thumbSize	number | string
+B031	Slider	campo	thumbToLabel	string
+B031	Slider	campo	thumbValueText	—
+B031	Slider	campo	value	RangeSliderValue
+B031	Slider	campo	variant	string
+B031	Slider	campo	vars	SliderCssVariables
+B031	Slider	evento	onChange	—
+B031	Slider	evento	onChangeEnd	—
+B031	Slider	evento	onKeyDownCapture	—
+B031	Slider	evento	onMouseDown	—
+B033	Rating	campo	active	boolean
+B033	Rating	campo	allowClear	boolean
+B033	Rating	campo	color	MantineColor
+B033	Rating	campo	count	number
+B033	Rating	campo	defaultValue	number
+B033	Rating	campo	emptyIcon	—
+B033	Rating	campo	emptySymbol	—
+B033	Rating	campo	fractionValue	number
+B033	Rating	campo	fractions	number
+B033	Rating	campo	full	boolean
+B033	Rating	campo	fullIcon	—
+B033	Rating	campo	fullSymbol	—
+B033	Rating	campo	getSymbolLabel	—
+B033	Rating	campo	highlightSelectedOnly	boolean
+B033	Rating	campo	id	string
+B033	Rating	campo	name	string
+B033	Rating	campo	readOnly	boolean
+B033	Rating	campo	ref	HTMLDivElement
+B033	Rating	campo	root	'--rating-size' | '--rating-color'
+B033	Rating	campo	size	—
+B033	Rating	campo	type	'empty' | 'full'
+B033	Rating	campo	value	number
+B033	Rating	campo	vars	RatingCssVariables
+B033	Rating	evento	onChange	—
+B033	Rating	evento	onHover	—
+B033	Rating	evento	onInputChange	—
+B034	ColorInput	campo	closeOnColorSwatchClick	boolean
+B034	ColorInput	campo	colorPreview	'--ci-preview-size'
+B034	ColorInput	campo	disallowInput	boolean
+B034	ColorInput	campo	eyeDropperButton	'--ci-button-size'
+B034	ColorInput	campo	eyeDropperButtonProps	—
+B034	ColorInput	campo	eyeDropperIcon	'--ci-eye-dropper-icon-size'
+B034	ColorInput	campo	fixOnBlur	boolean
+B034	ColorInput	campo	popoverProps	PopoverProps
+B034	ColorInput	campo	ref	HTMLInputElement
+B034	ColorInput	campo	variant	InputVariant
+B034	ColorInput	campo	vars	ColorInputCssVariables
+B034	ColorInput	campo	withEyeDropper	boolean
+B034	ColorInput	campo	withPreview	boolean
+B034	ColorPicker	campo	a	number
+B034	ColorPicker	campo	alphaLabel	string
+B034	ColorPicker	campo	b	number
+B034	ColorPicker	campo	color	string
+B034	ColorPicker	campo	data	—
+B034	ColorPicker	campo	defaultValue	string
+B034	ColorPicker	campo	focusable	boolean
+B034	ColorPicker	campo	format	ColorFormat
+B034	ColorPicker	campo	fullWidth	boolean
+B034	ColorPicker	campo	g	number
+B034	ColorPicker	campo	h	number
+B034	ColorPicker	campo	hiddenInputProps	—
+B034	ColorPicker	campo	hueLabel	string
+B034	ColorPicker	campo	l	number
+B034	ColorPicker	campo	maxValue	number
+B034	ColorPicker	campo	name	string
+B034	ColorPicker	campo	overlays	—
+B034	ColorPicker	campo	position	—
+B034	ColorPicker	campo	r	number
+B034	ColorPicker	campo	ref	HTMLDivElement
+B034	ColorPicker	campo	round	boolean
+B034	ColorPicker	campo	s	number
+B034	ColorPicker	campo	saturationLabel	string
+B034	ColorPicker	campo	setValue	—
+B034	ColorPicker	campo	size	string | number
+B034	ColorPicker	campo	swatches	—
+B034	ColorPicker	campo	swatchesPerRow	number
+B034	ColorPicker	campo	thumbColor	string
+B034	ColorPicker	campo	v	number
+B034	ColorPicker	campo	value	HsvaColor
+B034	ColorPicker	campo	variant	string
+B034	ColorPicker	campo	vars	ColorPickerCssVariables
+B034	ColorPicker	campo	withPicker	boolean
+B034	ColorPicker	campo	wrapper	'--cp-preview-size' | '--cp-width' | '--cp-body-spacing' | '--cp-swatch-size' | '--cp-thumb-size' | '--cp-saturation-height'
+B034	ColorPicker	campo	x	number
+B034	ColorPicker	campo	y	number
+B034	ColorPicker	evento	onChange	—
+B034	ColorPicker	evento	onChangeEnd	—
+B034	ColorPicker	evento	onColorSwatchClick	—
+B034	ColorPicker	evento	onScrubEnd	—
+B034	ColorPicker	evento	onScrubStart	—
+B035	ColorSwatch	campo	children	React.ReactNode
+B035	ColorSwatch	campo	color	string
+B035	ColorSwatch	campo	component	React.ElementType
+B035	ColorSwatch	campo	radius	MantineRadius
+B035	ColorSwatch	campo	ref	any
+B035	ColorSwatch	campo	renderRoot	—
+B035	ColorSwatch	campo	root	'--cs-radius' | '--cs-size'
+B035	ColorSwatch	campo	size	—
+B035	ColorSwatch	campo	vars	ColorSwatchCssVariables
+B035	ColorSwatch	campo	varsResolver	—
+B035	ColorSwatch	campo	withShadow	boolean
+B040	Stat	campo	animate	boolean
+B040	Stat	campo	animationDuration	number
+B040	Stat	campo	children	React.ReactNode
+B040	Stat	campo	color	MantineColor
+B040	Stat	campo	compound	true
+B040	Stat	campo	decimalScale	number
+B040	Stat	campo	decimalSeparator	string
+B040	Stat	campo	decrease	string
+B040	Stat	campo	diff	number
+B040	Stat	campo	diffFormatter	—
+B040	Stat	campo	diffLabels	StatDiffLabels
+B040	Stat	campo	fixedDecimalScale	boolean
+B040	Stat	campo	format	string
+B040	Stat	campo	formatter	—
+B040	Stat	campo	icon	React.ReactNode
+B040	Stat	campo	increase	string
+B040	Stat	campo	label	React.ReactNode
+B040	Stat	campo	labels	StatDiffLabels
+B040	Stat	campo	loading	boolean
+B040	Stat	campo	neutral	string
+B040	Stat	campo	positiveDirection	StatDiffDirection
+B040	Stat	campo	prefix	React.ReactNode
+B040	Stat	campo	ref	HTMLDivElement
+B040	Stat	campo	root	'--stat-gap' | '--stat-value-fz' | '--stat-label-fz' | '--stat-diff-fz' | '--stat-icon-size'
+B040	Stat	campo	size	MantineSize
+B040	Stat	campo	staticComponents	—
+B040	Stat	campo	suffix	React.ReactNode
+B040	Stat	campo	thousandSeparator	string | boolean
+B040	Stat	campo	value	number | string
+B040	Stat	campo	vars	StatCssVariables
+B040	Stat	campo	withDiffIcon	boolean
+B040	Stat	campo	withIcon	boolean
+B040	Stat	evento	onFinish	—
+B040	Stat	evento	onTick	—
+B041	DataList	campo	children	React.ReactNode
+B041	DataList	campo	compound	true
+B041	DataList	campo	gap	MantineSpacing
+B041	DataList	campo	labelWidth	—
+B041	DataList	campo	orientation	'horizontal' | 'vertical'
+B041	DataList	campo	ref	HTMLDListElement
+B041	DataList	campo	root	'--data-list-fz' | '--data-list-lh' | '--data-list-gap' | '--data-list-label-width'
+B041	DataList	campo	size	MantineSize
+B041	DataList	campo	staticComponents	—
+B041	DataList	campo	vars	DataListCssVariables
+B041	DataList	campo	withDivider	boolean
+B043	Tree	campo	allowDrop	TreeAllowDrop | undefined
+B043	Tree	campo	allowRangeSelection	boolean | undefined
+B043	Tree	campo	anchorNode	string | null
+B043	Tree	campo	checkAllNodes	—
+B043	Tree	campo	checkNode	—
+B043	Tree	campo	checkOnSpace	boolean | undefined
+B043	Tree	campo	checkStrictly	boolean
+B043	Tree	campo	checked	boolean
+B043	Tree	campo	checkedState	—
+B043	Tree	campo	children	—
+B043	Tree	campo	className	string
+B043	Tree	campo	clearSelected	—
+B043	Tree	campo	clearSelectionOnOutsideClick	boolean
+B043	Tree	campo	collapse	—
+B043	Tree	campo	collapseAllNodes	—
+B043	Tree	campo	controller	TreeController
+B043	Tree	campo	currentDropTarget	HTMLElement | null
+B043	Tree	campo	currentTreeChecked	—
+B043	Tree	campo	data	—
+B043	Tree	campo	data-selected	boolean | undefined
+B043	Tree	campo	data-value	string
+B043	Tree	campo	deselect	—
+B043	Tree	campo	dragHandleProps	TreeDragHandleProps | undefined
+B043	Tree	campo	dragStateRef	—
+B043	Tree	campo	draggable	boolean
+B043	Tree	campo	draggedNode	string
+B043	Tree	campo	draggedValue	string | null
+B043	Tree	campo	elementProps	—
+B043	Tree	campo	expand	—
+B043	Tree	campo	expandAllNodes	—
+B043	Tree	campo	expandOnClick	boolean | undefined
+B043	Tree	campo	expandOnSpace	boolean | undefined
+B043	Tree	campo	expanded	boolean
+B043	Tree	campo	expandedState	TreeExpandedState
+B043	Tree	campo	flatValues	—
+B043	Tree	campo	getCheckedNodes	—
+B043	Tree	campo	getNodeLoadError	—
+B043	Tree	campo	getStyles	—
+B043	Tree	campo	hasChildren	boolean
+B043	Tree	campo	indeterminate	boolean
+B043	Tree	campo	initialCheckedState	—
+B043	Tree	campo	initialExpandedState	TreeExpandedState
+B043	Tree	campo	initialSelectedState	—
+B043	Tree	campo	initialize	—
+B043	Tree	campo	invalidateNode	—
+B043	Tree	campo	isExpanded	boolean
+B043	Tree	campo	isLoading	boolean
+B043	Tree	campo	isNodeChecked	—
+B043	Tree	campo	isNodeIndeterminate	—
+B043	Tree	campo	isNodeLoading	—
+B043	Tree	campo	isRoot	boolean
+B043	Tree	campo	isSubtree	boolean
+B043	Tree	campo	keepMounted	boolean | undefined
+B043	Tree	campo	label	React.ReactNode
+B043	Tree	campo	level	number
+B043	Tree	campo	levelOffset	MantineSpacing
+B043	Tree	campo	linesPath	—
+B043	Tree	campo	loadError	Error | null
+B043	Tree	campo	loadNode	—
+B043	Tree	campo	multiple	boolean
+B043	Tree	campo	node	TreeNodeData
+B043	Tree	campo	nodeProps	—
+B043	Tree	campo	nodeValue	string
+B043	Tree	campo	parent	string | null
+B043	Tree	campo	position	TreeDragDropPosition
+B043	Tree	campo	ref	HTMLUListElement
+B043	Tree	campo	renderNode	RenderNode | undefined
+B043	Tree	campo	result	—
+B043	Tree	campo	root	'--level-offset'
+B043	Tree	campo	rootIndex	number | undefined
+B043	Tree	campo	select	—
+B043	Tree	campo	selectOnClick	boolean | undefined
+B043	Tree	campo	selected	boolean
+B043	Tree	campo	selectedState	—
+B043	Tree	campo	setCheckedState	—
+B043	Tree	campo	setExpandedState	—
+B043	Tree	campo	setSelectedState	—
+B043	Tree	campo	style	React.CSSProperties
+B043	Tree	campo	tabIndex	number
+B043	Tree	campo	targetNode	string
+B043	Tree	campo	toggleExpanded	—
+B043	Tree	campo	toggleSelected	—
+B043	Tree	campo	tree	TreeController
+B043	Tree	campo	uncheckAllNodes	—
+B043	Tree	campo	uncheckNode	—
+B043	Tree	campo	value	string
+B043	Tree	campo	vars	TreeCssVariables
+B043	Tree	campo	withDragHandle	boolean | undefined
+B043	Tree	campo	withLines	boolean
+B043	Tree	evento	onCheckedStateChange	—
+B043	Tree	evento	onClick	—
+B043	Tree	evento	onDragDrop	—
+B043	Tree	evento	onDragEnd	—
+B043	Tree	evento	onDragLeave	—
+B043	Tree	evento	onDragOver	—
+B043	Tree	evento	onDragStart	—
+B043	Tree	evento	onDrop	—
+B043	Tree	evento	onExpandedStateChange	—
+B043	Tree	evento	onLoadChildren	—
+B043	Tree	evento	onMouseDown	—
+B043	Tree	evento	onNodeCollapse	—
+B043	Tree	evento	onNodeExpand	—
+B043	Tree	evento	onSelectedStateChange	—
+B044	ScrollArea	campo	checkForDefaultPrevented	boolean | undefined
+B044	ScrollArea	campo	content	number
+B044	ScrollArea	campo	cornerHeight	number
+B044	ScrollArea	campo	cornerWidth	number
+B044	ScrollArea	campo	displayName	string
+B044	ScrollArea	campo	forceMount	true
+B044	ScrollArea	campo	getStyles	—
+B044	ScrollArea	campo	hasThumb	boolean
+B044	ScrollArea	campo	offsetScrollbars	boolean | 'x' | 'y' | 'present'
+B044	ScrollArea	campo	orientation	'horizontal' | 'vertical'
+B044	ScrollArea	campo	overscrollBehavior	—
+B044	ScrollArea	campo	paddingEnd	number
+B044	ScrollArea	campo	paddingStart	number
+B044	ScrollArea	campo	ref	HTMLDivElement
+B044	ScrollArea	campo	root	'--scrollarea-scrollbar-size' | '--scrollarea-fade-size' | '--scrollarea-offset-size'
+B044	ScrollArea	campo	scrollFade	boolean | 'x' | 'y'
+B044	ScrollArea	campo	scrollFadeSize	number | string
+B044	ScrollArea	campo	scrollHideDelay	number
+B044	ScrollArea	campo	scrollbar	—
+B044	ScrollArea	campo	scrollbarSize	number | string
+B044	ScrollArea	campo	scrollbars	'x' | 'y' | 'xy' | false
+B044	ScrollArea	campo	size	number
+B044	ScrollArea	campo	sizes	Sizes
+B044	ScrollArea	campo	startScrollPosition	—
+B044	ScrollArea	campo	staticComponents	—
+B044	ScrollArea	campo	type	'auto' | 'always' | 'scroll' | 'hover' | 'never'
+B044	ScrollArea	campo	vars	ScrollAreaCssVariables
+B044	ScrollArea	campo	verticalScrollbarPosition	'left' | 'right'
+B044	ScrollArea	campo	viewport	number
+B044	ScrollArea	campo	viewportProps	—
+B044	ScrollArea	campo	viewportRef	—
+B044	ScrollArea	campo	x	number
+B044	ScrollArea	campo	y	number
+B044	ScrollArea	evento	onBottomReached	—
+B044	ScrollArea	evento	onDragScroll	—
+B044	ScrollArea	evento	onLeftReached	—
+B044	ScrollArea	evento	onOverflowChange	—
+B044	ScrollArea	evento	onResize	—
+B044	ScrollArea	evento	onRightReached	—
+B044	ScrollArea	evento	onScrollPositionChange	—
+B044	ScrollArea	evento	onSizesChange	—
+B044	ScrollArea	evento	onThumbChange	—
+B044	ScrollArea	evento	onThumbPointerDown	—
+B044	ScrollArea	evento	onThumbPointerUp	—
+B044	ScrollArea	evento	onThumbPositionChange	—
+B044	ScrollArea	evento	onTopReached	—
+B044	ScrollArea	evento	onWheelScroll	—
+B044	Scroller	campo	children	React.ReactNode
+B044	Scroller	campo	controlSize	string | number
+B044	Scroller	campo	draggable	boolean
+B044	Scroller	campo	edgeGradientColor	string
+B044	Scroller	campo	endControlIcon	React.ReactNode
+B044	Scroller	campo	endControlProps	—
+B044	Scroller	campo	ref	HTMLDivElement
+B044	Scroller	campo	root	'--scroller-control-size' | '--scroller-background-color'
+B044	Scroller	campo	scrollAmount	number
+B044	Scroller	campo	showEndControl	boolean
+B044	Scroller	campo	showStartControl	boolean
+B044	Scroller	campo	startControlIcon	React.ReactNode
+B044	Scroller	campo	startControlProps	—
+B044	Scroller	campo	vars	ScrollerCssVariables
+B049	Blockquote	campo	cite	React.ReactNode
+B049	Blockquote	campo	color	MantineColor
+B049	Blockquote	campo	icon	React.ReactNode
+B049	Blockquote	campo	iconSize	number | string
+B049	Blockquote	campo	radius	MantineRadius
+B049	Blockquote	campo	ref	HTMLQuoteElement
+B049	Blockquote	campo	root	'--bq-bg-light' | '--bq-bg-dark' | '--bq-bd' | '--bq-icon-size' | '--bq-radius' | '--bq-text-wrap'
+B049	Blockquote	campo	textWrap	'wrap' | 'nowrap' | 'balance' | 'pretty' | 'stable'
+B049	Blockquote	campo	vars	BlockquoteCssVariables
+B050	Code	campo	block	boolean
+B050	Code	campo	color	MantineColor
+B050	Code	campo	ref	HTMLElement
+B050	Code	campo	root	'--code-bg'
+B050	Code	campo	vars	CodeCssVariables
+B051	Kbd	campo	ref	HTMLElement
+B051	Kbd	campo	root	'--kbd-fz'
+B051	Kbd	campo	size	—
+B051	Kbd	campo	vars	KbdCssVariables
+B052	Highlight	campo	accentInsensitive	boolean
+B052	Highlight	campo	caseInsensitive	boolean
+B052	Highlight	campo	children	string
+B052	Highlight	campo	chunk	string
+B052	Highlight	campo	color	MantineColor | string
+B052	Highlight	campo	component	React.ElementType
+B052	Highlight	campo	highlight	—
+B052	Highlight	campo	highlightStyles	—
+B052	Highlight	campo	highlighted	boolean
+B052	Highlight	campo	ref	any
+B052	Highlight	campo	renderRoot	—
+B052	Highlight	campo	text	string
+B052	Highlight	campo	variant	TextVariant
+B052	Highlight	campo	wholeWord	boolean
+B052	Mark	campo	color	MantineColor | string | undefined
+B052	Mark	campo	defaultShade	number
+B052	Mark	campo	ref	HTMLElement
+B052	Mark	campo	root	'--mark-bg-dark' | '--mark-bg-light'
+B052	Mark	campo	theme	MantineTheme
+B052	Mark	campo	vars	MarkCssVariables
+B053	Spoiler	campo	controlRef	—
+B053	Spoiler	campo	defaultExpanded	boolean
+B053	Spoiler	campo	expanded	boolean
+B053	Spoiler	campo	hideAriaLabel	string
+B053	Spoiler	campo	hideLabel	React.ReactNode
+B053	Spoiler	campo	maxHeight	number
+B053	Spoiler	campo	ref	HTMLDivElement
+B053	Spoiler	campo	root	'--spoiler-transition-duration'
+B053	Spoiler	campo	showAriaLabel	string
+B053	Spoiler	campo	showLabel	React.ReactNode
+B053	Spoiler	campo	transitionDuration	number
+B053	Spoiler	campo	vars	SpoilerCssVariables
+B053	Spoiler	evento	onExpandedChange	—
+B056	NumberFormatter	campo	allowNegative	boolean
+B056	NumberFormatter	campo	decimalScale	number
+B056	NumberFormatter	campo	decimalSeparator	string
+B056	NumberFormatter	campo	fixedDecimalScale	boolean
+B056	NumberFormatter	campo	prefix	string
+B056	NumberFormatter	campo	suffix	string
+B056	NumberFormatter	campo	thousandSeparator	string | boolean
+B056	NumberFormatter	campo	thousandsGroupStyle	'thousand' | 'lakh' | 'wan' | 'none'
+B056	NumberFormatter	campo	value	number | string
+B059	QRCode	campo	bitData	—
+B059	QRCode	campo	boostEcc	boolean
+B059	QRCode	campo	border	number
+B059	QRCode	campo	color	MantineColor
+B059	QRCode	campo	data	—
+B059	QRCode	campo	ecc	'L' | 'M' | 'Q' | 'H'
+B059	QRCode	campo	errorCorrectionLevel	QRCodeErrorCorrectionLevel
+B059	QRCode	campo	invert	boolean
+B059	QRCode	campo	logo	React.ReactNode
+B059	QRCode	campo	margin	number
+B059	QRCode	campo	mask	int
+B059	QRCode	campo	maskPattern	number
+B059	QRCode	campo	matrix	—
+B059	QRCode	campo	maxVersion	number
+B059	QRCode	campo	minVersion	number
+B059	QRCode	campo	mode	QrSegmentMode
+B059	QRCode	campo	modules	—
+B059	QRCode	campo	numChars	int
+B059	QRCode	campo	ref	HTMLDivElement
+B059	QRCode	campo	root	'--qr-size' | '--qr-color'
+B059	QRCode	campo	size	number | string
+B059	QRCode	campo	types	—
+B059	QRCode	campo	value	string
+B059	QRCode	campo	vars	QRCodeCssVariables
+B059	QRCode	campo	version	number
+B059	QRCode	evento	onEncoded	—
+B059	QRCode	método	getData	—
+B059	QRCode	método	getModule	boolean
+B062	Persona	campo	avatar	AvatarProps | React.ReactNode
+B062	Persona	campo	children	React.ReactNode
+B062	Persona	campo	component	React.ElementType
+B062	Persona	campo	compound	true
+B062	Persona	campo	glyph	PersonaPresenceGlyph
+B062	Persona	campo	labels	PersonaPresenceLabels
+B062	Persona	campo	level	PersonaTextLevel
+B062	Persona	campo	name	string
+B062	Persona	campo	outOfOffice	boolean
+B062	Persona	campo	presence	'--persona-presence-color' | '--persona-presence-ring-color'
+B062	Persona	campo	presenceOnly	boolean
+B062	Persona	campo	processing	boolean
+B062	Persona	campo	quaternaryText	React.ReactNode
+B062	Persona	campo	radius	MantineRadius
+B062	Persona	campo	ref	HTMLSpanElement
+B062	Persona	campo	renderRoot	—
+B062	Persona	campo	root	'--persona-gap' | '--persona-presence-size' | '--persona-primary-fz' | '--persona-secondary-fz' | '--persona-presence-offset'
+B062	Persona	campo	secondaryText	React.ReactNode
+B062	Persona	campo	size	MantineSize
+B062	Persona	campo	staticComponents	—
+B062	Persona	campo	status	PersonaPresenceStatus
+B062	Persona	campo	tertiaryText	React.ReactNode
+B062	Persona	campo	textAlignment	'start' | 'center'
+B062	Persona	campo	textPosition	'after' | 'before' | 'below'
+B062	Persona	campo	variant	'filled' | 'outline'
+B062	Persona	campo	vars	PersonaCssVariables
+B062	Persona	campo	varsResolver	—
+B069	VisuallyHidden	campo	ref	HTMLSpanElement
+B071	Affix	campo	bottom	—
+B071	Affix	campo	left	—
+B071	Affix	campo	portalProps	BasePortalProps
+B071	Affix	campo	position	AffixPosition
+B071	Affix	campo	ref	HTMLDivElement
+B071	Affix	campo	right	—
+B071	Affix	campo	root	'--affix-z-index' | '--affix-top' | '--affix-left' | '--affix-bottom' | '--affix-right'
+B071	Affix	campo	top	—
+B071	Affix	campo	vars	AffixCssVariables
+B071	Affix	campo	withinPortal	boolean
+B071	Affix	campo	zIndex	—
+B073	AspectRatio	campo	ratio	number
+B073	AspectRatio	campo	ref	HTMLDivElement
+B073	AspectRatio	campo	root	'--ar-ratio'
+B073	AspectRatio	campo	vars	AspectRatioCssVariables
+E001	ActionIcon	campo	autoContrast	boolean
+E001	ActionIcon	campo	borderWidth	number | string
+E001	ActionIcon	campo	children	React.ReactNode
+E001	ActionIcon	campo	color	MantineColor
+E001	ActionIcon	campo	component	React.ElementType
+E001	ActionIcon	campo	data-disabled	boolean
+E001	ActionIcon	campo	disabled	boolean
+E001	ActionIcon	campo	gradient	MantineGradient
+E001	ActionIcon	campo	group	'--ai-border-width'
+E001	ActionIcon	campo	groupSection	'--section-radius' | '--section-bg' | '--section-color' | '--section-bd' | '--section-height' | '--section-padding-x' | '--section-fz'
+E001	ActionIcon	campo	loaderProps	LoaderProps
+E001	ActionIcon	campo	loading	boolean
+E001	ActionIcon	campo	orientation	'horizontal' | 'vertical'
+E001	ActionIcon	campo	radius	MantineRadius
+E001	ActionIcon	campo	ref	HTMLDivElement
+E001	ActionIcon	campo	renderRoot	—
+E001	ActionIcon	campo	root	'--ai-radius' | '--ai-size' | '--ai-bg' | '--ai-hover' | '--ai-hover-color' | '--ai-color' | '--ai-bd'
+E001	ActionIcon	campo	size	—
+E001	ActionIcon	campo	staticComponents	—
+E001	ActionIcon	campo	variant	ActionIconVariant
+E001	ActionIcon	campo	vars	ActionIconGroupSectionCssVariables
+E001	ActionIcon	campo	varsResolver	—
+E001	Button	campo	autoContrast	boolean
+E001	Button	campo	borderWidth	number | string
+E001	Button	campo	children	React.ReactNode
+E001	Button	campo	color	MantineColor | undefined
+E001	Button	campo	component	React.ElementType
+E001	Button	campo	data-disabled	boolean
+E001	Button	campo	disabled	boolean
+E001	Button	campo	fullWidth	boolean
+E001	Button	campo	gradient	MantineGradient
+E001	Button	campo	group	'--button-border-width'
+E001	Button	campo	groupSection	'--section-radius' | '--section-bg' | '--section-color' | '--section-bd' | '--section-height' | '--section-padding-x' | '--section-fz'
+E001	Button	campo	justify	—
+E001	Button	campo	leftSection	React.ReactNode
+E001	Button	campo	loaderProps	LoaderProps
+E001	Button	campo	loading	boolean
+E001	Button	campo	orientation	'horizontal' | 'vertical'
+E001	Button	campo	radius	MantineRadius
+E001	Button	campo	ref	HTMLDivElement
+E001	Button	campo	renderRoot	—
+E001	Button	campo	rightSection	React.ReactNode
+E001	Button	campo	root	—
+E001	Button	campo	size	ButtonSize
+E001	Button	campo	staticComponents	—
+E001	Button	campo	variant	ButtonVariant
+E001	Button	campo	vars	ButtonGroupSectionCssVariables
+E001	Button	campo	varsResolver	—
+E001	CloseButton	campo	children	React.ReactNode
+E001	CloseButton	campo	component	React.ElementType
+E001	CloseButton	campo	data-disabled	boolean
+E001	CloseButton	campo	disabled	boolean | undefined
+E001	CloseButton	campo	icon	React.ReactNode
+E001	CloseButton	campo	iconSize	number | string
+E001	CloseButton	campo	radius	MantineRadius
+E001	CloseButton	campo	ref	any
+E001	CloseButton	campo	renderRoot	—
+E001	CloseButton	campo	root	'--cb-icon-size' | '--cb-size' | '--cb-radius'
+E001	CloseButton	campo	size	string
+E001	CloseButton	campo	variant	CloseButtonVariant
+E001	CloseButton	campo	vars	CloseButtonCssVariables
+E001	CloseButton	campo	varsResolver	—
+E001	UnstyledButton	campo	component	React.ElementType
+E001	UnstyledButton	campo	ref	any
+E001	UnstyledButton	campo	renderRoot	—
+E002	Anchor	campo	component	React.ElementType
+E002	Anchor	campo	ref	any
+E002	Anchor	campo	renderRoot	—
+E002	Anchor	campo	underline	'always' | 'hover' | 'not-hover' | 'never'
+E002	Anchor	campo	variant	AnchorVariant
+E002	Anchor	campo	vars	AnchorCssVariables
+E002	Anchor	campo	varsResolver	—
+E002	NavLink	campo	active	boolean
+E002	NavLink	campo	autoContrast	boolean
+E002	NavLink	campo	children	React.ReactNode
+E002	NavLink	campo	childrenOffset	MantineSpacing
+E002	NavLink	campo	color	MantineColor
+E002	NavLink	campo	component	React.ElementType
+E002	NavLink	campo	defaultOpened	boolean
+E002	NavLink	campo	description	React.ReactNode
+E002	NavLink	campo	disableRightSectionRotation	boolean
+E002	NavLink	campo	disabled	boolean
+E002	NavLink	campo	keepMounted	boolean
+E002	NavLink	campo	label	React.ReactNode
+E002	NavLink	campo	leftSection	React.ReactNode
+E002	NavLink	campo	noWrap	boolean
+E002	NavLink	campo	opened	boolean
+E002	NavLink	campo	ref	any
+E002	NavLink	campo	renderRoot	—
+E002	NavLink	campo	rightSection	React.ReactNode
+E002	NavLink	campo	root	'--nl-color' | '--nl-bg' | '--nl-hover'
+E002	NavLink	campo	variant	NavLinkVariant
+E002	NavLink	campo	vars	NavLinkCssVariables
+E002	NavLink	campo	varsResolver	—
+E002	NavLink	evento	onChange	—
+E002	NavLink	evento	onClick	—
+E002	NavLink	evento	onKeyDown	—
+E003	Menu	campo	alignItemsLabels	'all' | 'with-indicators' | 'none'
+E003	Menu	campo	buttonRef	—
+E003	Menu	campo	checkIcon	React.ReactNode
+E003	Menu	campo	checked	boolean
+E003	Menu	campo	children	React.ReactNode
+E003	Menu	campo	className	string | undefined
+E003	Menu	campo	classNames	any
+E003	Menu	campo	clearSearchOnClose	boolean
+E003	Menu	campo	clickOutsideEvents	—
+E003	Menu	campo	closeDelay	number
+E003	Menu	campo	closeMenuOnClick	boolean | undefined
+E003	Menu	campo	closeOnClickOutside	boolean
+E003	Menu	campo	closeOnEscape	boolean
+E003	Menu	campo	closeOnItemClick	boolean
+E003	Menu	campo	color	MantineColor | undefined
+E003	Menu	campo	component	React.ElementType
+E003	Menu	campo	compound	true
+E003	Menu	campo	data-disabled	boolean
+E003	Menu	campo	dataDisabled	boolean | undefined
+E003	Menu	campo	defaultChecked	boolean
+E003	Menu	campo	defaultOpened	boolean
+E003	Menu	campo	defaultValue	string | null
+E003	Menu	campo	dir	'ltr' | 'rtl'
+E003	Menu	campo	disabled	boolean | undefined
+E003	Menu	campo	enabled	boolean
+E003	Menu	campo	getDropdown	—
+E003	Menu	campo	id	string
+E003	Menu	campo	indicator	React.ReactNode
+E003	Menu	campo	leftSection	React.ReactNode
+E003	Menu	campo	longPressDelay	number
+E003	Menu	campo	loop	boolean | undefined
+E003	Menu	campo	menuItemTabIndex	—
+E003	Menu	campo	offset	number | FloatingAxesOffsets
+E003	Menu	campo	openDelay	number
+E003	Menu	campo	opened	boolean
+E003	Menu	campo	others	—
+E003	Menu	campo	position	FloatingPosition
+E003	Menu	campo	ref	HTMLButtonElement
+E003	Menu	campo	refProp	string
+E003	Menu	campo	renderRoot	—
+E003	Menu	campo	returnFocus	boolean
+E003	Menu	campo	rightSection	React.ReactNode
+E003	Menu	campo	role	'menuitemcheckbox' | 'menuitemradio'
+E003	Menu	campo	safeAreaPolygon	boolean | SafePolygonOptions
+E003	Menu	campo	staticComponents	—
+E003	Menu	campo	style	any
+E003	Menu	campo	styles	any
+E003	Menu	campo	transitionProps	TransitionOverride
+E003	Menu	campo	trapFocus	boolean
+E003	Menu	campo	trigger	'click' | 'hover' | 'click-hover'
+E003	Menu	campo	value	string | null
+E003	Menu	campo	variant	string
+E003	Menu	campo	withInitialFocusPlaceholder	boolean
+E003	Menu	evento	onChange	—
+E003	Menu	evento	onClose	—
+E003	Menu	evento	onKeyDown	—
+E003	Menu	evento	onOpen	—
+E003	Menu	evento	onSelect	—
+E004	Burger	campo	color	MantineColor
+E004	Burger	campo	lineSize	string | number
+E004	Burger	campo	opened	boolean
+E004	Burger	campo	ref	HTMLButtonElement
+E004	Burger	campo	root	'--burger-color' | '--burger-size' | '--burger-line-size' | '--burger-transition-duration' | '--burger-transition-timing-function'
+E004	Burger	campo	size	—
+E004	Burger	campo	transitionDuration	number
+E004	Burger	campo	transitionTimingFunction	string
+E004	Burger	campo	vars	BurgerCssVariables
+E005	Breadcrumbs	campo	children	React.ReactNode
+E005	Breadcrumbs	campo	ref	HTMLDivElement
+E005	Breadcrumbs	campo	root	'--bc-separator-margin'
+E005	Breadcrumbs	campo	separator	React.ReactNode
+E005	Breadcrumbs	campo	separatorMargin	MantineSpacing
+E005	Breadcrumbs	campo	vars	BreadcrumbsCssVariables
+E006	Tabs	campo	activateTabWithKeyboard	boolean
+E006	Tabs	campo	allowTabDeactivation	boolean
+E006	Tabs	campo	autoContrast	boolean
+E006	Tabs	campo	children	React.ReactNode
+E006	Tabs	campo	color	MantineColor
+E006	Tabs	campo	compound	true
+E006	Tabs	campo	defaultValue	string | null
+E006	Tabs	campo	grow	boolean
+E006	Tabs	campo	id	string
+E006	Tabs	campo	inverted	boolean
+E006	Tabs	campo	justify	—
+E006	Tabs	campo	keepMounted	boolean
+E006	Tabs	campo	keepMountedMode	'activity' | 'display-none'
+E006	Tabs	campo	leftSection	React.ReactNode
+E006	Tabs	campo	loop	boolean
+E006	Tabs	campo	orientation	'vertical' | 'horizontal'
+E006	Tabs	campo	placement	'left' | 'right'
+E006	Tabs	campo	radius	MantineRadius
+E006	Tabs	campo	ref	HTMLButtonElement
+E006	Tabs	campo	rightSection	React.ReactNode
+E006	Tabs	campo	root	'--tabs-color' | '--tabs-radius'
+E006	Tabs	campo	staticComponents	—
+E006	Tabs	campo	value	string | null
+E006	Tabs	campo	variant	TabsVariant
+E006	Tabs	campo	vars	TabsCssVariables
+E006	Tabs	evento	onChange	—
+E007	Pagination	campo	action	'onNext' | 'onPrevious' | 'onFirst' | 'onLast'
+E007	Pagination	campo	active	boolean
+E007	Pagination	campo	autoContrast	boolean
+E007	Pagination	campo	boundaries	number
+E007	Pagination	campo	children	React.ReactNode
+E007	Pagination	campo	className	string | undefined
+E007	Pagination	campo	color	MantineColor
+E007	Pagination	campo	component	React.ElementType
+E007	Pagination	campo	compound	true
+E007	Pagination	campo	defaultValue	number
+E007	Pagination	campo	disabled	boolean
+E007	Pagination	campo	dotsIcon	PaginationIcon
+E007	Pagination	campo	firstIcon	PaginationIcon
+E007	Pagination	campo	formatLabel	PaginationFormatLabel
+E007	Pagination	campo	gap	MantineSpacing
+E007	Pagination	campo	getControlProps	—
+E007	Pagination	campo	getItemProps	—
+E007	Pagination	campo	hideWithOnePage	boolean
+E007	Pagination	campo	icon	—
+E007	Pagination	campo	lastIcon	PaginationIcon
+E007	Pagination	campo	layout	'default' | 'responsive'
+E007	Pagination	campo	name	string
+E007	Pagination	campo	nextIcon	PaginationIcon
+E007	Pagination	campo	page	number
+E007	Pagination	campo	path	string
+E007	Pagination	campo	previousIcon	PaginationIcon
+E007	Pagination	campo	radius	MantineRadius
+E007	Pagination	campo	ref	HTMLButtonElement
+E007	Pagination	campo	renderRoot	—
+E007	Pagination	campo	root	'--pagination-control-size' | '--pagination-control-radius' | '--pagination-control-fz' | '--pagination-active-bg' | '--pagination-active-color'
+E007	Pagination	campo	siblings	number
+E007	Pagination	campo	size	—
+E007	Pagination	campo	startValue	number
+E007	Pagination	campo	staticComponents	—
+E007	Pagination	campo	stroke	any
+E007	Pagination	campo	style	React.CSSProperties
+E007	Pagination	campo	total	number
+E007	Pagination	campo	totalPages	number
+E007	Pagination	campo	type	'next' | 'previous'
+E007	Pagination	campo	value	number
+E007	Pagination	campo	vars	PaginationRootCssVariables
+E007	Pagination	campo	withControls	boolean
+E007	Pagination	campo	withEdges	boolean
+E007	Pagination	campo	withPadding	boolean
+E007	Pagination	campo	withPages	boolean
+E007	Pagination	evento	onChange	—
+E007	Pagination	evento	onFirstPage	—
+E007	Pagination	evento	onLastPage	—
+E007	Pagination	evento	onNextPage	—
+E007	Pagination	evento	onPreviousPage	—
+E008	ThemeIcon	campo	autoContrast	boolean
+E008	ThemeIcon	campo	children	React.ReactNode
+E008	ThemeIcon	campo	color	MantineColor
+E008	ThemeIcon	campo	gradient	MantineGradient
+E008	ThemeIcon	campo	radius	MantineRadius
+E008	ThemeIcon	campo	ref	HTMLDivElement
+E008	ThemeIcon	campo	root	'--ti-radius' | '--ti-size' | '--ti-bg' | '--ti-color' | '--ti-bd'
+E008	ThemeIcon	campo	size	—
+E008	ThemeIcon	campo	variant	ThemeIconVariant
+E008	ThemeIcon	campo	vars	ThemeIconCssVariables
+E009	Text	campo	component	React.ElementType
+E009	Text	campo	gradient	MantineGradient
+E009	Text	campo	inherit	boolean
+E009	Text	campo	inline	boolean
+E009	Text	campo	lineClamp	number
+E009	Text	campo	ref	any
+E009	Text	campo	renderRoot	—
+E009	Text	campo	root	'--text-gradient' | '--text-line-clamp' | '--text-fz' | '--text-lh' | '--text-text-wrap'
+E009	Text	campo	size	MantineFontSize | MantineLineHeight
+E009	Text	campo	span	boolean
+E009	Text	campo	textWrap	'wrap' | 'nowrap' | 'balance' | 'pretty' | 'stable'
+E009	Text	campo	truncate	TextTruncate
+E009	Text	campo	variant	TextVariant
+E009	Text	campo	vars	TextCssVariables
+E009	Text	campo	varsResolver	—
+E009	Title	campo	fontSize	string
+E009	Title	campo	fontWeight	string
+E009	Title	campo	lineClamp	number
+E009	Title	campo	lineHeight	string
+E009	Title	campo	order	TitleOrder
+E009	Title	campo	ref	HTMLHeadingElement
+E009	Title	campo	root	'--title-fw' | '--title-lh' | '--title-fz' | '--title-line-clamp' | '--title-text-wrap'
+E009	Title	campo	size	TitleSize
+E009	Title	campo	textWrap	'wrap' | 'nowrap' | 'balance' | 'pretty' | 'stable'
+E009	Title	campo	vars	TitleCssVariables
+E009	Typography	campo	ref	HTMLDivElement
+E010	BackgroundImage	campo	component	React.ElementType
+E010	BackgroundImage	campo	radius	MantineRadius
+E010	BackgroundImage	campo	ref	any
+E010	BackgroundImage	campo	renderRoot	—
+E010	BackgroundImage	campo	root	'--bi-radius'
+E010	BackgroundImage	campo	src	string
+E010	BackgroundImage	campo	vars	BackgroundImageCssVariables
+E010	BackgroundImage	campo	varsResolver	—
+E010	Image	campo	component	React.ElementType
+E010	Image	campo	fallbackSrc	string
+E010	Image	campo	fit	—
+E010	Image	campo	radius	MantineRadius
+E010	Image	campo	ref	any
+E010	Image	campo	renderRoot	—
+E010	Image	campo	root	'--image-radius' | '--image-object-fit'
+E010	Image	campo	src	any
+E010	Image	campo	vars	ImageCssVariables
+E010	Image	campo	varsResolver	—
+E010	Image	evento	onError	—
+E011	Avatar	campo	allowedInitialsColors	—
+E011	Avatar	campo	alt	string
+E011	Avatar	campo	autoContrast	boolean
+E011	Avatar	campo	children	React.ReactNode
+E011	Avatar	campo	color	MantineColor | 'initials'
+E011	Avatar	campo	component	React.ElementType
+E011	Avatar	campo	gradient	MantineGradient
+E011	Avatar	campo	group	'--ag-spacing'
+E011	Avatar	campo	imageProps	—
+E011	Avatar	campo	name	string
+E011	Avatar	campo	radius	MantineRadius
+E011	Avatar	campo	ref	HTMLDivElement
+E011	Avatar	campo	renderRoot	—
+E011	Avatar	campo	root	'--avatar-size' | '--avatar-radius' | '--avatar-bg' | '--avatar-color' | '--avatar-bd'
+E011	Avatar	campo	size	—
+E011	Avatar	campo	spacing	MantineSpacing
+E011	Avatar	campo	src	string | null
+E011	Avatar	campo	staticComponents	—
+E011	Avatar	campo	variant	AvatarVariant
+E011	Avatar	campo	vars	AvatarGroupCssVariables
+E011	Avatar	campo	varsResolver	—
+E012	Divider	campo	color	MantineColor
+E012	Divider	campo	label	React.ReactNode
+E012	Divider	campo	labelPosition	'left' | 'center' | 'right'
+E012	Divider	campo	orientation	'horizontal' | 'vertical'
+E012	Divider	campo	ref	HTMLDivElement
+E012	Divider	campo	root	'--divider-color' | '--divider-border-style' | '--divider-size'
+E012	Divider	campo	size	—
+E012	Divider	campo	variant	DividerVariant
+E012	Divider	campo	vars	DividerCssVariables
+E013	Card	campo	children	React.ReactNode
+E013	Card	campo	component	React.ElementType
+E013	Card	campo	compound	true
+E013	Card	campo	inheritPadding	boolean
+E013	Card	campo	orientation	'horizontal' | 'vertical'
+E013	Card	campo	padding	MantineSpacing
+E013	Card	campo	radius	MantineRadius
+E013	Card	campo	ref	any
+E013	Card	campo	renderRoot	—
+E013	Card	campo	root	'--card-padding'
+E013	Card	campo	shadow	MantineShadow
+E013	Card	campo	staticComponents	—
+E013	Card	campo	vars	CardCssVariables
+E013	Card	campo	varsResolver	—
+E013	Card	campo	withBorder	boolean
+E014	List	campo	center	boolean
+E014	List	campo	children	React.ReactNode
+E014	List	campo	compound	true
+E014	List	campo	icon	React.ReactNode
+E014	List	campo	listStyleType	—
+E014	List	campo	ref	HTMLUListElement
+E014	List	campo	reversed	boolean
+E014	List	campo	root	'--list-fz' | '--list-lh' | '--list-spacing'
+E014	List	campo	size	MantineSize
+E014	List	campo	spacing	MantineSpacing
+E014	List	campo	start	number
+E014	List	campo	staticComponents	—
+E014	List	campo	type	'ordered' | 'unordered'
+E014	List	campo	vars	ListCssVariables
+E014	List	campo	withPadding	boolean
+E015	Table	campo	body	—
+E015	Table	campo	borderColor	MantineColor
+E015	Table	campo	caption	string
+E015	Table	campo	captionSide	'top' | 'bottom'
+E015	Table	campo	columnBorder	true
+E015	Table	campo	compound	true
+E015	Table	campo	data	TableData
+E015	Table	campo	foot	—
+E015	Table	campo	head	—
+E015	Table	campo	highlightOnHover	boolean
+E015	Table	campo	highlightOnHoverColor	MantineColor
+E015	Table	campo	horizontalSpacing	MantineSpacing
+E015	Table	campo	layout	—
+E015	Table	campo	maxHeight	—
+E015	Table	campo	minWidth	—
+E015	Table	campo	ref	HTMLTableSectionElement
+E015	Table	campo	rowBorder	true
+E015	Table	campo	scrollAreaProps	ScrollAreaProps
+E015	Table	campo	scrollContainer	'--table-min-width' | '--table-max-height' | '--table-overflow'
+E015	Table	campo	staticComponents	—
+E015	Table	campo	stickyHeader	boolean
+E015	Table	campo	stickyHeaderOffset	number | string
+E015	Table	campo	striped	boolean | 'odd' | 'even'
+E015	Table	campo	stripedColor	MantineColor
+E015	Table	campo	table	—
+E015	Table	campo	tabularNums	boolean
+E015	Table	campo	type	'native' | 'scrollarea'
+E015	Table	campo	variant	TableVariant
+E015	Table	campo	vars	TableScrollContainerCssVariables
+E015	Table	campo	verticalSpacing	MantineSpacing
+E015	Table	campo	withColumnBorders	boolean
+E015	Table	campo	withRowBorders	boolean
+E015	Table	campo	withTableBorder	boolean
+E017	InputBase	campo	component	React.ElementType
+E017	InputBase	campo	multiline	boolean
+E017	InputBase	campo	ref	any
+E017	InputBase	campo	renderRoot	—
+E017	InputBase	campo	variant	InputVariant
+E017	InputBase	campo	withAria	boolean
+E017	InputBase	campo	wrapperProps	—
+E018	Fieldset	campo	legend	React.ReactNode
+E018	Fieldset	campo	radius	MantineRadius
+E018	Fieldset	campo	ref	HTMLFieldSetElement
+E018	Fieldset	campo	root	'--fieldset-radius'
+E018	Fieldset	campo	variant	FieldsetVariant
+E018	Fieldset	campo	vars	FieldsetCSSVariables
+E019	Input	campo	about	string | undefined
+E019	Input	campo	accessKey	string | undefined
+E019	Input	campo	aria-activedescendant	string | undefined
+E019	Input	campo	aria-atomic	—
+E019	Input	campo	aria-autocomplete	"none" | "inline" | "list" | "both" | undefined
+E019	Input	campo	aria-braillelabel	string | undefined
+E019	Input	campo	aria-brailleroledescription	string | undefined
+E019	Input	campo	aria-busy	—
+E019	Input	campo	aria-checked	boolean | "false" | "mixed" | "true" | undefined
+E019	Input	campo	aria-colcount	number | undefined
+E019	Input	campo	aria-colindex	number | undefined
+E019	Input	campo	aria-colindextext	string | undefined
+E019	Input	campo	aria-colspan	number | undefined
+E019	Input	campo	aria-controls	string | undefined
+E019	Input	campo	aria-current	boolean | "false" | "true" | "page" | "step" | "location" | "date" | "time" | undefined
+E019	Input	campo	aria-describedby	string | undefined
+E019	Input	campo	aria-description	string | undefined
+E019	Input	campo	aria-details	string | undefined
+E019	Input	campo	aria-disabled	—
+E019	Input	campo	aria-dropeffect	"none" | "copy" | "execute" | "link" | "move" | "popup" | undefined
+E019	Input	campo	aria-errormessage	string | undefined
+E019	Input	campo	aria-expanded	—
+E019	Input	campo	aria-flowto	string | undefined
+E019	Input	campo	aria-grabbed	—
+E019	Input	campo	aria-haspopup	boolean | "false" | "true" | "menu" | "listbox" | "tree" | "grid" | "dialog" | undefined
+E019	Input	campo	aria-hidden	—
+E019	Input	campo	aria-invalid	boolean | "false" | "true" | "grammar" | "spelling" | undefined
+E019	Input	campo	aria-keyshortcuts	string | undefined
+E019	Input	campo	aria-label	string | undefined
+E019	Input	campo	aria-labelledby	string | undefined
+E019	Input	campo	aria-level	number | undefined
+E019	Input	campo	aria-live	"off" | "assertive" | "polite" | undefined
+E019	Input	campo	aria-modal	—
+E019	Input	campo	aria-multiline	—
+E019	Input	campo	aria-multiselectable	—
+E019	Input	campo	aria-orientation	"horizontal" | "vertical" | undefined
+E019	Input	campo	aria-owns	string | undefined
+E019	Input	campo	aria-placeholder	string | undefined
+E019	Input	campo	aria-posinset	number | undefined
+E019	Input	campo	aria-pressed	boolean | "false" | "mixed" | "true" | undefined
+E019	Input	campo	aria-readonly	—
+E019	Input	campo	aria-relevant	"additions" | "additions removals" | "additions text" | "all" | "removals" | "removals additions" | "removals text" | "text" | "text additions" | "text removals" | undefined
+E019	Input	campo	aria-required	—
+E019	Input	campo	aria-roledescription	string | undefined
+E019	Input	campo	aria-rowcount	number | undefined
+E019	Input	campo	aria-rowindex	number | undefined
+E019	Input	campo	aria-rowindextext	string | undefined
+E019	Input	campo	aria-rowspan	number | undefined
+E019	Input	campo	aria-selected	—
+E019	Input	campo	aria-setsize	number | undefined
+E019	Input	campo	aria-sort	"none" | "ascending" | "descending" | "other" | undefined
+E019	Input	campo	aria-valuemax	number | undefined
+E019	Input	campo	aria-valuemin	number | undefined
+E019	Input	campo	aria-valuenow	number | undefined
+E019	Input	campo	aria-valuetext	string | undefined
+E019	Input	campo	attributes	—
+E019	Input	campo	autoCapitalize	—
+E019	Input	campo	autoCorrect	string | undefined
+E019	Input	campo	autoFocus	boolean | undefined
+E019	Input	campo	autoSave	string | undefined
+E019	Input	campo	children	—
+E019	Input	campo	className	string | undefined
+E019	Input	campo	classNames	—
+E019	Input	campo	color	string | undefined
+E019	Input	campo	component	React.ElementType
+E019	Input	campo	content	string | undefined
+E019	Input	campo	contentEditable	—
+E019	Input	campo	contextMenu	string | undefined
+E019	Input	campo	ctx	InputStylesCtx
+E019	Input	campo	dangerouslySetInnerHTML	—
+E019	Input	campo	datatype	string | undefined
+E019	Input	campo	defaultChecked	boolean | undefined
+E019	Input	campo	defaultValue	—
+E019	Input	campo	description	'--input-description-size'
+E019	Input	campo	descriptionProps	—
+E019	Input	campo	dir	string | undefined
+E019	Input	campo	disabled	boolean | undefined
+E019	Input	campo	draggable	—
+E019	Input	campo	enterKeyHint	"enter" | "done" | "go" | "next" | "previous" | "search" | "send" | undefined
+E019	Input	campo	error	'--input-error-size'
+E019	Input	campo	errorProps	—
+E019	Input	campo	exportparts	string | undefined
+E019	Input	campo	hasDescription	boolean
+E019	Input	campo	hasError	boolean
+E019	Input	campo	hidden	boolean | undefined
+E019	Input	campo	id	string | undefined
+E019	Input	campo	inert	boolean | undefined
+E019	Input	campo	inlist	any
+E019	Input	campo	inputContainer	—
+E019	Input	campo	inputMode	"none" | "text" | "tel" | "url" | "email" | "numeric" | "decimal" | "search" | undefined
+E019	Input	campo	inputProps	—
+E019	Input	campo	inputSize	string
+E019	Input	campo	inputWrapperOrder	—
+E019	Input	campo	is	string | undefined
+E019	Input	campo	itemID	string | undefined
+E019	Input	campo	itemProp	string | undefined
+E019	Input	campo	itemRef	string | undefined
+E019	Input	campo	itemScope	boolean | undefined
+E019	Input	campo	itemType	string | undefined
+E019	Input	campo	key	—
+E019	Input	campo	label	'--input-asterisk-color' | '--input-label-size'
+E019	Input	campo	labelElement	'label' | 'div'
+E019	Input	campo	labelProps	—
+E019	Input	campo	lang	string | undefined
+E019	Input	campo	leftSection	React.ReactNode
+E019	Input	campo	leftSectionPointerEvents	—
+E019	Input	campo	leftSectionProps	—
+E019	Input	campo	leftSectionWidth	—
+E019	Input	campo	loaderProps	LoaderProps
+E019	Input	campo	loading	boolean
+E019	Input	campo	loadingPosition	'left' | 'right'
+E019	Input	campo	mod	—
+E019	Input	campo	multiline	boolean
+E019	Input	campo	nonce	string | undefined
+E019	Input	campo	offsetBottom	boolean | undefined
+E019	Input	campo	offsetTop	boolean | undefined
+E019	Input	campo	part	string | undefined
+E019	Input	campo	pointer	boolean
+E019	Input	campo	popover	—
+E019	Input	campo	popoverTarget	string | undefined
+E019	Input	campo	popoverTargetAction	"toggle" | "show" | "hide" | undefined
+E019	Input	campo	prefix	string | undefined
+E019	Input	campo	property	string | undefined
+E019	Input	campo	radioGroup	string | undefined
+E019	Input	campo	radius	MantineRadius
+E019	Input	campo	ref	HTMLParagraphElement
+E019	Input	campo	rel	string | undefined
+E019	Input	campo	renderRoot	—
+E019	Input	campo	required	boolean | undefined
+E019	Input	campo	resource	string | undefined
+E019	Input	campo	results	number | undefined
+E019	Input	campo	rev	string | undefined
+E019	Input	campo	rightSection	React.ReactNode
+E019	Input	campo	rightSectionPointerEvents	—
+E019	Input	campo	rightSectionProps	—
+E019	Input	campo	rightSectionWidth	—
+E019	Input	campo	role	—
+E019	Input	campo	rootRef	—
+E019	Input	campo	security	string | undefined
+E019	Input	campo	size	MantineSize | string | undefined
+E019	Input	campo	slot	string | undefined
+E019	Input	campo	spellCheck	—
+E019	Input	campo	staticComponents	—
+E019	Input	campo	style	—
+E019	Input	campo	styles	—
+E019	Input	campo	success	'--input-success-size'
+E019	Input	campo	successProps	—
+E019	Input	campo	suppressContentEditableWarning	boolean | undefined
+E019	Input	campo	suppressHydrationWarning	boolean | undefined
+E019	Input	campo	tabIndex	number | undefined
+E019	Input	campo	title	string | undefined
+E019	Input	campo	translate	"yes" | "no" | undefined
+E019	Input	campo	typeof	string | undefined
+E019	Input	campo	unselectable	"on" | "off" | undefined
+E019	Input	campo	unstyled	boolean | undefined
+E019	Input	campo	variant	string | undefined
+E019	Input	campo	vars	InputDescriptionCssVariables
+E019	Input	campo	varsResolver	—
+E019	Input	campo	vocab	string | undefined
+E019	Input	campo	withAria	boolean
+E019	Input	campo	withAsterisk	boolean | undefined
+E019	Input	campo	withErrorStyles	boolean
+E019	Input	campo	withSuccessStyles	boolean
+E019	Input	campo	wrapper	—
+E019	Input	campo	wrapperProps	WrapperProps
+E019	Input	evento	onAbort	—
+E019	Input	evento	onAbortCapture	—
+E019	Input	evento	onAnimationEnd	—
+E019	Input	evento	onAnimationEndCapture	—
+E019	Input	evento	onAnimationIteration	—
+E019	Input	evento	onAnimationIterationCapture	—
+E019	Input	evento	onAnimationStart	—
+E019	Input	evento	onAnimationStartCapture	—
+E019	Input	evento	onAuxClick	—
+E019	Input	evento	onAuxClickCapture	—
+E019	Input	evento	onBeforeInput	—
+E019	Input	evento	onBeforeInputCapture	—
+E019	Input	evento	onBeforeToggle	—
+E019	Input	evento	onBlur	—
+E019	Input	evento	onBlurCapture	—
+E019	Input	evento	onCanPlay	—
+E019	Input	evento	onCanPlayCapture	—
+E019	Input	evento	onCanPlayThrough	—
+E019	Input	evento	onCanPlayThroughCapture	—
+E019	Input	evento	onChange	—
+E019	Input	evento	onChangeCapture	—
+E019	Input	evento	onClick	—
+E019	Input	evento	onClickCapture	—
+E019	Input	evento	onCompositionEnd	—
+E019	Input	evento	onCompositionEndCapture	—
+E019	Input	evento	onCompositionStart	—
+E019	Input	evento	onCompositionStartCapture	—
+E019	Input	evento	onCompositionUpdate	—
+E019	Input	evento	onCompositionUpdateCapture	—
+E019	Input	evento	onContextMenu	—
+E019	Input	evento	onContextMenuCapture	—
+E019	Input	evento	onCopy	—
+E019	Input	evento	onCopyCapture	—
+E019	Input	evento	onCut	—
+E019	Input	evento	onCutCapture	—
+E019	Input	evento	onDoubleClick	—
+E019	Input	evento	onDoubleClickCapture	—
+E019	Input	evento	onDrag	—
+E019	Input	evento	onDragCapture	—
+E019	Input	evento	onDragEnd	—
+E019	Input	evento	onDragEndCapture	—
+E019	Input	evento	onDragEnter	—
+E019	Input	evento	onDragEnterCapture	—
+E019	Input	evento	onDragExit	—
+E019	Input	evento	onDragExitCapture	—
+E019	Input	evento	onDragLeave	—
+E019	Input	evento	onDragLeaveCapture	—
+E019	Input	evento	onDragOver	—
+E019	Input	evento	onDragOverCapture	—
+E019	Input	evento	onDragStart	—
+E019	Input	evento	onDragStartCapture	—
+E019	Input	evento	onDrop	—
+E019	Input	evento	onDropCapture	—
+E019	Input	evento	onDurationChange	—
+E019	Input	evento	onDurationChangeCapture	—
+E019	Input	evento	onEmptied	—
+E019	Input	evento	onEmptiedCapture	—
+E019	Input	evento	onEncrypted	—
+E019	Input	evento	onEncryptedCapture	—
+E019	Input	evento	onEnded	—
+E019	Input	evento	onEndedCapture	—
+E019	Input	evento	onError	—
+E019	Input	evento	onErrorCapture	—
+E019	Input	evento	onFocus	—
+E019	Input	evento	onFocusCapture	—
+E019	Input	evento	onGotPointerCapture	—
+E019	Input	evento	onGotPointerCaptureCapture	—
+E019	Input	evento	onInput	—
+E019	Input	evento	onInputCapture	—
+E019	Input	evento	onInvalid	—
+E019	Input	evento	onInvalidCapture	—
+E019	Input	evento	onKeyDown	—
+E019	Input	evento	onKeyDownCapture	—
+E019	Input	evento	onKeyPress	—
+E019	Input	evento	onKeyPressCapture	—
+E019	Input	evento	onKeyUp	—
+E019	Input	evento	onKeyUpCapture	—
+E019	Input	evento	onLoad	—
+E019	Input	evento	onLoadCapture	—
+E019	Input	evento	onLoadStart	—
+E019	Input	evento	onLoadStartCapture	—
+E019	Input	evento	onLoadedData	—
+E019	Input	evento	onLoadedDataCapture	—
+E019	Input	evento	onLoadedMetadata	—
+E019	Input	evento	onLoadedMetadataCapture	—
+E019	Input	evento	onLostPointerCapture	—
+E019	Input	evento	onLostPointerCaptureCapture	—
+E019	Input	evento	onMouseDown	—
+E019	Input	evento	onMouseDownCapture	—
+E019	Input	evento	onMouseEnter	—
+E019	Input	evento	onMouseLeave	—
+E019	Input	evento	onMouseMove	—
+E019	Input	evento	onMouseMoveCapture	—
+E019	Input	evento	onMouseOut	—
+E019	Input	evento	onMouseOutCapture	—
+E019	Input	evento	onMouseOver	—
+E019	Input	evento	onMouseOverCapture	—
+E019	Input	evento	onMouseUp	—
+E019	Input	evento	onMouseUpCapture	—
+E019	Input	evento	onPaste	—
+E019	Input	evento	onPasteCapture	—
+E019	Input	evento	onPause	—
+E019	Input	evento	onPauseCapture	—
+E019	Input	evento	onPlay	—
+E019	Input	evento	onPlayCapture	—
+E019	Input	evento	onPlaying	—
+E019	Input	evento	onPlayingCapture	—
+E019	Input	evento	onPointerCancel	—
+E019	Input	evento	onPointerCancelCapture	—
+E019	Input	evento	onPointerDown	—
+E019	Input	evento	onPointerDownCapture	—
+E019	Input	evento	onPointerEnter	—
+E019	Input	evento	onPointerLeave	—
+E019	Input	evento	onPointerMove	—
+E019	Input	evento	onPointerMoveCapture	—
+E019	Input	evento	onPointerOut	—
+E019	Input	evento	onPointerOutCapture	—
+E019	Input	evento	onPointerOver	—
+E019	Input	evento	onPointerOverCapture	—
+E019	Input	evento	onPointerUp	—
+E019	Input	evento	onPointerUpCapture	—
+E019	Input	evento	onProgress	—
+E019	Input	evento	onProgressCapture	—
+E019	Input	evento	onRateChange	—
+E019	Input	evento	onRateChangeCapture	—
+E019	Input	evento	onReset	—
+E019	Input	evento	onResetCapture	—
+E019	Input	evento	onScroll	—
+E019	Input	evento	onScrollCapture	—
+E019	Input	evento	onScrollEnd	—
+E019	Input	evento	onScrollEndCapture	—
+E019	Input	evento	onSeeked	—
+E019	Input	evento	onSeekedCapture	—
+E019	Input	evento	onSeeking	—
+E019	Input	evento	onSeekingCapture	—
+E019	Input	evento	onSelect	—
+E019	Input	evento	onSelectCapture	—
+E019	Input	evento	onStalled	—
+E019	Input	evento	onStalledCapture	—
+E019	Input	evento	onSubmit	—
+E019	Input	evento	onSubmitCapture	—
+E019	Input	evento	onSuspend	—
+E019	Input	evento	onSuspendCapture	—
+E019	Input	evento	onTimeUpdate	—
+E019	Input	evento	onTimeUpdateCapture	—
+E019	Input	evento	onToggle	—
+E019	Input	evento	onTouchCancel	—
+E019	Input	evento	onTouchCancelCapture	—
+E019	Input	evento	onTouchEnd	—
+E019	Input	evento	onTouchEndCapture	—
+E019	Input	evento	onTouchMove	—
+E019	Input	evento	onTouchMoveCapture	—
+E019	Input	evento	onTouchStart	—
+E019	Input	evento	onTouchStartCapture	—
+E019	Input	evento	onTransitionCancel	—
+E019	Input	evento	onTransitionCancelCapture	—
+E019	Input	evento	onTransitionEnd	—
+E019	Input	evento	onTransitionEndCapture	—
+E019	Input	evento	onTransitionRun	—
+E019	Input	evento	onTransitionRunCapture	—
+E019	Input	evento	onTransitionStart	—
+E019	Input	evento	onTransitionStartCapture	—
+E019	Input	evento	onVolumeChange	—
+E019	Input	evento	onVolumeChangeCapture	—
+E019	Input	evento	onWaiting	—
+E019	Input	evento	onWaitingCapture	—
+E019	Input	evento	onWheel	—
+E019	Input	evento	onWheelCapture	—
+E019	TextInput	campo	ref	HTMLInputElement
+E019	TextInput	campo	variant	InputVariant
+E020	Textarea	campo	autosize	boolean
+E020	Textarea	campo	bottomSection	React.ReactNode
+E020	Textarea	campo	bottomSectionProps	—
+E020	Textarea	campo	height	number
+E020	Textarea	campo	maxRows	number
+E020	Textarea	campo	minRows	number
+E020	Textarea	campo	ref	HTMLTextAreaElement
+E020	Textarea	campo	resize	—
+E020	Textarea	campo	style	—
+E022	PasswordInput	campo	defaultVisible	boolean
+E022	PasswordInput	campo	ref	HTMLInputElement
+E022	PasswordInput	campo	reveal	boolean
+E022	PasswordInput	campo	root	'--psi-icon-size' | '--psi-button-size'
+E022	PasswordInput	campo	variant	InputVariant
+E022	PasswordInput	campo	vars	PasswordInputCssVariables
+E022	PasswordInput	campo	visibilityToggleButtonProps	—
+E022	PasswordInput	campo	visibilityToggleFocusable	boolean
+E022	PasswordInput	campo	visibilityToggleIcon	—
+E022	PasswordInput	campo	visible	boolean
+E022	PasswordInput	evento	onVisibilityChange	—
+E023	NumberInput	campo	allowDecimal	boolean
+E023	NumberInput	campo	allowLeadingZeros	boolean
+E023	NumberInput	campo	allowNegative	boolean
+E023	NumberInput	campo	allowedDecimalSeparators	—
+E023	NumberInput	campo	clampBehavior	'strict' | 'blur' | 'none'
+E023	NumberInput	campo	controls	'--ni-chevron-size'
+E023	NumberInput	campo	decimalScale	number
+E023	NumberInput	campo	decimalSeparator	string
+E023	NumberInput	campo	decrement	—
+E023	NumberInput	campo	defaultValue	—
+E023	NumberInput	campo	direction	'up' | 'down'
+E023	NumberInput	campo	displayName	string
+E023	NumberInput	campo	fixedDecimalScale	boolean
+E023	NumberInput	campo	handlersRef	—
+E023	NumberInput	campo	hideControls	boolean
+E023	NumberInput	campo	increment	—
+E023	NumberInput	campo	isAllowed	—
+E023	NumberInput	campo	largeStep	—
+E023	NumberInput	campo	max	—
+E023	NumberInput	campo	min	—
+E023	NumberInput	campo	prefix	string
+E023	NumberInput	campo	ref	HTMLInputElement
+E023	NumberInput	campo	selectAllOnFocus	boolean
+E023	NumberInput	campo	signature	—
+E023	NumberInput	campo	smallStep	—
+E023	NumberInput	campo	startValue	—
+E023	NumberInput	campo	step	—
+E023	NumberInput	campo	stepHoldDelay	number
+E023	NumberInput	campo	stepHoldInterval	—
+E023	NumberInput	campo	suffix	string
+E023	NumberInput	campo	thousandSeparator	string | boolean
+E023	NumberInput	campo	thousandsGroupStyle	'thousand' | 'lakh' | 'wan' | 'none'
+E023	NumberInput	campo	trimLeadingZeroesOnBlur	boolean
+E023	NumberInput	campo	type	'text' | 'tel' | 'password'
+E023	NumberInput	campo	value	—
+E023	NumberInput	campo	valueIsNumericString	boolean
+E023	NumberInput	campo	variant	InputVariant
+E023	NumberInput	campo	vars	NumberInputCssVariables
+E023	NumberInput	campo	varsResolver	—
+E023	NumberInput	campo	withKeyboardEvents	boolean
+E023	NumberInput	evento	onChange	—
+E023	NumberInput	evento	onMaxReached	—
+E023	NumberInput	evento	onMinReached	—
+E023	NumberInput	evento	onValueChange	OnValueChange
+E024	NativeSelect	campo	data	ComboboxStringGroupData
+E024	NativeSelect	campo	ref	HTMLSelectElement
+E024	Select	campo	allowDeselect	boolean
+E024	Select	campo	autoSelectOnBlur	boolean
+E024	Select	campo	checkIconPosition	'left' | 'right'
+E024	Select	campo	chevronColor	MantineColor
+E024	Select	campo	clearButtonProps	InputClearButtonProps
+E024	Select	campo	clearSectionMode	ClearSectionMode
+E024	Select	campo	clearable	boolean
+E024	Select	campo	defaultSearchValue	string
+E024	Select	campo	defaultValue	Value | null
+E024	Select	campo	displayName	string
+E024	Select	campo	hiddenInputProps	—
+E024	Select	campo	nothingFoundMessage	React.ReactNode
+E024	Select	campo	openOnFocus	boolean
+E024	Select	campo	ref	HTMLInputElement
+E024	Select	campo	renderOption	—
+E024	Select	campo	scrollAreaProps	ScrollAreaProps
+E024	Select	campo	searchValue	string
+E024	Select	campo	searchable	boolean
+E024	Select	campo	signature	—
+E024	Select	campo	value	Value | null
+E024	Select	campo	variant	InputVariant
+E024	Select	campo	withAlignedLabels	boolean
+E024	Select	campo	withCheckIcon	boolean
+E024	Select	evento	onChange	—
+E024	Select	evento	onClear	—
+E024	Select	evento	onSearchChange	—
+E025	Combobox	campo	active	boolean
+E025	Combobox	campo	activeOptionIndex	number
+E025	Combobox	campo	aria-keyshortcuts	string
+E025	Combobox	campo	aria-label	string | undefined
+E025	Combobox	campo	autoComplete	string | undefined
+E025	Combobox	campo	checkIconPosition	'left' | 'right'
+E025	Combobox	campo	checked	boolean
+E025	Combobox	campo	chevron	'--combobox-chevron-size' | '--combobox-chevron-color'
+E025	Combobox	campo	children	React.ReactNode
+E025	Combobox	campo	classes	any
+E025	Combobox	campo	clickSelectedOption	—
+E025	Combobox	campo	closeDropdown	—
+E025	Combobox	campo	color	MantineColor
+E025	Combobox	campo	comboboxProps	ComboboxProps
+E025	Combobox	campo	compound	true
+E025	Combobox	campo	currentIndex	number
+E025	Combobox	campo	data	OptionsData
+E025	Combobox	campo	data-mantine-pill-index	number
+E025	Combobox	campo	defaultDropdownOpened	boolean
+E025	Combobox	campo	defaultOpened	boolean
+E025	Combobox	campo	disabled	boolean
+E025	Combobox	campo	displayName	string
+E025	Combobox	campo	draggable	boolean
+E025	Combobox	campo	dropdown	'--combobox-padding' | '--combobox-option-fz' | '--combobox-option-padding'
+E025	Combobox	campo	dropdownOpened	boolean
+E025	Combobox	campo	dropdownPadding	—
+E025	Combobox	campo	enabled	boolean | undefined
+E025	Combobox	campo	error	React.ReactNode
+E025	Combobox	campo	extend	—
+E025	Combobox	campo	filter	—
+E025	Combobox	campo	filterOptions	boolean
+E025	Combobox	campo	floatingHeight	'viewport'
+E025	Combobox	campo	focusSearchInput	—
+E025	Combobox	campo	focusTarget	—
+E025	Combobox	campo	getListProps	—
+E025	Combobox	campo	getOptionId	—
+E025	Combobox	campo	getPillProps	—
+E025	Combobox	campo	getSelectedOptionIndex	—
+E025	Combobox	campo	group	React.ReactNode
+E025	Combobox	campo	hidden	boolean
+E025	Combobox	campo	hiddenWhenEmpty	boolean
+E025	Combobox	campo	id	string
+E025	Combobox	campo	inputWrapperOrder	—
+E025	Combobox	campo	isOptionDisabled	—
+E025	Combobox	campo	items	—
+E025	Combobox	campo	label	React.ReactNode
+E025	Combobox	campo	labelId	string | undefined
+E025	Combobox	campo	labelProps	—
+E025	Combobox	campo	labelledBy	string
+E025	Combobox	campo	limit	number | undefined
+E025	Combobox	campo	listId	string | null
+E025	Combobox	campo	loop	boolean
+E025	Combobox	campo	maxDropdownHeight	number | string | undefined
+E025	Combobox	campo	nothingFoundMessage	React.ReactNode
+E025	Combobox	campo	openDropdown	—
+E025	Combobox	campo	opened	boolean
+E025	Combobox	campo	option	T
+E025	Combobox	campo	options	'--combobox-option-fz' | '--combobox-option-padding'
+E025	Combobox	campo	readOnly	boolean
+E025	Combobox	campo	ref	HTMLInputElement
+E025	Combobox	campo	refProp	string
+E025	Combobox	campo	renderOption	—
+E025	Combobox	campo	reorderProps	PillReorderProps
+E025	Combobox	campo	resetSelectedOption	—
+E025	Combobox	campo	resetSelectionOnOptionHover	boolean
+E025	Combobox	campo	scrollAreaProps	ScrollAreaProps | undefined
+E025	Combobox	campo	scrollBehavior	ScrollBehavior
+E025	Combobox	campo	scrollIntoView	boolean
+E025	Combobox	campo	search	string | undefined
+E025	Combobox	campo	searchRef	—
+E025	Combobox	campo	selectActiveOption	—
+E025	Combobox	campo	selectFirstOption	—
+E025	Combobox	campo	selectFirstOptionOnChange	boolean
+E025	Combobox	campo	selectFirstOptionOnDropdownOpen	boolean
+E025	Combobox	campo	selectNextOption	—
+E025	Combobox	campo	selectOption	—
+E025	Combobox	campo	selectPreviousOption	—
+E025	Combobox	campo	selected	boolean
+E025	Combobox	campo	selectedOptionIndex	number
+E025	Combobox	campo	setListId	—
+E025	Combobox	campo	setSelectedOptionIndex	—
+E025	Combobox	campo	size	—
+E025	Combobox	campo	staticComponents	—
+E025	Combobox	campo	store	ComboboxStore
+E025	Combobox	campo	tabIndex	number
+E025	Combobox	campo	targetRef	—
+E025	Combobox	campo	targetType	'input' | 'button' | undefined
+E025	Combobox	campo	toggleDropdown	—
+E025	Combobox	campo	totalOptionsCount	number
+E025	Combobox	campo	unstyled	boolean | undefined
+E025	Combobox	campo	updateSelectedOptionIndex	—
+E025	Combobox	campo	value	Primitive
+E025	Combobox	campo	valuesDivider	string
+E025	Combobox	campo	vars	ComboboxChevronCSSVariables
+E025	Combobox	campo	varsResolver	—
+E025	Combobox	campo	withAlignedLabels	boolean
+E025	Combobox	campo	withAriaAttributes	boolean | undefined
+E025	Combobox	campo	withCheckIcon	boolean
+E025	Combobox	campo	withExpandedAttribute	boolean | undefined
+E025	Combobox	campo	withKeyboardNavigation	boolean | undefined
+E025	Combobox	campo	withScrollArea	boolean | undefined
+E025	Combobox	evento	onChange	—
+E025	Combobox	evento	onClear	—
+E025	Combobox	evento	onClick	—
+E025	Combobox	evento	onDragEnd	—
+E025	Combobox	evento	onDragLeave	—
+E025	Combobox	evento	onDragOver	—
+E025	Combobox	evento	onDragStart	—
+E025	Combobox	evento	onDrop	—
+E025	Combobox	evento	onDropdownClose	—
+E025	Combobox	evento	onDropdownOpen	—
+E025	Combobox	evento	onKeyDown	—
+E025	Combobox	evento	onMouseDown	—
+E025	Combobox	evento	onOpenedChange	—
+E025	Combobox	evento	onOptionSubmit	—
+E025	Combobox	evento	onRemove	—
+E025	Combobox	evento	onSelectedOptionSubmit	—
+E025	ComboboxPopover	campo	allowDeselect	boolean
+E025	ComboboxPopover	campo	checkIconPosition	'left' | 'right'
+E025	ComboboxPopover	campo	children	React.ReactNode
+E025	ComboboxPopover	campo	comboboxProps	ComboboxProps
+E025	ComboboxPopover	campo	compound	true
+E025	ComboboxPopover	campo	data	—
+E025	ComboboxPopover	campo	defaultDropdownOpened	boolean
+E025	ComboboxPopover	campo	defaultSearchValue	string
+E025	ComboboxPopover	campo	defaultValue	—
+E025	ComboboxPopover	campo	displayName	string
+E025	ComboboxPopover	campo	dropdownOpened	boolean
+E025	ComboboxPopover	campo	filter	—
+E025	ComboboxPopover	campo	form	string
+E025	ComboboxPopover	campo	hiddenInputProps	—
+E025	ComboboxPopover	campo	hiddenInputValuesDivider	string
+E025	ComboboxPopover	campo	limit	number
+E025	ComboboxPopover	campo	maxDropdownHeight	number | string
+E025	ComboboxPopover	campo	multiple	Multiple
+E025	ComboboxPopover	campo	name	string
+E025	ComboboxPopover	campo	nothingFoundMessage	React.ReactNode
+E025	ComboboxPopover	campo	ref	HTMLDivElement
+E025	ComboboxPopover	campo	refProp	string
+E025	ComboboxPopover	campo	renderOption	—
+E025	ComboboxPopover	campo	scrollAreaProps	ScrollAreaProps
+E025	ComboboxPopover	campo	searchValue	string
+E025	ComboboxPopover	campo	searchable	boolean
+E025	ComboboxPopover	campo	selectFirstOptionOnDropdownOpen	boolean
+E025	ComboboxPopover	campo	signature	—
+E025	ComboboxPopover	campo	staticComponents	—
+E025	ComboboxPopover	campo	value	—
+E025	ComboboxPopover	campo	withAlignedLabels	boolean
+E025	ComboboxPopover	campo	withCheckIcon	boolean
+E025	ComboboxPopover	campo	withScrollArea	boolean
+E025	ComboboxPopover	evento	onChange	—
+E025	ComboboxPopover	evento	onDropdownClose	—
+E025	ComboboxPopover	evento	onDropdownOpen	—
+E025	ComboboxPopover	evento	onOptionSubmit	—
+E025	ComboboxPopover	evento	onSearchChange	—
+E026	Checkbox	campo	autoContrast	boolean
+E026	Checkbox	campo	card	'--card-radius'
+E026	Checkbox	campo	checked	boolean
+E026	Checkbox	campo	children	React.ReactNode
+E026	Checkbox	campo	className	string
+E026	Checkbox	campo	color	MantineColor
+E026	Checkbox	campo	defaultChecked	boolean
+E026	Checkbox	campo	defaultValue	—
+E026	Checkbox	campo	description	React.ReactNode
+E026	Checkbox	campo	disabled	boolean
+E026	Checkbox	campo	displayName	string
+E026	Checkbox	campo	error	React.ReactNode
+E026	Checkbox	campo	hiddenInputProps	—
+E026	Checkbox	campo	hiddenInputValuesSeparator	string
+E026	Checkbox	campo	icon	CheckboxIconComponent
+E026	Checkbox	campo	iconColor	MantineColor
+E026	Checkbox	campo	id	string
+E026	Checkbox	campo	indeterminate	boolean | undefined
+E026	Checkbox	campo	indicator	'--checkbox-size' | '--checkbox-radius' | '--checkbox-color' | '--checkbox-icon-color' | '--checkbox-bg'
+E026	Checkbox	campo	label	React.ReactNode
+E026	Checkbox	campo	labelPosition	'left' | 'right'
+E026	Checkbox	campo	maxSelectedValues	number
+E026	Checkbox	campo	name	string
+E026	Checkbox	campo	radius	MantineRadius
+E026	Checkbox	campo	readOnly	boolean
+E026	Checkbox	campo	ref	HTMLButtonElement
+E026	Checkbox	campo	root	'--checkbox-size' | '--checkbox-radius' | '--checkbox-color' | '--checkbox-icon-color' | '--checkbox-bg'
+E026	Checkbox	campo	rootRef	—
+E026	Checkbox	campo	signature	—
+E026	Checkbox	campo	size	number | string
+E026	Checkbox	campo	staticComponents	—
+E026	Checkbox	campo	value	string
+E026	Checkbox	campo	variant	CheckboxIndicatorVariant
+E026	Checkbox	campo	vars	CheckboxIndicatorCssVariables
+E026	Checkbox	campo	withBorder	boolean
+E026	Checkbox	campo	withErrorStyles	boolean
+E026	Checkbox	campo	wrapperProps	—
+E026	Checkbox	evento	onChange	—
+E027	Radio	campo	autoContrast	boolean
+E027	Radio	campo	card	'--card-radius'
+E027	Radio	campo	checked	boolean
+E027	Radio	campo	children	React.ReactNode
+E027	Radio	campo	color	MantineColor
+E027	Radio	campo	defaultValue	Value | null
+E027	Radio	campo	description	React.ReactNode
+E027	Radio	campo	disabled	boolean
+E027	Radio	campo	displayName	string
+E027	Radio	campo	error	React.ReactNode
+E027	Radio	campo	icon	—
+E027	Radio	campo	iconColor	MantineColor
+E027	Radio	campo	indicator	'--radio-size' | '--radio-radius' | '--radio-color' | '--radio-icon-color' | '--radio-icon-size' | '--radio-bg'
+E027	Radio	campo	label	React.ReactNode
+E027	Radio	campo	labelPosition	'left' | 'right'
+E027	Radio	campo	name	string
+E027	Radio	campo	radius	MantineRadius
+E027	Radio	campo	readOnly	boolean
+E027	Radio	campo	ref	HTMLButtonElement
+E027	Radio	campo	root	'--radio-size' | '--radio-radius' | '--radio-color' | '--radio-icon-color' | '--radio-icon-size' | '--radio-bg'
+E027	Radio	campo	rootRef	—
+E027	Radio	campo	signature	—
+E027	Radio	campo	size	string | number
+E027	Radio	campo	staticComponents	—
+E027	Radio	campo	value	Value | null
+E027	Radio	campo	variant	RadioIndicatorVariant
+E027	Radio	campo	vars	RadioIndicatorCssVariables
+E027	Radio	campo	withBorder	boolean
+E027	Radio	campo	withErrorStyles	boolean
+E027	Radio	campo	wrapperProps	—
+E027	Radio	evento	onChange	—
+E028	Switch	campo	children	React.ReactNode
+E028	Switch	campo	color	MantineColor
+E028	Switch	campo	defaultValue	—
+E028	Switch	campo	description	React.ReactNode
+E028	Switch	campo	disabled	boolean
+E028	Switch	campo	displayName	string
+E028	Switch	campo	error	React.ReactNode
+E028	Switch	campo	hiddenInputProps	—
+E028	Switch	campo	hiddenInputValuesSeparator	string
+E028	Switch	campo	id	string
+E028	Switch	campo	label	React.ReactNode
+E028	Switch	campo	labelPosition	'left' | 'right'
+E028	Switch	campo	maxSelectedValues	number
+E028	Switch	campo	name	string
+E028	Switch	campo	offLabel	React.ReactNode
+E028	Switch	campo	radius	MantineRadius
+E028	Switch	campo	readOnly	boolean
+E028	Switch	campo	ref	HTMLInputElement
+E028	Switch	campo	root	'--switch-radius' | '--switch-height' | '--switch-width' | '--switch-thumb-size' | '--switch-label-font-size' | '--switch-track-label-padding' | '--switch-color'
+E028	Switch	campo	rootRef	—
+E028	Switch	campo	signature	—
+E028	Switch	campo	size	—
+E028	Switch	campo	staticComponents	—
+E028	Switch	campo	thumbIcon	React.ReactNode
+E028	Switch	campo	value	—
+E028	Switch	campo	vars	SwitchCssVariables
+E028	Switch	campo	withThumbIndicator	boolean
+E028	Switch	campo	wrapperProps	—
+E028	Switch	evento	onChange	—
+E028	Switch	evento	onLabel	React.ReactNode
+E031	FileButton	campo	accept	string
+E031	FileButton	campo	capture	boolean | 'user' | 'environment'
+E031	FileButton	campo	children	—
+E031	FileButton	campo	disabled	boolean
+E031	FileButton	campo	displayName	string
+E031	FileButton	campo	form	string
+E031	FileButton	campo	inputProps	—
+E031	FileButton	campo	multiple	Multiple
+E031	FileButton	campo	name	string
+E031	FileButton	campo	ref	—
+E031	FileButton	campo	resetRef	—
+E031	FileButton	campo	signature	—
+E031	FileButton	evento	onChange	—
+E031	FileButton	evento	onClick	—
+E031	FileInput	campo	accept	string
+E031	FileInput	campo	capture	boolean | 'user' | 'environment'
+E031	FileInput	campo	clearButtonProps	—
+E031	FileInput	campo	clearSectionMode	ClearSectionMode
+E031	FileInput	campo	clearable	boolean
+E031	FileInput	campo	component	any
+E031	FileInput	campo	defaultValue	—
+E031	FileInput	campo	displayName	string
+E031	FileInput	campo	fileInputProps	—
+E031	FileInput	campo	form	string
+E031	FileInput	campo	multiple	Multiple
+E031	FileInput	campo	name	string
+E031	FileInput	campo	placeholder	React.ReactNode
+E031	FileInput	campo	readOnly	boolean
+E031	FileInput	campo	ref	HTMLButtonElement
+E031	FileInput	campo	resetRef	—
+E031	FileInput	campo	signature	—
+E031	FileInput	campo	value	—
+E031	FileInput	campo	valueComponent	—
+E031	FileInput	campo	variant	InputVariant
+E031	FileInput	evento	onChange	—
+E032	Dialog	campo	children	React.ReactNode
+E032	Dialog	campo	keepMounted	boolean
+E032	Dialog	campo	opened	boolean
+E032	Dialog	campo	ref	HTMLDivElement
+E032	Dialog	campo	root	'--dialog-size'
+E032	Dialog	campo	size	—
+E032	Dialog	campo	transitionProps	TransitionOverride
+E032	Dialog	campo	vars	DialogCssVariables
+E032	Dialog	campo	withCloseButton	boolean
+E032	Dialog	evento	onClose	—
+E032	Modal	campo	addModal	—
+E032	Modal	campo	centered	boolean
+E032	Modal	campo	children	React.ReactNode
+E032	Modal	campo	close	—
+E032	Modal	campo	closeAll	—
+E032	Modal	campo	closeButtonProps	ModalBaseCloseButtonProps
+E032	Modal	campo	compound	true
+E032	Modal	campo	currentId	string
+E032	Modal	campo	fullScreen	boolean
+E032	Modal	campo	getZIndex	—
+E032	Modal	campo	handledEscapeEvents	—
+E032	Modal	campo	maxZIndex	string | number
+E032	Modal	campo	open	—
+E032	Modal	campo	opened	boolean
+E032	Modal	campo	overlayProps	ModalBaseOverlayProps
+E032	Modal	campo	radius	MantineRadius
+E032	Modal	campo	ref	HTMLHeadingElement
+E032	Modal	campo	register	—
+E032	Modal	campo	removeModal	—
+E032	Modal	campo	root	'--modal-radius' | '--modal-size' | '--modal-y-offset' | '--modal-x-offset'
+E032	Modal	campo	scrollAreaComponent	ScrollAreaComponent
+E032	Modal	campo	stack	—
+E032	Modal	campo	stackId	string
+E032	Modal	campo	state	—
+E032	Modal	campo	staticComponents	—
+E032	Modal	campo	title	React.ReactNode
+E032	Modal	campo	toggle	—
+E032	Modal	campo	vars	ModalRootCssVariables
+E032	Modal	campo	withCloseButton	boolean
+E032	Modal	campo	withOverlay	boolean
+E032	Modal	campo	xOffset	—
+E032	Modal	campo	yOffset	—
+E032	Modal	evento	onClose	—
+E032	ModalBase	campo	aria-describedby	string | undefined
+E032	ModalBase	campo	aria-labelledby	string | undefined
+E032	ModalBase	campo	aria-modal	boolean
+E032	ModalBase	campo	bodyMounted	boolean
+E032	ModalBase	campo	children	React.ReactNode
+E032	ModalBase	campo	closeOnClickOutside	boolean
+E032	ModalBase	campo	closeOnEscape	boolean | undefined
+E032	ModalBase	campo	component	"section"
+E032	ModalBase	campo	contentProps	—
+E032	ModalBase	campo	focusTrapActive	boolean | undefined
+E032	ModalBase	campo	handledEscapeEvents	—
+E032	ModalBase	campo	id	string | undefined
+E032	ModalBase	campo	innerProps	—
+E032	ModalBase	campo	keepMounted	boolean
+E032	ModalBase	campo	keepMountedMode	'activity' | 'display-none'
+E032	ModalBase	campo	lockScroll	boolean
+E032	ModalBase	campo	opened	boolean
+E032	ModalBase	campo	padding	MantineSpacing
+E032	ModalBase	campo	portalProps	BasePortalProps
+E032	ModalBase	campo	radius	MantineRadius
+E032	ModalBase	campo	removeScrollProps	RemoveScrollProps
+E032	ModalBase	campo	returnFocus	boolean | undefined
+E032	ModalBase	campo	role	"dialog"
+E032	ModalBase	campo	setBodyMounted	—
+E032	ModalBase	campo	setTitleMounted	—
+E032	ModalBase	campo	shadow	MantineShadow
+E032	ModalBase	campo	shouldLockScroll	boolean
+E032	ModalBase	campo	size	—
+E032	ModalBase	campo	tabIndex	number
+E032	ModalBase	campo	titleMounted	boolean
+E032	ModalBase	campo	transitionDuration	number
+E032	ModalBase	campo	transitionProps	TransitionOverride | undefined
+E032	ModalBase	campo	trapFocus	boolean | undefined
+E032	ModalBase	campo	unstyled	boolean
+E032	ModalBase	campo	visible	boolean
+E032	ModalBase	campo	withinPortal	boolean
+E032	ModalBase	campo	zIndex	string | number
+E032	ModalBase	evento	onClose	—
+E032	ModalBase	evento	onEnterTransitionEnd	—
+E032	ModalBase	evento	onExitTransitionEnd	—
+E032	ModalBase	evento	onKeyDown	—
+E033	Collapse	campo	animateOpacity	boolean
+E033	Collapse	campo	expanded	boolean
+E033	Collapse	campo	keepMounted	boolean
+E033	Collapse	campo	keepMountedMode	'activity' | 'display-none'
+E033	Collapse	campo	orientation	'vertical' | 'horizontal'
+E033	Collapse	campo	ref	HTMLDivElement
+E033	Collapse	campo	transitionDuration	number
+E033	Collapse	campo	transitionTimingFunction	string
+E033	Collapse	evento	onTransitionEnd	—
+E033	Collapse	evento	onTransitionStart	—
+E034	Tooltip	campo	arrowOffset	number
+E034	Tooltip	campo	arrowPosition	ArrowPosition
+E034	Tooltip	campo	arrowRadius	number
+E034	Tooltip	campo	arrowRef	—
+E034	Tooltip	campo	arrowSize	number
+E034	Tooltip	campo	arrowX	number | undefined
+E034	Tooltip	campo	arrowY	number | undefined
+E034	Tooltip	campo	autoContrast	boolean
+E034	Tooltip	campo	boundaryRef	—
+E034	Tooltip	campo	children	React.ReactNode
+E034	Tooltip	campo	closeDelay	number
+E034	Tooltip	campo	color	MantineColor
+E034	Tooltip	campo	defaultOpened	boolean
+E034	Tooltip	campo	disabled	boolean
+E034	Tooltip	campo	events	—
+E034	Tooltip	campo	flip	boolean | FlipOptions
+E034	Tooltip	campo	floating	—
+E034	Tooltip	campo	floatingStrategy	FloatingStrategy
+E034	Tooltip	campo	focus	boolean
+E034	Tooltip	campo	getFloatingProps	—
+E034	Tooltip	campo	getReferenceProps	—
+E034	Tooltip	campo	hideDetached	boolean
+E034	Tooltip	campo	hover	boolean
+E034	Tooltip	campo	inline	boolean | InlineOptions
+E034	Tooltip	campo	interactive	boolean
+E034	Tooltip	campo	isGroupPhase	any
+E034	Tooltip	campo	keepMounted	boolean
+E034	Tooltip	campo	label	React.ReactNode
+E034	Tooltip	campo	middlewares	TooltipMiddlewares
+E034	Tooltip	campo	multiline	boolean
+E034	Tooltip	campo	offset	number | FloatingAxesOffsets
+E034	Tooltip	campo	openDelay	number
+E034	Tooltip	campo	opened	boolean | undefined
+E034	Tooltip	campo	placement	—
+E034	Tooltip	campo	portalProps	—
+E034	Tooltip	campo	position	FloatingPosition
+E034	Tooltip	campo	radius	MantineRadius
+E034	Tooltip	campo	ref	HTMLDivElement
+E034	Tooltip	campo	refProp	string
+E034	Tooltip	campo	reference	—
+E034	Tooltip	campo	referenceHidden	boolean | undefined
+E034	Tooltip	campo	setOpened	—
+E034	Tooltip	campo	shift	boolean | ShiftOptions
+E034	Tooltip	campo	size	boolean | SizeOptions
+E034	Tooltip	campo	staticComponents	—
+E034	Tooltip	campo	strategy	FloatingStrategy
+E034	Tooltip	campo	target	—
+E034	Tooltip	campo	tooltip	'--tooltip-radius' | '--tooltip-bg' | '--tooltip-color'
+E034	Tooltip	campo	touch	boolean
+E034	Tooltip	campo	transitionProps	TransitionOverride
+E034	Tooltip	campo	vars	TooltipCssVariables
+E034	Tooltip	campo	withArrow	boolean
+E034	Tooltip	campo	withinPortal	boolean
+E034	Tooltip	campo	x	number
+E034	Tooltip	campo	y	number
+E034	Tooltip	campo	zIndex	string | number
+E034	Tooltip	evento	onPositionChange	—
+E035	Alert	campo	autoContrast	boolean
+E035	Alert	campo	closeButtonLabel	string
+E035	Alert	campo	color	MantineColor
+E035	Alert	campo	icon	React.ReactNode
+E035	Alert	campo	radius	MantineRadius
+E035	Alert	campo	ref	HTMLDivElement
+E035	Alert	campo	root	'--alert-radius' | '--alert-bg' | '--alert-color' | '--alert-bd'
+E035	Alert	campo	title	React.ReactNode
+E035	Alert	campo	variant	AlertVariant
+E035	Alert	campo	vars	AlertCssVariables
+E035	Alert	campo	withCloseButton	boolean
+E035	Alert	evento	onClose	—
+E036	Notification	campo	children	React.ReactNode
+E036	Notification	campo	closeButtonProps	—
+E036	Notification	campo	color	MantineColor
+E036	Notification	campo	icon	React.ReactNode
+E036	Notification	campo	loaderProps	LoaderProps
+E036	Notification	campo	loading	boolean
+E036	Notification	campo	radius	MantineRadius
+E036	Notification	campo	ref	HTMLDivElement
+E036	Notification	campo	root	'--notification-radius' | '--notification-color'
+E036	Notification	campo	title	React.ReactNode
+E036	Notification	campo	vars	NotificationCssVariables
+E036	Notification	campo	withBorder	boolean
+E036	Notification	campo	withCloseButton	boolean
+E036	Notification	evento	onClose	—
+E037	Badge	campo	autoContrast	boolean
+E037	Badge	campo	children	React.ReactNode
+E037	Badge	campo	circle	boolean
+E037	Badge	campo	color	MantineColor
+E037	Badge	campo	component	React.ElementType
+E037	Badge	campo	fullWidth	boolean
+E037	Badge	campo	gradient	MantineGradient
+E037	Badge	campo	leftSection	React.ReactNode
+E037	Badge	campo	radius	MantineRadius
+E037	Badge	campo	ref	any
+E037	Badge	campo	renderRoot	—
+E037	Badge	campo	rightSection	React.ReactNode
+E037	Badge	campo	root	'--badge-height' | '--badge-padding-x' | '--badge-fz' | '--badge-radius' | '--badge-bg' | '--badge-color' | '--badge-bd' | '--badge-dot-color'
+E037	Badge	campo	size	—
+E037	Badge	campo	variant	BadgeVariant
+E037	Badge	campo	vars	BadgeCssVariables
+E037	Badge	campo	varsResolver	—
+E037	Indicator	campo	autoContrast	boolean
+E037	Indicator	campo	color	MantineColor
+E037	Indicator	campo	disabled	boolean
+E037	Indicator	campo	inline	boolean
+E037	Indicator	campo	label	React.ReactNode
+E037	Indicator	campo	maxValue	number
+E037	Indicator	campo	offset	—
+E037	Indicator	campo	position	IndicatorPosition
+E037	Indicator	campo	processing	boolean
+E037	Indicator	campo	radius	MantineRadius
+E037	Indicator	campo	ref	HTMLDivElement
+E037	Indicator	campo	root	'--indicator-color' | '--indicator-text-color' | '--indicator-size' | '--indicator-radius' | '--indicator-z-index' | IndicatorPositionVariables
+E037	Indicator	campo	showZero	boolean
+E037	Indicator	campo	size	number | string
+E037	Indicator	campo	vars	IndicatorCssVariables
+E037	Indicator	campo	withBorder	boolean
+E037	Indicator	campo	x	number
+E037	Indicator	campo	y	number
+E037	Indicator	campo	zIndex	string | number
+E038	Loader	campo	children	React.ReactNode
+E038	Loader	campo	color	MantineColor
+E038	Loader	campo	defaultLoaders	—
+E038	Loader	campo	loaders	MantineLoadersRecord
+E038	Loader	campo	ref	SVGSVGElement
+E038	Loader	campo	root	'--loader-size' | '--loader-color'
+E038	Loader	campo	size	—
+E038	Loader	campo	staticComponents	—
+E038	Loader	campo	type	MantineLoader
+E038	Loader	campo	vars	LoaderCssVariables
+E039	Progress	campo	animated	boolean
+E039	Progress	campo	autoContrast	boolean
+E039	Progress	campo	color	MantineColor
+E039	Progress	campo	compound	true
+E039	Progress	campo	orientation	'horizontal' | 'vertical'
+E039	Progress	campo	radius	MantineRadius
+E039	Progress	campo	ref	HTMLDivElement
+E039	Progress	campo	root	'--progress-size' | '--progress-radius' | '--progress-transition-duration'
+E039	Progress	campo	size	—
+E039	Progress	campo	staticComponents	—
+E039	Progress	campo	striped	boolean
+E039	Progress	campo	transitionDuration	number
+E039	Progress	campo	value	number
+E039	Progress	campo	vars	ProgressRootCssVariables
+E039	Progress	campo	withAria	boolean
+E039	RingProgress	campo	color	MantineColor
+E039	RingProgress	campo	cx	number
+E039	RingProgress	campo	cy	number
+E039	RingProgress	campo	data	CurveData | RootCurveData
+E039	RingProgress	campo	getStyles	—
+E039	RingProgress	campo	label	React.ReactNode
+E039	RingProgress	campo	lineRoundCaps	boolean | undefined
+E039	RingProgress	campo	offset	number
+E039	RingProgress	campo	r	number
+E039	RingProgress	campo	ref	HTMLDivElement
+E039	RingProgress	campo	renderRoundedLineCaps	boolean | undefined
+E039	RingProgress	campo	root	'--rp-size' | '--rp-label-offset' | '--rp-transition-duration'
+E039	RingProgress	campo	rootColor	MantineColor
+E039	RingProgress	campo	roundCaps	boolean
+E039	RingProgress	campo	sectionGap	number
+E039	RingProgress	campo	sections	—
+E039	RingProgress	campo	size	number
+E039	RingProgress	campo	startAngle	number
+E039	RingProgress	campo	strokeDasharray	string
+E039	RingProgress	campo	strokeDashoffset	number
+E039	RingProgress	campo	strokeWidth	number
+E039	RingProgress	campo	sum	number
+E039	RingProgress	campo	svg	'--rp-start-angle'
+E039	RingProgress	campo	thickness	number
+E039	RingProgress	campo	tooltip	React.ReactNode
+E039	RingProgress	campo	transform	string | undefined
+E039	RingProgress	campo	transitionDuration	number
+E039	RingProgress	campo	value	number | undefined
+E039	RingProgress	campo	vars	RingProgressCssVariables
+E039	SemiCircleProgress	campo	emptySegmentColor	MantineColor
+E039	SemiCircleProgress	campo	fillDirection	'right-to-left' | 'left-to-right'
+E039	SemiCircleProgress	campo	filledSegmentColor	MantineColor
+E039	SemiCircleProgress	campo	label	React.ReactNode
+E039	SemiCircleProgress	campo	labelPosition	'center' | 'bottom'
+E039	SemiCircleProgress	campo	orientation	'up' | 'down'
+E039	SemiCircleProgress	campo	ref	HTMLDivElement
+E039	SemiCircleProgress	campo	root	'--scp-filled-segment-color' | '--scp-empty-segment-color' | '--scp-rotation' | '--scp-transition-duration' | '--scp-thickness'
+E039	SemiCircleProgress	campo	size	number
+E039	SemiCircleProgress	campo	thickness	number
+E039	SemiCircleProgress	campo	transitionDuration	number
+E039	SemiCircleProgress	campo	value	number
+E039	SemiCircleProgress	campo	vars	SemiCircleProgressCssVariables
+E040	Skeleton	campo	animate	boolean
+E040	Skeleton	campo	circle	boolean
+E040	Skeleton	campo	height	—
+E040	Skeleton	campo	radius	—
+E040	Skeleton	campo	ref	HTMLDivElement
+E040	Skeleton	campo	root	'--skeleton-width' | '--skeleton-height' | '--skeleton-radius'
+E040	Skeleton	campo	vars	SkeletonCssVariables
+E040	Skeleton	campo	visible	boolean
+E040	Skeleton	campo	width	—
+E041	EmptyState	campo	align	'left' | 'center' | 'right'
+E041	EmptyState	campo	children	React.ReactNode
+E041	EmptyState	campo	color	MantineColor
+E041	EmptyState	campo	compound	true
+E041	EmptyState	campo	description	React.ReactNode
+E041	EmptyState	campo	icon	React.ReactNode
+E041	EmptyState	campo	order	1 | 2 | 3 | 4 | 5 | 6
+E041	EmptyState	campo	ref	HTMLParagraphElement
+E041	EmptyState	campo	root	'--empty-state-indicator-size' | '--empty-state-gap' | '--empty-state-title-fz' | '--empty-state-description-fz' | '--empty-state-indicator-bg' | '--empty-state-indicator-color'
+E041	EmptyState	campo	size	MantineSize
+E041	EmptyState	campo	staticComponents	—
+E041	EmptyState	campo	title	React.ReactNode
+E041	EmptyState	campo	variant	EmptyStateVariant
+E041	EmptyState	campo	vars	EmptyStateCssVariables
+E041	EmptyState	campo	withIndicatorBackground	boolean

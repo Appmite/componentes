@@ -1,0 +1,1130 @@
+ID	entrada	grupo	identificador	tipo ou padrão observado
+A022	rich-text-editor	atributo	disabled-features	—
+A022	rich-text-editor	atributo	heading-levels	—
+A022	rich-text-editor	atributo	highlight-colors	—
+A022	rich-text-editor	atributo	icon-library	—
+A022	rich-text-editor	atributo	link-rel	—
+A022	rich-text-editor	atributo	link-target	—
+A022	rich-text-editor	atributo	text-colors	—
+A022	rich-text-editor	atributo	toolbar-placement	—
+A022	rich-text-editor	atributo	value	—
+A022	rich-text-editor	atributo	with-count	—
+A022	rich-text-editor	atributo	with-hint	—
+A022	rich-text-editor	atributo	with-label	—
+A022	rich-text-editor	atributo	without-autolink	—
+A022	rich-text-editor	atributo	without-markdown-shortcuts	—
+A022	rich-text-editor	atributo	without-smart-punctuation	—
+A022	rich-text-editor	campo	appearance	'filled' | 'outlined' | 'filled-outlined' / padrão 'outlined'
+A022	rich-text-editor	campo	autocapitalize	'off' | 'none' | 'on' | 'sentences' | 'words' | 'characters'
+A022	rich-text-editor	campo	autocorrect	boolean
+A022	rich-text-editor	campo	canRedo	boolean
+A022	rich-text-editor	campo	canUndo	boolean
+A022	rich-text-editor	campo	defaultValue	string
+A022	rich-text-editor	campo	dirty	boolean
+A022	rich-text-editor	campo	disabled	boolean / padrão false
+A022	rich-text-editor	campo	disabledFeatures	string / padrão ''
+A022	rich-text-editor	campo	embedProvider	—
+A022	rich-text-editor	campo	enterkeyhint	'enter' | 'done' | 'go' | 'next' | 'previous' | 'search' | 'send'
+A022	rich-text-editor	campo	form	HTMLFormElement | null
+A022	rich-text-editor	campo	format	'html' | 'markdown' / padrão 'html'
+A022	rich-text-editor	campo	headingLevels	string / padrão '1 2 3'
+A022	rich-text-editor	campo	highlightColors	string | (string | RichTextEditorSwatch)[] | undefined
+A022	rich-text-editor	campo	hint	string / padrão ''
+A022	rich-text-editor	campo	iconLibrary	string / padrão 'system'
+A022	rich-text-editor	campo	imageProvider	—
+A022	rich-text-editor	campo	inputmode	'none' | 'text' | 'decimal' | 'numeric' | 'tel' | 'search' | 'email' | 'url'
+A022	rich-text-editor	campo	label	string / padrão ''
+A022	rich-text-editor	campo	linkRel	string / padrão ''
+A022	rich-text-editor	campo	linkTarget	string / padrão ''
+A022	rich-text-editor	campo	maxlength	number
+A022	rich-text-editor	campo	minlength	number
+A022	rich-text-editor	campo	name	string | null / padrão null
+A022	rich-text-editor	campo	placeholder	string / padrão ''
+A022	rich-text-editor	campo	readonly	boolean / padrão false
+A022	rich-text-editor	campo	required	boolean / padrão false
+A022	rich-text-editor	campo	selectedText	string
+A022	rich-text-editor	campo	size	'xs' | 's' | 'm' | 'l' | 'xl' / padrão 'm'
+A022	rich-text-editor	campo	spellcheck	boolean / padrão true
+A022	rich-text-editor	campo	suggestions	RichTextEditorSuggestionSource[] / padrão []
+A022	rich-text-editor	campo	textColors	string | (string | RichTextEditorSwatch)[] | undefined
+A022	rich-text-editor	campo	textValue	string
+A022	rich-text-editor	campo	toolbar	string / padrão 'block | bold italic format-menu | link image table | lists | undo redo'
+A022	rich-text-editor	campo	toolbarPlacement	'top' | 'bottom' / padrão 'top'
+A022	rich-text-editor	campo	validationTarget	—
+A022	rich-text-editor	campo	value	string
+A022	rich-text-editor	campo	view	EditorView | undefined
+A022	rich-text-editor	campo	withCount	boolean / padrão false
+A022	rich-text-editor	campo	withHint	boolean / padrão false
+A022	rich-text-editor	campo	withLabel	boolean / padrão false
+A022	rich-text-editor	campo	withoutAutolink	boolean / padrão false
+A022	rich-text-editor	campo	withoutMarkdownShortcuts	boolean / padrão false
+A022	rich-text-editor	campo	withoutSmartPunctuation	boolean / padrão false
+A022	rich-text-editor	encaixe	actions	—
+A022	rich-text-editor	encaixe	hint	—
+A022	rich-text-editor	encaixe	label	—
+A022	rich-text-editor	encaixe	table-actions	—
+A022	rich-text-editor	estado	blank	—
+A022	rich-text-editor	estado	dirty	—
+A022	rich-text-editor	estado	disabled	—
+A022	rich-text-editor	estado	invalid	—
+A022	rich-text-editor	estado	optional	—
+A022	rich-text-editor	estado	required	—
+A022	rich-text-editor	estado	user-invalid	—
+A022	rich-text-editor	estado	user-valid	—
+A022	rich-text-editor	estado	valid	—
+A022	rich-text-editor	estilo	--content-max-height	padrão none
+A022	rich-text-editor	estilo	--content-min-height	padrão 8em
+A022	rich-text-editor	estilo	--hide-duration	padrão var(--wa-transition-fast)
+A022	rich-text-editor	estilo	--shadow-color	padrão var(--wa-form-control-background-color)
+A022	rich-text-editor	estilo	--shadow-size	padrão 2em
+A022	rich-text-editor	estilo	--show-duration	padrão var(--wa-transition-fast)
+A022	rich-text-editor	evento	blur	—
+A022	rich-text-editor	evento	change	—
+A022	rich-text-editor	evento	focus	—
+A022	rich-text-editor	evento	input	—
+A022	rich-text-editor	evento	selectionchange	—
+A022	rich-text-editor	evento	type	—
+A022	rich-text-editor	evento	wa-invalid	—
+A022	rich-text-editor	evento	wa-select	—
+A022	rich-text-editor	evento	wa-suggestions-error	—
+A022	rich-text-editor	método	blur	—
+A022	rich-text-editor	método	deleteSelection	—
+A022	rich-text-editor	método	focus	—
+A022	rich-text-editor	método	getSelection	—
+A022	rich-text-editor	método	insertHtml	—
+A022	rich-text-editor	método	insertText	—
+A022	rich-text-editor	método	isActive	—
+A022	rich-text-editor	método	redo	—
+A022	rich-text-editor	método	runCommand	—
+A022	rich-text-editor	método	selectAll	—
+A022	rich-text-editor	método	setCustomValidity	—
+A022	rich-text-editor	método	undo	—
+A022	rich-text-editor	parte	color-menu	—
+A022	rich-text-editor	parte	content	—
+A022	rich-text-editor	parte	count	—
+A022	rich-text-editor	parte	embed-popover	—
+A022	rich-text-editor	parte	form-control-label	—
+A022	rich-text-editor	parte	hint	—
+A022	rich-text-editor	parte	image-popover	—
+A022	rich-text-editor	parte	link-popover	—
+A022	rich-text-editor	parte	rich-text-editor	—
+A022	rich-text-editor	parte	suggestion-item	—
+A022	rich-text-editor	parte	suggestion-item-active	—
+A022	rich-text-editor	parte	suggestion-menu	—
+A022	rich-text-editor	parte	table-menu	—
+A022	rich-text-editor	parte	table-picker	—
+A022	rich-text-editor	parte	toolbar	—
+A022	rich-text-editor	parte	toolbar-button	—
+A022	rich-text-editor	parte	toolbar-divider	—
+A033	data-grid	atributo	child-rows	—
+A033	data-grid	atributo	filter-debounce	—
+A033	data-grid	atributo	filter-from-leaf-rows	—
+A033	data-grid	atributo	group-by	—
+A033	data-grid	atributo	max-multi-sort	—
+A033	data-grid	atributo	page-size	—
+A033	data-grid	atributo	row-key	—
+A033	data-grid	atributo	sort-desc-first	—
+A033	data-grid	atributo	with-column-menu	—
+A033	data-grid	atributo	with-columns-menu	—
+A033	data-grid	atributo	with-search	—
+A033	data-grid	atributo	without-sort-removal	—
+A033	data-grid	campo	appearance	'outlined' | 'plain' / padrão 'outlined'
+A033	data-grid	campo	childRows	—
+A033	data-grid	campo	columnOrder	string[]
+A033	data-grid	campo	columns	DataGridColumn[] / padrão []
+A033	data-grid	campo	data	Row[] / padrão []
+A033	data-grid	campo	dataSource	—
+A033	data-grid	campo	expandedKeys	(string | number)[]
+A033	data-grid	campo	filterDebounce	number / padrão 250
+A033	data-grid	campo	filterFromLeafRows	boolean / padrão false
+A033	data-grid	campo	filteredCount	number
+A033	data-grid	campo	filters	—
+A033	data-grid	campo	groupBy	string | string[] | null / padrão null
+A033	data-grid	campo	label	string | null / padrão null
+A033	data-grid	campo	loading	boolean / padrão false
+A033	data-grid	campo	maxMultiSort	number / padrão 0
+A033	data-grid	campo	page	number / padrão 0
+A033	data-grid	campo	pageCount	number
+A033	data-grid	campo	pageSize	number / padrão 20
+A033	data-grid	campo	pageSizeOptions	number[] / padrão [10, 20, 50, 100]
+A033	data-grid	campo	paginate	boolean / padrão false
+A033	data-grid	campo	pinnable	boolean / padrão false
+A033	data-grid	campo	reorderable	boolean / padrão false
+A033	data-grid	campo	resizable	boolean / padrão false
+A033	data-grid	campo	rowClass	—
+A033	data-grid	campo	rowDetail	—
+A033	data-grid	campo	rowKey	string | null / padrão null
+A033	data-grid	campo	searchFn	—
+A033	data-grid	campo	searchTerm	string / padrão ''
+A033	data-grid	campo	selectable	'' | 'single' | 'multiple' | 'none' / padrão 'none'
+A033	data-grid	campo	selectableRows	—
+A033	data-grid	campo	selectedKeys	(string | number)[]
+A033	data-grid	campo	selectedRows	Row[]
+A033	data-grid	campo	server	boolean / padrão false
+A033	data-grid	campo	size	'xs' | 's' | 'm' | 'l' | 'xl' / padrão 'm'
+A033	data-grid	campo	sort	SortingState
+A033	data-grid	campo	sortDescFirst	boolean / padrão false
+A033	data-grid	campo	striped	boolean / padrão false
+A033	data-grid	campo	total	number / padrão -1
+A033	data-grid	campo	withColumnMenu	boolean / padrão false
+A033	data-grid	campo	withColumnsMenu	boolean / padrão false
+A033	data-grid	campo	withSearch	boolean / padrão false
+A033	data-grid	campo	withoutSortRemoval	boolean / padrão false
+A033	data-grid	encaixe	empty	—
+A033	data-grid	encaixe	loading	—
+A033	data-grid	encaixe	no-results	—
+A033	data-grid	estilo	--accent-color	padrão var(--wa-color-brand-fill-loud)
+A033	data-grid	estilo	--background-color	padrão var(--wa-color-surface-default)
+A033	data-grid	estilo	--border-color	padrão var(--wa-color-surface-border)
+A033	data-grid	estilo	--border-radius	padrão var(--wa-border-radius-m)
+A033	data-grid	estilo	--border-width	padrão var(--wa-border-width-s)
+A033	data-grid	estilo	--cell-padding	padrão var(--wa-space-m)
+A033	data-grid	estilo	--focus-ring	padrão var(--wa-focus-ring)
+A033	data-grid	estilo	--header-background	padrão var(--wa-color-surface-lowered)
+A033	data-grid	estilo	--header-row-height	padrão var(--row-height)
+A033	data-grid	estilo	--header-text-color	padrão var(--wa-color-text-normal)
+A033	data-grid	estilo	--indent-size	padrão 1.25em
+A033	data-grid	estilo	--max-height	padrão 30rem
+A033	data-grid	estilo	--row-height	padrão 3.5rem
+A033	data-grid	estilo	--row-hover-background	padrão var(--wa-color-neutral-fill-normal)
+A033	data-grid	estilo	--selected-background	padrão var(--wa-color-brand-fill-quiet)
+A033	data-grid	estilo	--stripe-background	padrão var(--wa-color-neutral-fill-quiet)
+A033	data-grid	estilo	--text-color	padrão var(--wa-color-text-normal)
+A033	data-grid	estilo	--transition-duration	padrão var(--wa-transition-normal)
+A033	data-grid	evento	request	—
+A033	data-grid	evento	wa-cell-click	—
+A033	data-grid	evento	wa-cell-contextmenu	—
+A033	data-grid	evento	wa-column-move	—
+A033	data-grid	evento	wa-column-pin	—
+A033	data-grid	evento	wa-column-resize	—
+A033	data-grid	evento	wa-column-visibility-change	—
+A033	data-grid	evento	wa-data-error	—
+A033	data-grid	evento	wa-data-request	—
+A033	data-grid	evento	wa-filter-change	—
+A033	data-grid	evento	wa-page-change	—
+A033	data-grid	evento	wa-row-collapse	—
+A033	data-grid	evento	wa-row-expand	—
+A033	data-grid	evento	wa-row-select	—
+A033	data-grid	evento	wa-sort-change	—
+A033	data-grid	método	autoSizeColumn	—
+A033	data-grid	método	autoSizeColumns	—
+A033	data-grid	método	collapseAllRows	—
+A033	data-grid	método	collapseRow	—
+A033	data-grid	método	copySelectedRows	—
+A033	data-grid	método	expandAllRows	—
+A033	data-grid	método	expandRow	—
+A033	data-grid	método	exportDataAsCsv	—
+A033	data-grid	método	focus	—
+A033	data-grid	método	getColumnFacets	—
+A033	data-grid	método	getColumnPin	—
+A033	data-grid	método	getDataAsCsv	—
+A033	data-grid	método	getProcessedRows	—
+A033	data-grid	método	getState	—
+A033	data-grid	método	getVisibleRows	—
+A033	data-grid	método	pinColumn	—
+A033	data-grid	método	reload	—
+A033	data-grid	método	resetColumns	—
+A033	data-grid	método	resetState	—
+A033	data-grid	método	scrollToIndex	—
+A033	data-grid	método	setState	—
+A033	data-grid	método	sizeColumnsToFit	—
+A033	data-grid	método	toggleColumn	—
+A033	data-grid	parte	body	—
+A033	data-grid	parte	cell	—
+A033	data-grid	parte	column-menu	—
+A033	data-grid	parte	column-menu-button	—
+A033	data-grid	parte	columns-menu	—
+A033	data-grid	parte	data-grid	—
+A033	data-grid	parte	drag-ghost	—
+A033	data-grid	parte	ellipsis	—
+A033	data-grid	parte	empty	—
+A033	data-grid	parte	expand-button	—
+A033	data-grid	parte	filter-button	—
+A033	data-grid	parte	filter-panel	—
+A033	data-grid	parte	first-button	—
+A033	data-grid	parte	footer	—
+A033	data-grid	parte	footer-cell	—
+A033	data-grid	parte	footer-row	—
+A033	data-grid	parte	group-count	—
+A033	data-grid	parte	group-row	—
+A033	data-grid	parte	group-value	—
+A033	data-grid	parte	header	—
+A033	data-grid	parte	header-cell	—
+A033	data-grid	parte	last-button	—
+A033	data-grid	parte	live-region	—
+A033	data-grid	parte	loading-overlay	—
+A033	data-grid	parte	next-button	—
+A033	data-grid	parte	no-results	—
+A033	data-grid	parte	page	—
+A033	data-grid	parte	page-current	—
+A033	data-grid	parte	page-size	—
+A033	data-grid	parte	pager	—
+A033	data-grid	parte	pager-button	—
+A033	data-grid	parte	pin-indicator	—
+A033	data-grid	parte	previous-button	—
+A033	data-grid	parte	resize-handle	—
+A033	data-grid	parte	row	—
+A033	data-grid	parte	row-detail	—
+A033	data-grid	parte	search	—
+A033	data-grid	parte	select-all-checkbox	—
+A033	data-grid	parte	sort-indicator	—
+A033	data-grid	parte	sort-number	—
+A033	data-grid	parte	table	—
+A033	data-grid	parte	toolbar	—
+A045	video	atributo	autoplay-muted	—
+A045	video	atributo	autoplay-on-visible	—
+A045	video	atributo	icon-library	—
+A045	video	campo	autoplay	boolean / padrão false
+A045	video	campo	autoplayMuted	boolean / padrão false
+A045	video	campo	autoplayOnVisible	boolean / padrão false
+A045	video	campo	controls	'none' | 'standard' | 'full' / padrão 'standard'
+A045	video	campo	currentTime	number / padrão 0
+A045	video	campo	duration	number / padrão 0
+A045	video	campo	iconLibrary	string / padrão 'system'
+A045	video	campo	loop	boolean / padrão false
+A045	video	campo	muted	boolean / padrão false
+A045	video	campo	playing	boolean / padrão false
+A045	video	campo	poster	string / padrão ''
+A045	video	campo	preload	'auto' | 'metadata' | 'none' / padrão 'metadata'
+A045	video	campo	src	string / padrão ''
+A045	video	campo	thumbnails	string / padrão ''
+A045	video	campo	title	string / padrão ''
+A045	video	campo	volume	number / padrão 1
+A045	video	encaixe	controls-after-play	—
+A045	video	encaixe	controls-start	—
+A045	video	encaixe	exit-fullscreen-icon	—
+A045	video	encaixe	fullscreen-icon	—
+A045	video	encaixe	mute-icon	—
+A045	video	encaixe	pause-icon	—
+A045	video	encaixe	play-icon	—
+A045	video	encaixe	poster-icon	—
+A045	video	encaixe	volume-icon	—
+A045	video	estilo	--controls-background	padrão var(--wa-color-surface-default)
+A045	video	estilo	--controls-color	padrão white
+A045	video	estilo	--poster-play-button-background	padrão var(--wa-color-surface-default)
+A045	video	evento	ended	—
+A045	video	evento	error	—
+A045	video	evento	loadedmetadata	—
+A045	video	evento	pause	—
+A045	video	evento	play	—
+A045	video	evento	timeupdate	—
+A045	video	evento	volumechange	—
+A045	video	método	exitFullscreen	—
+A045	video	método	getState	—
+A045	video	método	getVideoElement	—
+A045	video	método	pause	—
+A045	video	método	play	—
+A045	video	método	requestFullscreen	—
+A045	video	método	seek	—
+A045	video	método	setPlaybackRate	—
+A045	video	método	setVolume	—
+A045	video	método	toggleMute	—
+A045	video	método	togglePlay	—
+A045	video	parte	base	—
+A045	video	parte	caption	—
+A045	video	parte	caption-overlay	—
+A045	video	parte	controls	—
+A045	video	parte	controls-overlay	—
+A045	video	parte	poster-overlay	—
+A045	video	parte	poster-play-button	—
+A045	video	parte	thumbnail	—
+A045	video	parte	timeline	—
+A045	video	parte	timeline-indicator	—
+A045	video	parte	timeline-thumb	—
+A045	video	parte	timeline-track	—
+A045	video	parte	video	—
+A045	video	parte	video-title-overlay	—
+A045	video	parte	video-wrapper	—
+A046	video-playlist	atributo	icon-library	—
+A046	video-playlist	campo	controls	'none' | 'standard' | 'full' / padrão 'full'
+A046	video-playlist	campo	iconLibrary	string / padrão 'system'
+A046	video-playlist	evento	wa-video-change	—
+A046	video-playlist	método	goTo	—
+A046	video-playlist	método	next	—
+A046	video-playlist	método	previous	—
+A046	video-playlist	parte	base	—
+A046	video-playlist	parte	playlist	—
+A046	video-playlist	parte	playlist-duration	—
+A046	video-playlist	parte	playlist-item	—
+A046	video-playlist	parte	playlist-thumbnail	—
+A046	video-playlist	parte	playlist-title	—
+A046	video-playlist	parte	video-playlist	—
+A053	bar-chart	atributo	index-axis	—
+A053	bar-chart	atributo	legend-position	—
+A053	bar-chart	atributo	without-animation	—
+A053	bar-chart	atributo	without-legend	—
+A053	bar-chart	atributo	without-tooltip	—
+A053	bar-chart	atributo	x-label	—
+A053	bar-chart	atributo	y-label	—
+A053	bar-chart	campo	config	ChartJS['config']
+A053	bar-chart	campo	description	string | null / padrão null
+A053	bar-chart	campo	grid	'x' | 'y' | 'both' | 'none' / padrão 'both'
+A053	bar-chart	campo	indexAxis	'x' | 'y' / padrão 'x'
+A053	bar-chart	campo	label	string | null / padrão null
+A053	bar-chart	campo	legendPosition	LayoutPosition | 'start' | 'end' / padrão 'top'
+A053	bar-chart	campo	max	number | null / padrão null
+A053	bar-chart	campo	min	number | null / padrão null
+A053	bar-chart	campo	plugins	array / padrão []
+A053	bar-chart	campo	stacked	boolean / padrão false
+A053	bar-chart	campo	type	ChartType / padrão 'bar'
+A053	bar-chart	campo	withoutAnimation	boolean / padrão false
+A053	bar-chart	campo	withoutLegend	boolean / padrão false
+A053	bar-chart	campo	withoutTooltip	boolean / padrão false
+A053	bar-chart	campo	xLabel	string | null / padrão null
+A053	bar-chart	campo	yLabel	string | null / padrão null
+A053	bar-chart	estilo	--border-color-1	padrão var(--wa-color-blue-60)
+A053	bar-chart	estilo	--border-color-2	padrão var(--wa-color-pink-60)
+A053	bar-chart	estilo	--border-color-3	padrão var(--wa-color-green-60)
+A053	bar-chart	estilo	--border-color-4	padrão var(--wa-color-yellow-60)
+A053	bar-chart	estilo	--border-color-5	padrão var(--wa-color-purple-60)
+A053	bar-chart	estilo	--border-color-6	padrão var(--wa-color-orange-60)
+A053	bar-chart	estilo	--border-radius	padrão var(--wa-border-radius-s)
+A053	bar-chart	estilo	--border-width	padrão var(--wa-border-width-s)
+A053	bar-chart	estilo	--fill-color-1	padrão color-mix(in srgb, var(--wa-color-blue-60) 40%, transparent)
+A053	bar-chart	estilo	--fill-color-2	padrão color-mix(in srgb, var(--wa-color-pink-60) 40%, transparent)
+A053	bar-chart	estilo	--fill-color-3	padrão color-mix(in srgb, var(--wa-color-green-60) 40%, transparent)
+A053	bar-chart	estilo	--fill-color-4	padrão color-mix(in srgb, var(--wa-color-yellow-60) 40%, transparent)
+A053	bar-chart	estilo	--fill-color-5	padrão color-mix(in srgb, var(--wa-color-purple-60) 40%, transparent)
+A053	bar-chart	estilo	--fill-color-6	padrão color-mix(in srgb, var(--wa-color-orange-60) 40%, transparent)
+A053	bar-chart	estilo	--grid-border-width	padrão var(--wa-border-width-s)
+A053	bar-chart	estilo	--grid-color	padrão var(--wa-color-neutral-border-quiet)
+A053	bar-chart	estilo	--line-border-width	padrão var(--wa-border-width-m)
+A053	bar-chart	estilo	--point-radius	padrão var(--wa-border-width-m)
+A053	bubble-chart	atributo	index-axis	—
+A053	bubble-chart	atributo	legend-position	—
+A053	bubble-chart	atributo	without-animation	—
+A053	bubble-chart	atributo	without-legend	—
+A053	bubble-chart	atributo	without-tooltip	—
+A053	bubble-chart	atributo	x-label	—
+A053	bubble-chart	atributo	y-label	—
+A053	bubble-chart	campo	config	ChartJS['config']
+A053	bubble-chart	campo	description	string | null / padrão null
+A053	bubble-chart	campo	grid	'x' | 'y' | 'both' | 'none' / padrão 'both'
+A053	bubble-chart	campo	indexAxis	'x' | 'y' / padrão 'x'
+A053	bubble-chart	campo	label	string | null / padrão null
+A053	bubble-chart	campo	legendPosition	LayoutPosition | 'start' | 'end' / padrão 'top'
+A053	bubble-chart	campo	max	number | null / padrão null
+A053	bubble-chart	campo	min	number | null / padrão null
+A053	bubble-chart	campo	plugins	array / padrão []
+A053	bubble-chart	campo	stacked	boolean / padrão false
+A053	bubble-chart	campo	type	ChartType / padrão 'bubble'
+A053	bubble-chart	campo	withoutAnimation	boolean / padrão false
+A053	bubble-chart	campo	withoutLegend	boolean / padrão false
+A053	bubble-chart	campo	withoutTooltip	boolean / padrão false
+A053	bubble-chart	campo	xLabel	string | null / padrão null
+A053	bubble-chart	campo	yLabel	string | null / padrão null
+A053	bubble-chart	estilo	--border-color-1	padrão var(--wa-color-blue-60)
+A053	bubble-chart	estilo	--border-color-2	padrão var(--wa-color-pink-60)
+A053	bubble-chart	estilo	--border-color-3	padrão var(--wa-color-green-60)
+A053	bubble-chart	estilo	--border-color-4	padrão var(--wa-color-yellow-60)
+A053	bubble-chart	estilo	--border-color-5	padrão var(--wa-color-purple-60)
+A053	bubble-chart	estilo	--border-color-6	padrão var(--wa-color-orange-60)
+A053	bubble-chart	estilo	--border-radius	padrão var(--wa-border-radius-s)
+A053	bubble-chart	estilo	--border-width	padrão var(--wa-border-width-s)
+A053	bubble-chart	estilo	--fill-color-1	padrão color-mix(in srgb, var(--wa-color-blue-60) 40%, transparent)
+A053	bubble-chart	estilo	--fill-color-2	padrão color-mix(in srgb, var(--wa-color-pink-60) 40%, transparent)
+A053	bubble-chart	estilo	--fill-color-3	padrão color-mix(in srgb, var(--wa-color-green-60) 40%, transparent)
+A053	bubble-chart	estilo	--fill-color-4	padrão color-mix(in srgb, var(--wa-color-yellow-60) 40%, transparent)
+A053	bubble-chart	estilo	--fill-color-5	padrão color-mix(in srgb, var(--wa-color-purple-60) 40%, transparent)
+A053	bubble-chart	estilo	--fill-color-6	padrão color-mix(in srgb, var(--wa-color-orange-60) 40%, transparent)
+A053	bubble-chart	estilo	--grid-border-width	padrão var(--wa-border-width-s)
+A053	bubble-chart	estilo	--grid-color	padrão var(--wa-color-neutral-border-quiet)
+A053	bubble-chart	estilo	--line-border-width	padrão var(--wa-border-width-m)
+A053	bubble-chart	estilo	--point-radius	padrão var(--wa-border-width-m)
+A053	chart	atributo	index-axis	—
+A053	chart	atributo	legend-position	—
+A053	chart	atributo	without-animation	—
+A053	chart	atributo	without-legend	—
+A053	chart	atributo	without-tooltip	—
+A053	chart	atributo	x-label	—
+A053	chart	atributo	y-label	—
+A053	chart	campo	config	ChartJS['config']
+A053	chart	campo	description	string | null / padrão null
+A053	chart	campo	grid	'x' | 'y' | 'both' | 'none' / padrão 'both'
+A053	chart	campo	indexAxis	'x' | 'y' / padrão 'x'
+A053	chart	campo	label	string | null / padrão null
+A053	chart	campo	legendPosition	LayoutPosition | 'start' | 'end' / padrão 'top'
+A053	chart	campo	max	number | null / padrão null
+A053	chart	campo	min	number | null / padrão null
+A053	chart	campo	plugins	array / padrão []
+A053	chart	campo	stacked	boolean / padrão false
+A053	chart	campo	type	ChartType / padrão 'bar'
+A053	chart	campo	withoutAnimation	boolean / padrão false
+A053	chart	campo	withoutLegend	boolean / padrão false
+A053	chart	campo	withoutTooltip	boolean / padrão false
+A053	chart	campo	xLabel	string | null / padrão null
+A053	chart	campo	yLabel	string | null / padrão null
+A053	chart	estilo	--border-color-1	padrão var(--wa-color-blue-60)
+A053	chart	estilo	--border-color-2	padrão var(--wa-color-pink-60)
+A053	chart	estilo	--border-color-3	padrão var(--wa-color-green-60)
+A053	chart	estilo	--border-color-4	padrão var(--wa-color-yellow-60)
+A053	chart	estilo	--border-color-5	padrão var(--wa-color-purple-60)
+A053	chart	estilo	--border-color-6	padrão var(--wa-color-orange-60)
+A053	chart	estilo	--border-radius	padrão var(--wa-border-radius-s)
+A053	chart	estilo	--border-width	padrão var(--wa-border-width-s)
+A053	chart	estilo	--fill-color-1	padrão color-mix(in srgb, var(--wa-color-blue-60) 40%, transparent)
+A053	chart	estilo	--fill-color-2	padrão color-mix(in srgb, var(--wa-color-pink-60) 40%, transparent)
+A053	chart	estilo	--fill-color-3	padrão color-mix(in srgb, var(--wa-color-green-60) 40%, transparent)
+A053	chart	estilo	--fill-color-4	padrão color-mix(in srgb, var(--wa-color-yellow-60) 40%, transparent)
+A053	chart	estilo	--fill-color-5	padrão color-mix(in srgb, var(--wa-color-purple-60) 40%, transparent)
+A053	chart	estilo	--fill-color-6	padrão color-mix(in srgb, var(--wa-color-orange-60) 40%, transparent)
+A053	chart	estilo	--grid-border-width	padrão var(--wa-border-width-s)
+A053	chart	estilo	--grid-color	padrão var(--wa-color-neutral-border-quiet)
+A053	chart	estilo	--line-border-width	padrão var(--wa-border-width-m)
+A053	chart	estilo	--point-radius	padrão var(--wa-border-width-m)
+A053	doughnut-chart	atributo	index-axis	—
+A053	doughnut-chart	atributo	legend-position	—
+A053	doughnut-chart	atributo	without-animation	—
+A053	doughnut-chart	atributo	without-legend	—
+A053	doughnut-chart	atributo	without-tooltip	—
+A053	doughnut-chart	atributo	x-label	—
+A053	doughnut-chart	atributo	y-label	—
+A053	doughnut-chart	campo	config	ChartJS['config']
+A053	doughnut-chart	campo	description	string | null / padrão null
+A053	doughnut-chart	campo	grid	'x' | 'y' | 'both' | 'none' / padrão 'both'
+A053	doughnut-chart	campo	indexAxis	'x' | 'y' / padrão 'x'
+A053	doughnut-chart	campo	label	string | null / padrão null
+A053	doughnut-chart	campo	legendPosition	LayoutPosition | 'start' | 'end' / padrão 'top'
+A053	doughnut-chart	campo	max	number | null / padrão null
+A053	doughnut-chart	campo	min	number | null / padrão null
+A053	doughnut-chart	campo	plugins	array / padrão []
+A053	doughnut-chart	campo	stacked	boolean / padrão false
+A053	doughnut-chart	campo	type	ChartType / padrão 'doughnut'
+A053	doughnut-chart	campo	withoutAnimation	boolean / padrão false
+A053	doughnut-chart	campo	withoutLegend	boolean / padrão false
+A053	doughnut-chart	campo	withoutTooltip	boolean / padrão false
+A053	doughnut-chart	campo	xLabel	string | null / padrão null
+A053	doughnut-chart	campo	yLabel	string | null / padrão null
+A053	doughnut-chart	estilo	--border-color-1	padrão var(--wa-color-blue-60)
+A053	doughnut-chart	estilo	--border-color-2	padrão var(--wa-color-pink-60)
+A053	doughnut-chart	estilo	--border-color-3	padrão var(--wa-color-green-60)
+A053	doughnut-chart	estilo	--border-color-4	padrão var(--wa-color-yellow-60)
+A053	doughnut-chart	estilo	--border-color-5	padrão var(--wa-color-purple-60)
+A053	doughnut-chart	estilo	--border-color-6	padrão var(--wa-color-orange-60)
+A053	doughnut-chart	estilo	--border-radius	padrão var(--wa-border-radius-s)
+A053	doughnut-chart	estilo	--border-width	padrão var(--wa-border-width-s)
+A053	doughnut-chart	estilo	--fill-color-1	padrão color-mix(in srgb, var(--wa-color-blue-60) 40%, transparent)
+A053	doughnut-chart	estilo	--fill-color-2	padrão color-mix(in srgb, var(--wa-color-pink-60) 40%, transparent)
+A053	doughnut-chart	estilo	--fill-color-3	padrão color-mix(in srgb, var(--wa-color-green-60) 40%, transparent)
+A053	doughnut-chart	estilo	--fill-color-4	padrão color-mix(in srgb, var(--wa-color-yellow-60) 40%, transparent)
+A053	doughnut-chart	estilo	--fill-color-5	padrão color-mix(in srgb, var(--wa-color-purple-60) 40%, transparent)
+A053	doughnut-chart	estilo	--fill-color-6	padrão color-mix(in srgb, var(--wa-color-orange-60) 40%, transparent)
+A053	doughnut-chart	estilo	--grid-border-width	padrão var(--wa-border-width-s)
+A053	doughnut-chart	estilo	--grid-color	padrão var(--wa-color-neutral-border-quiet)
+A053	doughnut-chart	estilo	--line-border-width	padrão var(--wa-border-width-m)
+A053	doughnut-chart	estilo	--point-radius	padrão var(--wa-border-width-m)
+A053	line-chart	atributo	index-axis	—
+A053	line-chart	atributo	legend-position	—
+A053	line-chart	atributo	without-animation	—
+A053	line-chart	atributo	without-legend	—
+A053	line-chart	atributo	without-tooltip	—
+A053	line-chart	atributo	x-label	—
+A053	line-chart	atributo	y-label	—
+A053	line-chart	campo	config	ChartJS['config']
+A053	line-chart	campo	description	string | null / padrão null
+A053	line-chart	campo	grid	'x' | 'y' | 'both' | 'none' / padrão 'both'
+A053	line-chart	campo	indexAxis	'x' | 'y' / padrão 'x'
+A053	line-chart	campo	label	string | null / padrão null
+A053	line-chart	campo	legendPosition	LayoutPosition | 'start' | 'end' / padrão 'top'
+A053	line-chart	campo	max	number | null / padrão null
+A053	line-chart	campo	min	number | null / padrão null
+A053	line-chart	campo	plugins	array / padrão []
+A053	line-chart	campo	stacked	boolean / padrão false
+A053	line-chart	campo	type	ChartType / padrão 'line'
+A053	line-chart	campo	withoutAnimation	boolean / padrão false
+A053	line-chart	campo	withoutLegend	boolean / padrão false
+A053	line-chart	campo	withoutTooltip	boolean / padrão false
+A053	line-chart	campo	xLabel	string | null / padrão null
+A053	line-chart	campo	yLabel	string | null / padrão null
+A053	line-chart	estilo	--border-color-1	padrão var(--wa-color-blue-60)
+A053	line-chart	estilo	--border-color-2	padrão var(--wa-color-pink-60)
+A053	line-chart	estilo	--border-color-3	padrão var(--wa-color-green-60)
+A053	line-chart	estilo	--border-color-4	padrão var(--wa-color-yellow-60)
+A053	line-chart	estilo	--border-color-5	padrão var(--wa-color-purple-60)
+A053	line-chart	estilo	--border-color-6	padrão var(--wa-color-orange-60)
+A053	line-chart	estilo	--border-radius	padrão var(--wa-border-radius-s)
+A053	line-chart	estilo	--border-width	padrão var(--wa-border-width-s)
+A053	line-chart	estilo	--fill-color-1	padrão color-mix(in srgb, var(--wa-color-blue-60) 40%, transparent)
+A053	line-chart	estilo	--fill-color-2	padrão color-mix(in srgb, var(--wa-color-pink-60) 40%, transparent)
+A053	line-chart	estilo	--fill-color-3	padrão color-mix(in srgb, var(--wa-color-green-60) 40%, transparent)
+A053	line-chart	estilo	--fill-color-4	padrão color-mix(in srgb, var(--wa-color-yellow-60) 40%, transparent)
+A053	line-chart	estilo	--fill-color-5	padrão color-mix(in srgb, var(--wa-color-purple-60) 40%, transparent)
+A053	line-chart	estilo	--fill-color-6	padrão color-mix(in srgb, var(--wa-color-orange-60) 40%, transparent)
+A053	line-chart	estilo	--grid-border-width	padrão var(--wa-border-width-s)
+A053	line-chart	estilo	--grid-color	padrão var(--wa-color-neutral-border-quiet)
+A053	line-chart	estilo	--line-border-width	padrão var(--wa-border-width-m)
+A053	line-chart	estilo	--point-radius	padrão var(--wa-border-width-m)
+A053	pie-chart	atributo	index-axis	—
+A053	pie-chart	atributo	legend-position	—
+A053	pie-chart	atributo	without-animation	—
+A053	pie-chart	atributo	without-legend	—
+A053	pie-chart	atributo	without-tooltip	—
+A053	pie-chart	atributo	x-label	—
+A053	pie-chart	atributo	y-label	—
+A053	pie-chart	campo	config	ChartJS['config']
+A053	pie-chart	campo	description	string | null / padrão null
+A053	pie-chart	campo	grid	'x' | 'y' | 'both' | 'none' / padrão 'both'
+A053	pie-chart	campo	indexAxis	'x' | 'y' / padrão 'x'
+A053	pie-chart	campo	label	string | null / padrão null
+A053	pie-chart	campo	legendPosition	LayoutPosition | 'start' | 'end' / padrão 'top'
+A053	pie-chart	campo	max	number | null / padrão null
+A053	pie-chart	campo	min	number | null / padrão null
+A053	pie-chart	campo	plugins	array / padrão []
+A053	pie-chart	campo	stacked	boolean / padrão false
+A053	pie-chart	campo	type	ChartType / padrão 'pie'
+A053	pie-chart	campo	withoutAnimation	boolean / padrão false
+A053	pie-chart	campo	withoutLegend	boolean / padrão false
+A053	pie-chart	campo	withoutTooltip	boolean / padrão false
+A053	pie-chart	campo	xLabel	string | null / padrão null
+A053	pie-chart	campo	yLabel	string | null / padrão null
+A053	pie-chart	estilo	--border-color-1	padrão var(--wa-color-blue-60)
+A053	pie-chart	estilo	--border-color-2	padrão var(--wa-color-pink-60)
+A053	pie-chart	estilo	--border-color-3	padrão var(--wa-color-green-60)
+A053	pie-chart	estilo	--border-color-4	padrão var(--wa-color-yellow-60)
+A053	pie-chart	estilo	--border-color-5	padrão var(--wa-color-purple-60)
+A053	pie-chart	estilo	--border-color-6	padrão var(--wa-color-orange-60)
+A053	pie-chart	estilo	--border-radius	padrão var(--wa-border-radius-s)
+A053	pie-chart	estilo	--border-width	padrão var(--wa-border-width-s)
+A053	pie-chart	estilo	--fill-color-1	padrão color-mix(in srgb, var(--wa-color-blue-60) 40%, transparent)
+A053	pie-chart	estilo	--fill-color-2	padrão color-mix(in srgb, var(--wa-color-pink-60) 40%, transparent)
+A053	pie-chart	estilo	--fill-color-3	padrão color-mix(in srgb, var(--wa-color-green-60) 40%, transparent)
+A053	pie-chart	estilo	--fill-color-4	padrão color-mix(in srgb, var(--wa-color-yellow-60) 40%, transparent)
+A053	pie-chart	estilo	--fill-color-5	padrão color-mix(in srgb, var(--wa-color-purple-60) 40%, transparent)
+A053	pie-chart	estilo	--fill-color-6	padrão color-mix(in srgb, var(--wa-color-orange-60) 40%, transparent)
+A053	pie-chart	estilo	--grid-border-width	padrão var(--wa-border-width-s)
+A053	pie-chart	estilo	--grid-color	padrão var(--wa-color-neutral-border-quiet)
+A053	pie-chart	estilo	--line-border-width	padrão var(--wa-border-width-m)
+A053	pie-chart	estilo	--point-radius	padrão var(--wa-border-width-m)
+A053	polar-area-chart	atributo	index-axis	—
+A053	polar-area-chart	atributo	legend-position	—
+A053	polar-area-chart	atributo	without-animation	—
+A053	polar-area-chart	atributo	without-legend	—
+A053	polar-area-chart	atributo	without-tooltip	—
+A053	polar-area-chart	atributo	x-label	—
+A053	polar-area-chart	atributo	y-label	—
+A053	polar-area-chart	campo	config	ChartJS['config']
+A053	polar-area-chart	campo	description	string | null / padrão null
+A053	polar-area-chart	campo	grid	'x' | 'y' | 'both' | 'none' / padrão 'both'
+A053	polar-area-chart	campo	indexAxis	'x' | 'y' / padrão 'x'
+A053	polar-area-chart	campo	label	string | null / padrão null
+A053	polar-area-chart	campo	legendPosition	LayoutPosition | 'start' | 'end' / padrão 'top'
+A053	polar-area-chart	campo	max	number | null / padrão null
+A053	polar-area-chart	campo	min	number | null / padrão null
+A053	polar-area-chart	campo	plugins	array / padrão []
+A053	polar-area-chart	campo	stacked	boolean / padrão false
+A053	polar-area-chart	campo	type	ChartType / padrão 'polarArea'
+A053	polar-area-chart	campo	withoutAnimation	boolean / padrão false
+A053	polar-area-chart	campo	withoutLegend	boolean / padrão false
+A053	polar-area-chart	campo	withoutTooltip	boolean / padrão false
+A053	polar-area-chart	campo	xLabel	string | null / padrão null
+A053	polar-area-chart	campo	yLabel	string | null / padrão null
+A053	polar-area-chart	estilo	--border-color-1	padrão var(--wa-color-blue-60)
+A053	polar-area-chart	estilo	--border-color-2	padrão var(--wa-color-pink-60)
+A053	polar-area-chart	estilo	--border-color-3	padrão var(--wa-color-green-60)
+A053	polar-area-chart	estilo	--border-color-4	padrão var(--wa-color-yellow-60)
+A053	polar-area-chart	estilo	--border-color-5	padrão var(--wa-color-purple-60)
+A053	polar-area-chart	estilo	--border-color-6	padrão var(--wa-color-orange-60)
+A053	polar-area-chart	estilo	--border-radius	padrão var(--wa-border-radius-s)
+A053	polar-area-chart	estilo	--border-width	padrão var(--wa-border-width-s)
+A053	polar-area-chart	estilo	--fill-color-1	padrão color-mix(in srgb, var(--wa-color-blue-60) 40%, transparent)
+A053	polar-area-chart	estilo	--fill-color-2	padrão color-mix(in srgb, var(--wa-color-pink-60) 40%, transparent)
+A053	polar-area-chart	estilo	--fill-color-3	padrão color-mix(in srgb, var(--wa-color-green-60) 40%, transparent)
+A053	polar-area-chart	estilo	--fill-color-4	padrão color-mix(in srgb, var(--wa-color-yellow-60) 40%, transparent)
+A053	polar-area-chart	estilo	--fill-color-5	padrão color-mix(in srgb, var(--wa-color-purple-60) 40%, transparent)
+A053	polar-area-chart	estilo	--fill-color-6	padrão color-mix(in srgb, var(--wa-color-orange-60) 40%, transparent)
+A053	polar-area-chart	estilo	--grid-border-width	padrão var(--wa-border-width-s)
+A053	polar-area-chart	estilo	--grid-color	padrão var(--wa-color-neutral-border-quiet)
+A053	polar-area-chart	estilo	--line-border-width	padrão var(--wa-border-width-m)
+A053	polar-area-chart	estilo	--point-radius	padrão var(--wa-border-width-m)
+A053	radar-chart	atributo	index-axis	—
+A053	radar-chart	atributo	legend-position	—
+A053	radar-chart	atributo	without-animation	—
+A053	radar-chart	atributo	without-legend	—
+A053	radar-chart	atributo	without-tooltip	—
+A053	radar-chart	atributo	x-label	—
+A053	radar-chart	atributo	y-label	—
+A053	radar-chart	campo	config	ChartJS['config']
+A053	radar-chart	campo	description	string | null / padrão null
+A053	radar-chart	campo	grid	'x' | 'y' | 'both' | 'none' / padrão 'both'
+A053	radar-chart	campo	indexAxis	'x' | 'y' / padrão 'x'
+A053	radar-chart	campo	label	string | null / padrão null
+A053	radar-chart	campo	legendPosition	LayoutPosition | 'start' | 'end' / padrão 'top'
+A053	radar-chart	campo	max	number | null / padrão null
+A053	radar-chart	campo	min	number | null / padrão null
+A053	radar-chart	campo	plugins	array / padrão []
+A053	radar-chart	campo	stacked	boolean / padrão false
+A053	radar-chart	campo	type	ChartType / padrão 'radar'
+A053	radar-chart	campo	withoutAnimation	boolean / padrão false
+A053	radar-chart	campo	withoutLegend	boolean / padrão false
+A053	radar-chart	campo	withoutTooltip	boolean / padrão false
+A053	radar-chart	campo	xLabel	string | null / padrão null
+A053	radar-chart	campo	yLabel	string | null / padrão null
+A053	radar-chart	estilo	--border-color-1	padrão var(--wa-color-blue-60)
+A053	radar-chart	estilo	--border-color-2	padrão var(--wa-color-pink-60)
+A053	radar-chart	estilo	--border-color-3	padrão var(--wa-color-green-60)
+A053	radar-chart	estilo	--border-color-4	padrão var(--wa-color-yellow-60)
+A053	radar-chart	estilo	--border-color-5	padrão var(--wa-color-purple-60)
+A053	radar-chart	estilo	--border-color-6	padrão var(--wa-color-orange-60)
+A053	radar-chart	estilo	--border-radius	padrão var(--wa-border-radius-s)
+A053	radar-chart	estilo	--border-width	padrão var(--wa-border-width-s)
+A053	radar-chart	estilo	--fill-color-1	padrão color-mix(in srgb, var(--wa-color-blue-60) 40%, transparent)
+A053	radar-chart	estilo	--fill-color-2	padrão color-mix(in srgb, var(--wa-color-pink-60) 40%, transparent)
+A053	radar-chart	estilo	--fill-color-3	padrão color-mix(in srgb, var(--wa-color-green-60) 40%, transparent)
+A053	radar-chart	estilo	--fill-color-4	padrão color-mix(in srgb, var(--wa-color-yellow-60) 40%, transparent)
+A053	radar-chart	estilo	--fill-color-5	padrão color-mix(in srgb, var(--wa-color-purple-60) 40%, transparent)
+A053	radar-chart	estilo	--fill-color-6	padrão color-mix(in srgb, var(--wa-color-orange-60) 40%, transparent)
+A053	radar-chart	estilo	--grid-border-width	padrão var(--wa-border-width-s)
+A053	radar-chart	estilo	--grid-color	padrão var(--wa-color-neutral-border-quiet)
+A053	radar-chart	estilo	--line-border-width	padrão var(--wa-border-width-m)
+A053	radar-chart	estilo	--point-radius	padrão var(--wa-border-width-m)
+A053	scatter-chart	atributo	index-axis	—
+A053	scatter-chart	atributo	legend-position	—
+A053	scatter-chart	atributo	without-animation	—
+A053	scatter-chart	atributo	without-legend	—
+A053	scatter-chart	atributo	without-tooltip	—
+A053	scatter-chart	atributo	x-label	—
+A053	scatter-chart	atributo	y-label	—
+A053	scatter-chart	campo	config	ChartJS['config']
+A053	scatter-chart	campo	description	string | null / padrão null
+A053	scatter-chart	campo	grid	'x' | 'y' | 'both' | 'none' / padrão 'both'
+A053	scatter-chart	campo	indexAxis	'x' | 'y' / padrão 'x'
+A053	scatter-chart	campo	label	string | null / padrão null
+A053	scatter-chart	campo	legendPosition	LayoutPosition | 'start' | 'end' / padrão 'top'
+A053	scatter-chart	campo	max	number | null / padrão null
+A053	scatter-chart	campo	min	number | null / padrão null
+A053	scatter-chart	campo	plugins	array / padrão []
+A053	scatter-chart	campo	stacked	boolean / padrão false
+A053	scatter-chart	campo	type	ChartType / padrão 'scatter'
+A053	scatter-chart	campo	withoutAnimation	boolean / padrão false
+A053	scatter-chart	campo	withoutLegend	boolean / padrão false
+A053	scatter-chart	campo	withoutTooltip	boolean / padrão false
+A053	scatter-chart	campo	xLabel	string | null / padrão null
+A053	scatter-chart	campo	yLabel	string | null / padrão null
+A053	scatter-chart	estilo	--border-color-1	padrão var(--wa-color-blue-60)
+A053	scatter-chart	estilo	--border-color-2	padrão var(--wa-color-pink-60)
+A053	scatter-chart	estilo	--border-color-3	padrão var(--wa-color-green-60)
+A053	scatter-chart	estilo	--border-color-4	padrão var(--wa-color-yellow-60)
+A053	scatter-chart	estilo	--border-color-5	padrão var(--wa-color-purple-60)
+A053	scatter-chart	estilo	--border-color-6	padrão var(--wa-color-orange-60)
+A053	scatter-chart	estilo	--border-radius	padrão var(--wa-border-radius-s)
+A053	scatter-chart	estilo	--border-width	padrão var(--wa-border-width-s)
+A053	scatter-chart	estilo	--fill-color-1	padrão color-mix(in srgb, var(--wa-color-blue-60) 40%, transparent)
+A053	scatter-chart	estilo	--fill-color-2	padrão color-mix(in srgb, var(--wa-color-pink-60) 40%, transparent)
+A053	scatter-chart	estilo	--fill-color-3	padrão color-mix(in srgb, var(--wa-color-green-60) 40%, transparent)
+A053	scatter-chart	estilo	--fill-color-4	padrão color-mix(in srgb, var(--wa-color-yellow-60) 40%, transparent)
+A053	scatter-chart	estilo	--fill-color-5	padrão color-mix(in srgb, var(--wa-color-purple-60) 40%, transparent)
+A053	scatter-chart	estilo	--fill-color-6	padrão color-mix(in srgb, var(--wa-color-orange-60) 40%, transparent)
+A053	scatter-chart	estilo	--grid-border-width	padrão var(--wa-border-width-s)
+A053	scatter-chart	estilo	--grid-color	padrão var(--wa-color-neutral-border-quiet)
+A053	scatter-chart	estilo	--line-border-width	padrão var(--wa-border-width-m)
+A053	scatter-chart	estilo	--point-radius	padrão var(--wa-border-width-m)
+A054	sparkline	campo	appearance	'gradient' | 'line' | 'solid' / padrão 'solid'
+A054	sparkline	campo	curve	'linear' | 'natural' | 'step' / padrão 'linear'
+A054	sparkline	campo	data	string / padrão ''
+A054	sparkline	campo	label	string / padrão ''
+A054	sparkline	campo	trend	'positive' | 'negative' | 'neutral'
+A054	sparkline	estilo	--fill-color	—
+A054	sparkline	estilo	--line-color	—
+A054	sparkline	estilo	--line-width	—
+A054	sparkline	parte	base	—
+A054	sparkline	parte	fill	—
+A054	sparkline	parte	line	—
+A054	sparkline	parte	sparkline	—
+E025	combobox	atributo	allow-create	—
+E025	combobox	atributo	allow-custom-value	—
+E025	combobox	atributo	filter-debounce	—
+E025	combobox	atributo	max-options-visible	—
+E025	combobox	atributo	with-clear	—
+E025	combobox	atributo	with-hint	—
+E025	combobox	atributo	with-label	—
+E025	combobox	campo	allowCreate	boolean / padrão false
+E025	combobox	campo	allowCustomValue	boolean / padrão false
+E025	combobox	campo	appearance	'filled' | 'outlined' | 'filled-outlined' / padrão 'outlined'
+E025	combobox	campo	autocapitalize	'off' | 'none' | 'on' | 'sentences' | 'words' | 'characters'
+E025	combobox	campo	autocorrect	boolean
+E025	combobox	campo	currentOption	WaOption | undefined
+E025	combobox	campo	dataSource	—
+E025	combobox	campo	disabled	boolean / padrão false
+E025	combobox	campo	enterkeyhint	'enter' | 'done' | 'go' | 'next' | 'previous' | 'search' | 'send'
+E025	combobox	campo	filter	—
+E025	combobox	campo	filterDebounce	number / padrão 250
+E025	combobox	campo	form	HTMLFormElement | null
+E025	combobox	campo	getTag	—
+E025	combobox	campo	hint	string / padrão ''
+E025	combobox	campo	inputValue	string / padrão ''
+E025	combobox	campo	inputmode	'none' | 'text' | 'decimal' | 'numeric' | 'tel' | 'search' | 'email' | 'url'
+E025	combobox	campo	label	string / padrão ''
+E025	combobox	campo	loading	boolean / padrão false
+E025	combobox	campo	maxOptionsVisible	number / padrão 3
+E025	combobox	campo	multiple	boolean / padrão false
+E025	combobox	campo	name	string | null / padrão ''
+E025	combobox	campo	open	boolean / padrão false
+E025	combobox	campo	pill	boolean / padrão false
+E025	combobox	campo	placeholder	string / padrão ''
+E025	combobox	campo	placement	'top' | 'bottom' / padrão 'bottom'
+E025	combobox	campo	required	boolean / padrão false
+E025	combobox	campo	server	boolean / padrão false
+E025	combobox	campo	size	'xs' | 's' | 'm' | 'l' | 'xl' / padrão 'm'
+E025	combobox	campo	spellcheck	boolean / padrão false
+E025	combobox	campo	validationTarget	—
+E025	combobox	campo	value	—
+E025	combobox	campo	withClear	boolean / padrão false
+E025	combobox	campo	withHint	boolean / padrão false
+E025	combobox	campo	withLabel	boolean / padrão false
+E025	combobox	encaixe	clear-icon	—
+E025	combobox	encaixe	empty	—
+E025	combobox	encaixe	end	—
+E025	combobox	encaixe	error	—
+E025	combobox	encaixe	expand-icon	—
+E025	combobox	encaixe	hint	—
+E025	combobox	encaixe	label	—
+E025	combobox	encaixe	loading	—
+E025	combobox	encaixe	no-results	—
+E025	combobox	encaixe	start	—
+E025	combobox	estado	blank	—
+E025	combobox	estado	disabled	—
+E025	combobox	estado	invalid	—
+E025	combobox	estado	loading	—
+E025	combobox	estado	optional	—
+E025	combobox	estado	required	—
+E025	combobox	estado	showing-loading-row	—
+E025	combobox	estado	user-invalid	—
+E025	combobox	estado	user-valid	—
+E025	combobox	estado	valid	—
+E025	combobox	estilo	--hide-duration	padrão var(--wa-transition-fast)
+E025	combobox	estilo	--show-duration	padrão var(--wa-transition-fast)
+E025	combobox	estilo	--tag-max-size	padrão 10ch
+E025	combobox	evento	blur	—
+E025	combobox	evento	change	—
+E025	combobox	evento	focus	—
+E025	combobox	evento	input	—
+E025	combobox	evento	request	—
+E025	combobox	evento	wa-after-hide	—
+E025	combobox	evento	wa-after-show	—
+E025	combobox	evento	wa-clear	—
+E025	combobox	evento	wa-create	—
+E025	combobox	evento	wa-hide	—
+E025	combobox	evento	wa-invalid	—
+E025	combobox	evento	wa-options-error	—
+E025	combobox	evento	wa-options-request	—
+E025	combobox	evento	wa-show	—
+E025	combobox	método	blur	—
+E025	combobox	método	focus	—
+E025	combobox	método	hide	—
+E025	combobox	método	reload	—
+E025	combobox	método	setCustomValidity	—
+E025	combobox	método	show	—
+E025	combobox	parte	clear-button	—
+E025	combobox	parte	combobox	—
+E025	combobox	parte	combobox-input	—
+E025	combobox	parte	empty	—
+E025	combobox	parte	end	—
+E025	combobox	parte	error	—
+E025	combobox	parte	expand-icon	—
+E025	combobox	parte	form-control	—
+E025	combobox	parte	form-control-input	—
+E025	combobox	parte	form-control-label	—
+E025	combobox	parte	hint	—
+E025	combobox	parte	label	—
+E025	combobox	parte	listbox	—
+E025	combobox	parte	loading	—
+E025	combobox	parte	no-results	—
+E025	combobox	parte	spinner	—
+E025	combobox	parte	start	—
+E025	combobox	parte	status	—
+E025	combobox	parte	tag	—
+E025	combobox	parte	tag__content	—
+E025	combobox	parte	tag__remove-button	—
+E025	combobox	parte	tag__remove-button__base	—
+E025	combobox	parte	tag__remove-button__button	—
+E025	combobox	parte	tags	—
+E029	date-input	atributo	disable-future	—
+E029	date-input	atributo	disable-past	—
+E029	date-input	atributo	disabled-dates	—
+E029	date-input	atributo	disabled-days-of-week	—
+E029	date-input	atributo	first-day-of-week	—
+E029	date-input	atributo	max-range	—
+E029	date-input	atributo	min-range	—
+E029	date-input	atributo	page-by	—
+E029	date-input	atributo	value	—
+E029	date-input	atributo	weekday-format	—
+E029	date-input	atributo	with-clear	—
+E029	date-input	atributo	with-hint	—
+E029	date-input	atributo	with-label	—
+E029	date-input	atributo	with-outside-days	—
+E029	date-input	atributo	with-week-numbers	—
+E029	date-input	campo	appearance	'filled' | 'outlined' | 'filled-outlined' / padrão 'outlined'
+E029	date-input	campo	assumeInteractionOn	string[] / padrão ['input']
+E029	date-input	campo	autocomplete	string / padrão ''
+E029	date-input	campo	dayContent	WaDateInputDayContent | undefined
+E029	date-input	campo	defaultValue	string
+E029	date-input	campo	disableFuture	boolean / padrão false
+E029	date-input	campo	disablePast	boolean / padrão false
+E029	date-input	campo	disabled	boolean / padrão false
+E029	date-input	campo	disabledDates	string | string[] | Date[] / padrão ''
+E029	date-input	campo	disabledDaysOfWeek	string / padrão ''
+E029	date-input	campo	distance	number / padrão 0
+E029	date-input	campo	firstDayOfWeek	WaDateInputFirstDayOfWeek / padrão 'auto'
+E029	date-input	campo	form	HTMLFormElement | null
+E029	date-input	campo	hint	string / padrão ''
+E029	date-input	campo	isDateDisabled	—
+E029	date-input	campo	label	string / padrão ''
+E029	date-input	campo	max	string / padrão ''
+E029	date-input	campo	maxRange	number / padrão 0
+E029	date-input	campo	min	string / padrão ''
+E029	date-input	campo	minRange	number / padrão 0
+E029	date-input	campo	mode	WaDateInputMode / padrão 'single'
+E029	date-input	campo	months	1 | 2 / padrão 1
+E029	date-input	campo	name	string | null / padrão ''
+E029	date-input	campo	open	boolean / padrão false
+E029	date-input	campo	pageBy	'months' | 'single' / padrão 'months'
+E029	date-input	campo	pill	boolean / padrão false
+E029	date-input	campo	placement	WaDateInputPlacement / padrão 'bottom-start'
+E029	date-input	campo	readonly	boolean / padrão false
+E029	date-input	campo	required	boolean / padrão false
+E029	date-input	campo	size	WaDateInputSize | 'small' | 'medium' | 'large' / padrão 'm'
+E029	date-input	campo	today	string / padrão ''
+E029	date-input	campo	validationTarget	undefined | HTMLElement
+E029	date-input	campo	validators	Validator[] / padrão []
+E029	date-input	campo	value	string
+E029	date-input	campo	valueAsDate	Date | null
+E029	date-input	campo	valueAsRange	—
+E029	date-input	campo	weekdayFormat	'narrow' | 'short' | 'long' / padrão 'short'
+E029	date-input	campo	withClear	boolean / padrão false
+E029	date-input	campo	withHint	boolean / padrão false
+E029	date-input	campo	withLabel	boolean / padrão false
+E029	date-input	campo	withOutsideDays	boolean / padrão false
+E029	date-input	campo	withWeekNumbers	boolean / padrão false
+E029	date-input	encaixe	clear-icon	—
+E029	date-input	encaixe	day-YYYY-MM-DD	—
+E029	date-input	encaixe	end	—
+E029	date-input	encaixe	expand-icon	—
+E029	date-input	encaixe	footer	—
+E029	date-input	encaixe	hint	—
+E029	date-input	encaixe	label	—
+E029	date-input	encaixe	next-icon	—
+E029	date-input	encaixe	previous-icon	—
+E029	date-input	encaixe	start	—
+E029	date-input	estado	blank	—
+E029	date-input	estado	disabled	—
+E029	date-input	estado	open	—
+E029	date-input	estado	range	—
+E029	date-input	estilo	--hide-duration	padrão var(--wa-transition-fast)
+E029	date-input	estilo	--show-duration	padrão var(--wa-transition-fast)
+E029	date-input	evento	blur	—
+E029	date-input	evento	change	—
+E029	date-input	evento	focus	—
+E029	date-input	evento	input	—
+E029	date-input	evento	wa-after-hide	—
+E029	date-input	evento	wa-after-show	—
+E029	date-input	evento	wa-clear	—
+E029	date-input	evento	wa-hide	—
+E029	date-input	evento	wa-invalid	—
+E029	date-input	evento	wa-show	—
+E029	date-input	método	blur	—
+E029	date-input	método	clear	—
+E029	date-input	método	focus	—
+E029	date-input	método	formStateRestoreCallback	—
+E029	date-input	método	hide	—
+E029	date-input	método	resetValidity	—
+E029	date-input	método	setCustomValidity	—
+E029	date-input	método	show	—
+E029	date-input	parte	base	—
+E029	date-input	parte	clear-button	—
+E029	date-input	parte	date-input	—
+E029	date-input	parte	date-picker	—
+E029	date-input	parte	date-picker__base	—
+E029	date-input	parte	date-picker__date-picker	—
+E029	date-input	parte	date-picker__day	—
+E029	date-input	parte	date-picker__day-disabled	—
+E029	date-input	parte	date-picker__day-label	—
+E029	date-input	parte	date-picker__day-outside	—
+E029	date-input	parte	date-picker__day-placeholder	—
+E029	date-input	parte	date-picker__day-range-end	—
+E029	date-input	parte	date-picker__day-range-inner	—
+E029	date-input	parte	date-picker__day-range-preview	—
+E029	date-input	parte	date-picker__day-range-start	—
+E029	date-input	parte	date-picker__day-selected	—
+E029	date-input	parte	date-picker__day-today	—
+E029	date-input	parte	date-picker__day-weekend	—
+E029	date-input	parte	date-picker__footer	—
+E029	date-input	parte	date-picker__grid	—
+E029	date-input	parte	date-picker__header	—
+E029	date-input	parte	date-picker__month	—
+E029	date-input	parte	date-picker__month-label	—
+E029	date-input	parte	date-picker__months	—
+E029	date-input	parte	date-picker__next	—
+E029	date-input	parte	date-picker__previous	—
+E029	date-input	parte	date-picker__title	—
+E029	date-input	parte	date-picker__view-cell	—
+E029	date-input	parte	date-picker__view-grid	—
+E029	date-input	parte	date-picker__view-item	—
+E029	date-input	parte	date-picker__view-item-disabled	—
+E029	date-input	parte	date-picker__view-item-selected	—
+E029	date-input	parte	date-picker__view-item-today	—
+E029	date-input	parte	date-picker__view-row	—
+E029	date-input	parte	date-picker__weekday	—
+E029	date-input	parte	date-picker__weekdays	—
+E029	date-input	parte	date-picker__weeknumber	—
+E029	date-input	parte	date-picker__weeknumbers	—
+E029	date-input	parte	end	—
+E029	date-input	parte	expand-button	—
+E029	date-input	parte	expand-icon	—
+E029	date-input	parte	form-control	—
+E029	date-input	parte	form-control-input	—
+E029	date-input	parte	form-control-label	—
+E029	date-input	parte	hint	—
+E029	date-input	parte	input	—
+E029	date-input	parte	input-wrapper	—
+E029	date-input	parte	label	—
+E029	date-input	parte	popup	—
+E029	date-input	parte	range-separator	—
+E029	date-input	parte	segment	—
+E029	date-input	parte	segment-literal	—
+E029	date-input	parte	start	—
+E030	date-picker	atributo	disable-future	—
+E030	date-picker	atributo	disable-past	—
+E030	date-picker	atributo	disabled-dates	—
+E030	date-picker	atributo	disabled-days-of-week	—
+E030	date-picker	atributo	first-day-of-week	—
+E030	date-picker	atributo	focused-date	—
+E030	date-picker	atributo	max-range	—
+E030	date-picker	atributo	min-range	—
+E030	date-picker	atributo	page-by	—
+E030	date-picker	atributo	weekday-format	—
+E030	date-picker	atributo	with-outside-days	—
+E030	date-picker	atributo	with-week-numbers	—
+E030	date-picker	campo	dayContent	WaDatePickerDayContent | undefined
+E030	date-picker	campo	disableFuture	boolean / padrão false
+E030	date-picker	campo	disablePast	boolean / padrão false
+E030	date-picker	campo	disabled	boolean / padrão false
+E030	date-picker	campo	disabledDates	string | string[] | Date[]
+E030	date-picker	campo	disabledDaysOfWeek	string / padrão ''
+E030	date-picker	campo	firstDayOfWeek	WaDatePickerFirstDayOfWeek / padrão 'auto'
+E030	date-picker	campo	focusedDate	string / padrão ''
+E030	date-picker	campo	isDateDisabled	—
+E030	date-picker	campo	locale	string / padrão ''
+E030	date-picker	campo	max	string / padrão ''
+E030	date-picker	campo	maxRange	number / padrão 0
+E030	date-picker	campo	min	string / padrão ''
+E030	date-picker	campo	minRange	number / padrão 0
+E030	date-picker	campo	mode	WaDatePickerMode / padrão 'single'
+E030	date-picker	campo	months	1 | 2 / padrão 1
+E030	date-picker	campo	pageBy	WaDatePickerPageBy / padrão 'months'
+E030	date-picker	campo	readonly	boolean / padrão false
+E030	date-picker	campo	size	'xs' | 's' | 'm' | 'l' | 'xl' / padrão 'm'
+E030	date-picker	campo	today	string / padrão ''
+E030	date-picker	campo	value	string
+E030	date-picker	campo	valueAsDate	Date | null
+E030	date-picker	campo	valueAsRange	WaDatePickerRange
+E030	date-picker	campo	view	WaDatePickerView / padrão 'days'
+E030	date-picker	campo	weekdayFormat	WaDatePickerWeekdayFormat / padrão 'short'
+E030	date-picker	campo	withOutsideDays	boolean / padrão false
+E030	date-picker	campo	withWeekNumbers	boolean / padrão false
+E030	date-picker	encaixe	day-YYYY-MM-DD	—
+E030	date-picker	encaixe	footer	—
+E030	date-picker	encaixe	header	—
+E030	date-picker	encaixe	next-icon	—
+E030	date-picker	encaixe	previous-icon	—
+E030	date-picker	estado	disabled	—
+E030	date-picker	estado	range	—
+E030	date-picker	estado	readonly	—
+E030	date-picker	evento	change	—
+E030	date-picker	evento	input	—
+E030	date-picker	evento	wa-focus-day	—
+E030	date-picker	evento	wa-view-change	—
+E030	date-picker	método	clear	—
+E030	date-picker	método	focus	—
+E030	date-picker	método	goToDate	—
+E030	date-picker	método	goToToday	—
+E030	date-picker	parte	base	—
+E030	date-picker	parte	date-picker	—
+E030	date-picker	parte	day	—
+E030	date-picker	parte	day-disabled	—
+E030	date-picker	parte	day-label	—
+E030	date-picker	parte	day-outside	—
+E030	date-picker	parte	day-placeholder	—
+E030	date-picker	parte	day-range-end	—
+E030	date-picker	parte	day-range-inner	—
+E030	date-picker	parte	day-range-preview	—
+E030	date-picker	parte	day-range-start	—
+E030	date-picker	parte	day-selected	—
+E030	date-picker	parte	day-today	—
+E030	date-picker	parte	day-weekend	—
+E030	date-picker	parte	footer	—
+E030	date-picker	parte	grid	—
+E030	date-picker	parte	header	—
+E030	date-picker	parte	month	—
+E030	date-picker	parte	month-label	—
+E030	date-picker	parte	months	—
+E030	date-picker	parte	nav	—
+E030	date-picker	parte	next	—
+E030	date-picker	parte	previous	—
+E030	date-picker	parte	title	—
+E030	date-picker	parte	view-cell	—
+E030	date-picker	parte	view-grid	—
+E030	date-picker	parte	view-item	—
+E030	date-picker	parte	view-item-disabled	—
+E030	date-picker	parte	view-item-selected	—
+E030	date-picker	parte	view-item-today	—
+E030	date-picker	parte	view-row	—
+E030	date-picker	parte	weekday	—
+E030	date-picker	parte	weekdays	—
+E030	date-picker	parte	weeknumber	—
+E030	date-picker	parte	weeknumbers	—
+E031	file-input	atributo	with-hint	—
+E031	file-input	atributo	with-label	—
+E031	file-input	campo	accept	string / padrão ''
+E031	file-input	campo	capture	'user' | 'environment'
+E031	file-input	campo	disabled	boolean / padrão false
+E031	file-input	campo	dragging	boolean / padrão false
+E031	file-input	campo	fileCount	number
+E031	file-input	campo	files	File[] / padrão []
+E031	file-input	campo	form	HTMLFormElement | null
+E031	file-input	campo	hint	string / padrão ''
+E031	file-input	campo	label	string / padrão ''
+E031	file-input	campo	multiple	boolean / padrão false
+E031	file-input	campo	name	string | null / padrão null
+E031	file-input	campo	required	boolean / padrão false
+E031	file-input	campo	size	'xs' | 's' | 'm' | 'l' | 'xl' / padrão 'm'
+E031	file-input	campo	withHint	boolean / padrão false
+E031	file-input	campo	withLabel	boolean / padrão false
+E031	file-input	encaixe	dropzone	—
+E031	file-input	encaixe	hint	—
+E031	file-input	encaixe	label	—
+E031	file-input	estado	blank	—
+E031	file-input	estado	disabled	—
+E031	file-input	estado	dragging	—
+E031	file-input	estado	invalid	—
+E031	file-input	estado	optional	—
+E031	file-input	estado	required	—
+E031	file-input	estado	user-invalid	—
+E031	file-input	estado	user-valid	—
+E031	file-input	estado	valid	—
+E031	file-input	evento	blur	—
+E031	file-input	evento	change	—
+E031	file-input	evento	focus	—
+E031	file-input	evento	input	—
+E031	file-input	evento	wa-invalid	—
+E031	file-input	método	blur	—
+E031	file-input	método	focus	—
+E031	file-input	método	setCustomValidity	—
+E031	file-input	parte	base	—
+E031	file-input	parte	dropzone	—
+E031	file-input	parte	dropzone-icon	—
+E031	file-input	parte	dropzone-text	—
+E031	file-input	parte	file	—
+E031	file-input	parte	file-details	—
+E031	file-input	parte	file-icon	—
+E031	file-input	parte	file-image	—
+E031	file-input	parte	file-input	—
+E031	file-input	parte	file-list	—
+E031	file-input	parte	file-name	—
+E031	file-input	parte	file-size	—
+E031	file-input	parte	file-thumbnail	—
+E031	file-input	parte	form-control-label	—
+E031	file-input	parte	hint	—
+E031	file-input	parte	label	—
+E031	file-input	parte	remove-button	—
+E031	file-input	parte	remove-button__base	—
+E031	file-input	parte	remove-button__button	—
