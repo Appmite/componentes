@@ -101,3 +101,16 @@ Escape com foco no próprio acionador do painel podia devolver o foco ao grupo a
 ## Contraprovas já observadas no projeto
 
 O [ensaio do formulário](../ENSAIO-FORMULARIO.md) registra efeito de menus no grupo e nos dados enviados. Repetir E001, E003, E016 e E027 com dois grupos e sem script. O [ensaio da folha histórica](../acervo/6c4449e/README.md) registra efeito sobre um vizinho. Comparar folha isolada e conjunto nas duas ordens com os mesmos valores do hospedeiro. A [contraprova dos desenhos](https://github.com/Appmite/Appmite/blob/dev/docs/prototipos/ampliacao/README.md) mostra o custo de ampliar texto em geometria fixa. Não usar sucesso visual isolado para substituir essas provas.
+
+## Variações e regressões identificadas em notas de versão
+
+As notas identificam dimensões que uma lista de propriedades não captura. Exigir os casos abaixo nos IDs vinculados, sem atribuir ao fornecedor atual o defeito histórico.
+
+| Fonte e itens | Variação de ensaio | Resultado exigido |
+|---|---|---|
+| [Web Awesome 3.16.0](https://github.com/shoelace-style/webawesome/releases/tag/v3.16.0) · E024, B034 | Desabilitar durante a escolha de opção ou edição de cor, por teclado e ponteiro. Reabrir a lista rapidamente. | Nenhuma mudança após desabilitar. A animação anterior não pode concluir na nova abertura nem criar seleção residual. |
+| Mesma versão · E008, E034, A060 | Usar símbolo de coleção SVG, desconectar e reconectar dica em transição e hidratar indicador numérico. | Área reservada de ícone continua proporcional. Dica reflete só a intenção atual. O valor final lido independe da animação. |
+| [React Aria Components 1.23.0](https://github.com/adobe/react-spectrum/releases/tag/react-aria-components%401.23.0) · B031, B032, A034, A038, A065 | Permitir edição exata do valor deslizante, arraste só pela alça, notificação de foco por item e retorno configurável de foco. | Campo e alça preservam o mesmo valor. Selecionar texto do item não inicia arraste. Informar chave focada uma vez. Se o destino de retorno sumir, usar vizinho válido. |
+| Mesma versão · A012, A056 | Andar entre etapas com tarefas simultâneas pendentes ou parcialmente falhas. | Estado da tarefa e permissão de avançar são independentes. A etapa não sobrescreve o histórico de progresso. |
+| [Ant Design 6.7.5](https://github.com/ant-design/ant-design/releases/tag/6.7.5) · E020, E021, B004, B021, B027, A019 | Repetir configuração de tamanho, indisponibilidade, variante e estado por herança e por valor local. | A função de personalização recebe a configuração efetiva, inclusive nas subpartes. A aparência observada não contradiz disponibilidade. |
+| Mesma versão · E015, B024, A033 | Manter chaves de linhas não carregadas, filtrar por zero e falso, mover coluna de índice zero e ordenar reutilizando a mesma configuração de cabeçalho. | Sem falha ao retornar à página. Manter seleção, identidade e filtro. Uma intenção de ordenar resulta numa única notificação efetiva, sem alterar a entrada. |
