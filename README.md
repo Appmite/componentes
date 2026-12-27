@@ -31,6 +31,10 @@ JeanCarloEM
 
 [Appmite/componentes](https://github.com/Appmite/componentes)
 
+## Planejamento comum
+
+[Reutilização de atributos, comportamento e estilo](REUTILIZACAO.md) · [Matriz dos 180 componentes](MATRIZ-REUSO.md)
+
 ## Licença
 
 [Mozilla Public License 2.0](LICENSE)

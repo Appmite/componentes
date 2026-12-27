@@ -10,6 +10,8 @@ Aplicar a cada item a matriz G4, a aprovação G5 e os três formatos G3. Preser
 
 ## C1.1 Escopo do catálogo
 
+Aplicar a [norma de reutilização](REUTILIZACAO.md) e a [matriz por ID](MATRIZ-REUSO.md) em cada ficha. Reutilizar o contrato e provar separadamente o benefício de compartilhar código ou CSS emitido em cada formato. Os únicos temas internos são os dois padrões de G5. Toda personalização adicional por tema permanece em folha externa independente.
+
 Para cada ID, cumprir o [anexo funcional](especificacoes/README.md), sua ficha e os [complementos de referência comercial](especificacoes/AMPLIADO.md) aplicáveis. Disponibilizar todos os equivalentes próprios nas mesmas condições de acesso dos demais controles, sem edição Pro, pagamento adicional, serviço ou pacote comercial obrigatório. As três categorias medem uso. É vedado usá-las como barreira comercial. Preservar formatos, autoria independente e avaliação individual de suporte sob G3–G7.
 
 Os [relatos de uso](especificacoes/CASOS.md) integram os casos de regressão pertinentes. Na divergência entre o detalhe de um fornecedor e a regra global, preservar a tarefa no modelo de interação compatível. Os [índices técnicos](especificacoes/evidencias/README.md) delimitam a investigação de equivalência. Antes do aceite, resolver diferenças por função e registrar as lacunas conforme o anexo. Não expor como requisito de API os nomes internos ou eventos privados encontrados nas distribuições.
