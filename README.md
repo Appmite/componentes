@@ -1,5 +1,7 @@
 # Componentes do AppmiteUI
 
+O [catálogo de implementação futura](CATALOGO.md) reúne **180 componentes**, dos quais 42 são essenciais, 73 básicos e 65 avançados. Consulte [nomes equivalentes e diferenças por fornecedor](ORIGENS.md) ou filtre o [índice tabulado](correspondencias.tsv) por fonte ou ID. Nenhum item foi homologado para distribuição por esta revisão.
+
 ## Migração dos controles
 
 O [acervo Sass e a prova de isolamento](acervo/6c4449e/README.md) complementam os quatro módulos abaixo. O [estudo de formulário em 320 px](docs/prototipos/ampliacao/README.md) pertence a este repositório. O Appmite conserva a avaliação da composição inteira.

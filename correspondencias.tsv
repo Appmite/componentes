@@ -1,0 +1,1186 @@
+fonte	entrada	destino	componente
+W	accordion	B011	Acordeão
+W	accordion-item	B011	Acordeão
+W	ambiance	A048	Paleta derivada de mídia
+W	animated-image	A044	Imagem animada controlável
+W	animation	aparência	—
+W	avatar	E011	Avatar
+W	badge	E037	Selo ou contagem
+W	breadcrumb	E005	Caminho de navegação
+W	breadcrumb-item	E005	Caminho de navegação
+W	button	E001	Botão de ação · ButtonX
+W	button-group	B001	Grupo de ações
+W	callout	E035	Aviso em contexto
+W	card	E013	Cartão de conteúdo
+W	carousel	B045	Carrossel
+W	carousel-item	B045	Carrossel
+W	checkbox	E026	Caixa de seleção
+W	checkbox-group	B019	Seleção múltipla em grupo
+W	code-highlighter	B050	Trecho de código
+W	color-picker	B034	Seleção de cor
+W	comparison	A043	Comparação de imagens
+W	copy-button	B007	Cópia para área de transferência
+W	counter	B058	Contagem temporal
+W	details	E033	Seção recolhível
+W	dialog	E032	Diálogo modal
+W	divider	E012	Separador
+W	drawer	B012	Painel lateral
+W	dropdown	B014	Painel suspenso
+W	dropdown-item	B014	Painel suspenso
+W	format-bytes	B057	Tamanho de arquivo
+W	format-date	B054	Data e hora locais
+W	format-number	B056	Número localizado
+W	icon	E008	Ícone
+W	include	A050	Conteúdo remoto incorporado
+W	input	E019	Entrada de texto
+W	intersection-observer	suporte	—
+W	known-date	E029	Data digitada
+W	lightbox	B046	Visualizador de mídia
+W	lightbox-item	B046	Visualizador de mídia
+W	markdown	A023	Leitor de Markdown
+W	mutation-observer	suporte	—
+W	number-input	E023	Entrada numérica
+W	number-ticker	A060	Transição numérica
+W	option	E024	Seleção fechada
+W	otp-input	B027	Código de verificação
+W	page	estrutura	—
+W	pagination	E007	Paginação
+W	popover	B013	Painel contextual
+W	popup	B013	Painel contextual
+W	progress-bar	E039	Progresso de tarefa
+W	progress-ring	E039	Progresso de tarefa
+W	qr-code	B059	Código QR
+W	radio	E027	Escolha exclusiva
+W	radio-group	E027	Escolha exclusiva
+W	random-content	A063	Seleção de conteúdo alternativo
+W	rating	B033	Avaliação
+W	relative-time	B055	Tempo relativo
+W	resize-observer	suporte	—
+W	scroller	B044	Região rolável
+W	select	E024	Seleção fechada
+W	skeleton	E040	Reserva de carregamento
+W	slider	B031	Controle deslizante
+W	spinner	E038	Espera indeterminada
+W	split-panel	A015	Divisor ajustável
+W	step	B016	Indicador de etapas
+W	stepper	B016	Indicador de etapas
+W	switch	E028	Interruptor
+W	tab	E006	Abas
+W	tab-group	E006	Abas
+W	tab-panel	E006	Abas
+W	tag	B023	Etiqueta
+W	tag-input	B022	Entrada de etiquetas
+W	textarea	E020	Texto multilinha
+W	time-input	B028	Hora
+W	timeline	B017	Linha do tempo
+W	timeline-item	B017	Linha do tempo
+W	toast	E036	Notificação transitória
+W	toast-item	E036	Notificação transitória
+W	tooltip	E034	Dica curta
+W	tree	B043	Árvore navegável
+W	tree-item	B043	Árvore navegável
+W	zoomable-frame	A047	Quadro incorporado com zoom
+P	bar-chart	A053	Visualização de dados
+P	bubble-chart	A053	Visualização de dados
+P	chart	A053	Visualização de dados
+P	combobox	E025	Seleção com busca
+P	data-grid	A033	Grade interativa
+P	date-input	E029	Data digitada
+P	date-picker	E030	Escolha de data
+P	doughnut-chart	A053	Visualização de dados
+P	file-input	E031	Anexo local
+P	line-chart	A053	Visualização de dados
+P	pie-chart	A053	Visualização de dados
+P	polar-area-chart	A053	Visualização de dados
+P	radar-chart	A053	Visualização de dados
+P	rich-text-editor	A022	Editor de texto rico
+P	scatter-chart	A053	Visualização de dados
+P	sparkline	A054	Minigráfico de tendência
+P	video	A045	Reprodutor de vídeo
+P	video-playlist	A046	Fila de reprodução
+S	Accordion	B011	Acordeão
+S	ActionBar	A001	Ações sobre seleção
+S	ActionButton	E001	Botão de ação · ButtonX
+S	ActionGroup	B003	Grupo de alternâncias
+S	ActionMenu	E003	Menu de comandos · MenuX
+S	AlertDialog	B015	Confirmação de decisão
+S	Avatar	E011	Avatar
+S	Badge	E037	Selo ou contagem
+S	Breadcrumbs	E005	Caminho de navegação
+S	Button	E001	Botão de ação · ButtonX
+S	ButtonGroup	B001	Grupo de ações
+S	Calendar	B029	Calendário em linha
+S	Checkbox	E026	Caixa de seleção
+S	CheckboxGroup	B019	Seleção múltipla em grupo
+S	ColorArea	A026	Área de cor bidimensional
+S	ColorField	B034	Seleção de cor
+S	ColorPicker	B034	Seleção de cor
+S	ColorSlider	A027	Ajuste de canal de cor
+S	ColorSwatch	B035	Amostras de cor
+S	ColorSwatchPicker	B035	Amostras de cor
+S	ColorWheel	A028	Disco cromático
+S	ComboBox	E025	Seleção com busca
+S	Content	estrutura	—
+S	ContextualHelp	B064	Ajuda sob demanda
+S	DateField	E029	Data digitada
+S	DatePicker	E030	Escolha de data
+S	DateRangePicker	B030	Intervalo de datas
+S	Dialog	E032	Diálogo modal
+S	DialogContainer	E032	Diálogo modal
+S	DialogTrigger	E032	Diálogo modal
+S	Divider	E012	Separador
+S	DropZone	B036	Área de recebimento
+S	FileTrigger	E031	Anexo local
+S	Flex	estrutura	—
+S	Footer	estrutura	—
+S	Form	E016	Formulário
+S	Grid	estrutura	—
+S	Header	estrutura	—
+S	Heading	E009	Texto e título
+S	Icon	E008	Ícone
+S	IllustratedMessage	E041	Estado vazio
+S	Image	E010	Imagem responsiva
+S	InlineAlert	E035	Aviso em contexto
+S	Keyboard	B051	Atalho apresentado
+S	LabeledValue	B042	Pares de termo e valor
+S	Link	E002	Link
+S	ListBox	B018	Lista de seleção
+S	ListView	B041	Lista de registros
+S	LogicButton	A032	Operador de condições
+S	Menu	E003	Menu de comandos · MenuX
+S	MenuTrigger	E003	Menu de comandos · MenuX
+S	Meter	B039	Medidor de nível
+S	NumberField	E023	Entrada numérica
+S	Picker	E024	Seleção fechada
+S	ProgressBar	E039	Progresso de tarefa
+S	ProgressCircle	E039	Progresso de tarefa
+S	Provider	suporte	—
+S	RadioGroup	E027	Escolha exclusiva
+S	RangeCalendar	B030	Intervalo de datas
+S	RangeSlider	B032	Intervalo numérico
+S	SearchField	E021	Busca
+S	Slider	B031	Controle deslizante
+S	StatusLight	B038	Indicador de estado
+S	Switch	E028	Interruptor
+S	TableView	E015	Tabela de leitura
+S	Tabs	E006	Abas
+S	TagGroup	B023	Etiqueta
+S	Text	E009	Texto e título
+S	TextArea	E020	Texto multilinha
+S	TextField	E019	Entrada de texto
+S	TimeField	B028	Hora
+S	Toast	E036	Notificação transitória
+S	ToggleButton	B002	Botão de alternância
+S	Tooltip	E034	Dica curta
+S	TreeView	B043	Árvore navegável
+S	View	estrutura	—
+S	VisuallyHidden	B069	Conteúdo exclusivo para leitura assistida
+S	Well	estrutura	—
+S	darkTheme	aparência	—
+S	defaultTheme	aparência	—
+S	index	suporte	—
+S	lightTheme	aparência	—
+S	private/autocomplete/SearchAutocomplete	privado	—
+S	private/button/ClearButton	privado	—
+S	private/button/FieldButton	privado	—
+S	private/card/Card	privado	—
+S	private/card/CardView	privado	—
+S	private/card/GalleryLayout	privado	—
+S	private/card/GridLayout	privado	—
+S	private/card/WaterfallLayout	privado	—
+S	private/card/types	privado	—
+S	private/form/Form	privado	—
+S	private/icon/Icon	privado	—
+S	private/icon/Illustration	privado	—
+S	private/icon/UIIcon	privado	—
+S	private/label/Field	privado	—
+S	private/label/HelpText	privado	—
+S	private/label/Label	privado	—
+S	private/listbox/ListBoxBase	privado	—
+S	private/overlays/Modal	privado	—
+S	private/overlays/OpenTransition	privado	—
+S	private/overlays/Overlay	privado	—
+S	private/overlays/Popover	privado	—
+S	private/overlays/Tray	privado	—
+S	private/progress/ProgressBarBase	privado	—
+S	private/provider/Provider	privado	—
+S	private/slider/SliderBase	privado	—
+S	private/steplist/StepList	privado	—
+S	private/textfield/TextFieldBase	privado	—
+S	private/theme-express/expressTheme	privado	—
+S	private/utils/BreakpointProvider	privado	—
+S	private/utils/Slots	privado	—
+S	private/utils/classNames	privado	—
+S	private/utils/getWrappedElement	privado	—
+S	private/utils/styleProps	privado	—
+S	private/utils/useDOMRef	privado	—
+S	private/utils/useHasChild	privado	—
+S	private/utils/useIsMobileDevice	privado	—
+S	private/utils/useMediaQuery	privado	—
+S	useAsyncList	suporte	—
+S	useCollator	suporte	—
+S	useDateFormatter	suporte	—
+S	useDragAndDrop	suporte	—
+S	useListData	suporte	—
+S	useLocalizedStringFormatter	suporte	—
+S	useNumberFormatter	suporte	—
+S	useTreeData	suporte	—
+R	Autocomplete	B021	Sugestões de texto
+R	Breadcrumbs	E005	Caminho de navegação
+R	Button	E001	Botão de ação · ButtonX
+R	Calendar	B029	Calendário em linha
+R	Checkbox	E026	Caixa de seleção
+R	CheckboxGroup	B019	Seleção múltipla em grupo
+R	Collection	suporte	—
+R	CollectionBuilder	suporte	—
+R	ColorArea	A026	Área de cor bidimensional
+R	ColorField	B034	Seleção de cor
+R	ColorPicker	B034	Seleção de cor
+R	ColorSlider	A027	Ajuste de canal de cor
+R	ColorSwatch	B035	Amostras de cor
+R	ColorSwatchPicker	B035	Amostras de cor
+R	ColorThumb	A027	Ajuste de canal de cor
+R	ColorWheel	A028	Disco cromático
+R	ComboBox	E025	Seleção com busca
+R	DateField	E029	Data digitada
+R	DatePicker	E030	Escolha de data
+R	DateRangePicker	B030	Intervalo de datas
+R	Dialog	E032	Diálogo modal
+R	Disclosure	E033	Seção recolhível
+R	DisclosureGroup	B011	Acordeão
+R	DropZone	B036	Área de recebimento
+R	FieldError	E017	Campo com rótulo e ajuda
+R	FileTrigger	E031	Anexo local
+R	Focusable	suporte	—
+R	Form	E016	Formulário
+R	GridList	A034	Coleção com navegação em grade
+R	Group	estrutura	—
+R	Header	estrutura	—
+R	Heading	E009	Texto e título
+R	I18nProvider	suporte	—
+R	Input	E019	Entrada de texto
+R	Keyboard	B051	Atalho apresentado
+R	Label	E017	Campo com rótulo e ajuda
+R	Link	E002	Link
+R	ListBox	B018	Lista de seleção
+R	Menu	E003	Menu de comandos · MenuX
+R	Meter	B039	Medidor de nível
+R	Modal	E032	Diálogo modal
+R	NavigationTree	E004	Navegação de links
+R	NumberField	E023	Entrada numérica
+R	Popover	B013	Painel contextual
+R	Pressable	suporte	—
+R	PreviewTrigger	A010	Prévia contextual
+R	ProgressBar	E039	Progresso de tarefa
+R	ProgressList	A056	Progresso de tarefas paralelas
+R	RadioGroup	E027	Escolha exclusiva
+R	RangeCalendar	B030	Intervalo de datas
+R	SearchField	E021	Busca
+R	Select	E024	Seleção fechada
+R	SelectionIndicator	suporte	—
+R	Separator	E012	Separador
+R	SharedElementTransition	aparência	—
+R	Sheet	A003	Folha deslizante
+R	Slider	B031	Controle deslizante
+R	Switch	E028	Interruptor
+R	Table	E015	Tabela de leitura
+R	Tabs	E006	Abas
+R	TagGroup	B023	Etiqueta
+R	Text	E009	Texto e título
+R	TextArea	E020	Texto multilinha
+R	TextField	E019	Entrada de texto
+R	TimeField	B028	Hora
+R	Toast	E036	Notificação transitória
+R	ToggleButton	B002	Botão de alternância
+R	ToggleButtonGroup	B003	Grupo de alternâncias
+R	TokenField	B022	Entrada de etiquetas
+R	Toolbar	B005	Barra de ferramentas
+R	Tooltip	E034	Dica curta
+R	Tree	B043	Árvore navegável
+R	Virtualizer	A035	Coleção virtualizada
+R	VisuallyHidden	B069	Conteúdo exclusivo para leitura assistida
+R	Wizard	A012	Assistente de etapas
+R	composeRenderProps	suporte	—
+R	index	suporte	—
+R	slots	suporte	—
+R	useAsyncList	suporte	—
+R	useDrag	suporte	—
+R	useDragAndDrop	suporte	—
+R	useDrop	suporte	—
+R	useListData	suporte	—
+R	useRenderProps	suporte	—
+R	useTreeData	suporte	—
+M	assist-chip	B023	Etiqueta
+M	branded-fab	B006	Ação flutuante
+M	checkbox	E026	Caixa de seleção
+M	chip-set	B023	Etiqueta
+M	circular-progress	E039	Progresso de tarefa
+M	dialog	E032	Diálogo modal
+M	divider	E012	Separador
+M	elevated-button	E001	Botão de ação · ButtonX
+M	elevation	aparência	—
+M	fab	B006	Ação flutuante
+M	filled-button	E001	Botão de ação · ButtonX
+M	filled-field	E017	Campo com rótulo e ajuda
+M	filled-icon-button	E001	Botão de ação · ButtonX
+M	filled-select	E024	Seleção fechada
+M	filled-text-field	E019	Entrada de texto
+M	filled-tonal-button	E001	Botão de ação · ButtonX
+M	filled-tonal-icon-button	E001	Botão de ação · ButtonX
+M	filter-chip	B024	Filtro por opções
+M	harness	suporte	—
+M	icon	E008	Ícone
+M	icon-button	E001	Botão de ação · ButtonX
+M	input-chip	B023	Etiqueta
+M	linear-progress	E039	Progresso de tarefa
+M	list	E014	Lista
+M	list-item	E014	Lista
+M	md-focus-ring	aparência	—
+M	md-typescale-styles	aparência	—
+M	md-typescale-styles.cssresult	aparência	—
+M	menu	E003	Menu de comandos · MenuX
+M	menu-item	E003	Menu de comandos · MenuX
+M	outlined-button	E001	Botão de ação · ButtonX
+M	outlined-field	E017	Campo com rótulo e ajuda
+M	outlined-icon-button	E001	Botão de ação · ButtonX
+M	outlined-select	E024	Seleção fechada
+M	outlined-text-field	E019	Entrada de texto
+M	primary-tab	E006	Abas
+M	radio	E027	Escolha exclusiva
+M	ripple	aparência	—
+M	secondary-tab	E006	Abas
+M	select-option	E024	Seleção fechada
+M	slider	B031	Controle deslizante
+M	sub-menu	E003	Menu de comandos · MenuX
+M	suggestion-chip	B023	Etiqueta
+M	switch	E028	Interruptor
+M	tabs	E006	Abas
+M	text-button	E001	Botão de ação · ButtonX
+M	transform-pseudo-classes	suporte	—
+T	autocomplete	B021	Sugestões de texto
+T	command-group	A008	Paleta de comandos
+T	command-list	A008	Paleta de comandos
+T	command-palette	A008	Paleta de comandos
+T	command-preview	A008	Paleta de comandos
+T	copyable	B007	Cópia para área de transferência
+T	defaults	suporte	—
+T	dialog	E032	Diálogo modal
+T	dialog-backdrop	E032	Diálogo modal
+T	dialog-panel	E032	Diálogo modal
+T	disclosure	E033	Seção recolhível
+T	dropdown	B014	Painel suspenso
+T	menu	E003	Menu de comandos · MenuX
+T	no-results	A008	Paleta de comandos
+T	option	E024	Seleção fechada
+T	options	E024	Seleção fechada
+T	popover	B013	Painel contextual
+T	popover-group	B013	Painel contextual
+T	select	E024	Seleção fechada
+T	selectedcontent	E024	Seleção fechada
+T	tab-group	E006	Abas
+T	tab-list	E006	Abas
+T	tab-panels	E006	Abas
+T	top-layer-scrollbar-offset	suporte	—
+D	alert	E035	Aviso em contexto
+D	aura	aparência	—
+D	avatar	E011	Avatar
+D	badge	E037	Selo ou contagem
+D	breadcrumbs	E005	Caminho de navegação
+D	button	E001	Botão de ação · ButtonX
+D	calendar	B029	Calendário em linha
+D	card	E013	Cartão de conteúdo
+D	carousel	B045	Carrossel
+D	chat	A049	Conversa
+D	checkbox	E026	Caixa de seleção
+D	collapse	E033	Seção recolhível
+D	countdown	B058	Contagem temporal
+D	diff	A043	Comparação de imagens
+D	divider	E012	Separador
+D	dock	A007	Barra de destinos principais
+D	drawer	B012	Painel lateral
+D	dropdown	B014	Painel suspenso
+D	fab	B006	Ação flutuante
+D	fieldset	E018	Grupo de campos
+D	fileinput	E031	Anexo local
+D	filter	B024	Filtro por opções
+D	footer	estrutura	—
+D	hero	B070	Destaque editorial
+D	hover3d	aparência	—
+D	hovergallery	B047	Galeria
+D	indicator	E037	Selo ou contagem
+D	input	E019	Entrada de texto
+D	kbd	B051	Atalho apresentado
+D	label	E017	Campo com rótulo e ajuda
+D	link	E002	Link
+D	list	E014	Lista
+D	loading	E038	Espera indeterminada
+D	mask	aparência	—
+D	megamenu	A006	Navegação por categorias
+D	menu	E004	Navegação de links
+D	mockup	A061	Moldura de demonstração
+D	modal	E032	Diálogo modal
+D	navbar	E004	Navegação de links
+D	otp	B027	Código de verificação
+D	progress	E039	Progresso de tarefa
+D	radialprogress	E039	Progresso de tarefa
+D	radio	E027	Escolha exclusiva
+D	range	B031	Controle deslizante
+D	rating	B033	Avaliação
+D	select	E024	Seleção fechada
+D	skeleton	E040	Reserva de carregamento
+D	stack	estrutura	—
+D	stat	B040	Indicador numérico
+D	status	B038	Indicador de estado
+D	steps	B016	Indicador de etapas
+D	swap	B072	Alternância entre representações
+D	tab	E006	Abas
+D	table	E015	Tabela de leitura
+D	textarea	E020	Texto multilinha
+D	textrotate	A059	Faixa de conteúdo em movimento
+D	timeline	B017	Linha do tempo
+D	toast	E036	Notificação transitória
+D	toggle	E028	Interruptor
+D	tooltip	E034	Dica curta
+D	validator	E017	Campo com rótulo e ajuda
+Z	Accordion	B011	Acordeão
+Z	Angle Slider	A025	Seletor angular
+Z	Avatar	E011	Avatar
+Z	Carousel	B045	Carrossel
+Z	Cascade Select Beta	A016	Escolha em cascata
+Z	Checkbox	E026	Caixa de seleção
+Z	Clipboard	B007	Cópia para área de transferência
+Z	Collapsible	E033	Seção recolhível
+Z	ColorPicker	B034	Seleção de cor
+Z	Combobox	E025	Seleção com busca
+Z	Date Input Beta	E029	Data digitada
+Z	Date Picker	E030	Escolha de data
+Z	Dialog	E032	Diálogo modal
+Z	Drawer Beta	B012	Painel lateral
+Z	Editable	A020	Edição no local
+Z	File Upload	B037	Envio de arquivos
+Z	Floating Panel	A014	Janela flutuante
+Z	Hover Card	A010	Prévia contextual
+Z	Image Cropper	A042	Recorte de imagem
+Z	Listbox	B018	Lista de seleção
+Z	Marquee	A059	Faixa de conteúdo em movimento
+Z	Menu	E003	Menu de comandos · MenuX
+Z	Menu (Nested)	E003	Menu de comandos · MenuX
+Z	Context Menu	A004	Menu de contexto
+Z	Navigation Menu	E004	Navegação de links
+Z	Number Input	E023	Entrada numérica
+Z	Pagination	E007	Paginação
+Z	Password Input	E022	Senha
+Z	Pin Input	B027	Código de verificação
+Z	Popover	B013	Painel contextual
+Z	Presence	suporte	—
+Z	Progress (Linear)	E039	Progresso de tarefa
+Z	Progress (Circular)	E039	Progresso de tarefa
+Z	QR Code	B059	Código QR
+Z	Radio Group	E027	Escolha exclusiva
+Z	Rating Group	B033	Avaliação
+Z	Scroll Area	B044	Região rolável
+Z	Segmented Control	B004	Controle segmentado
+Z	Select	E024	Seleção fechada
+Z	Signature Pad	A024	Coleta de traço
+Z	Slider	B031	Controle deslizante
+Z	Slider (Range)	B032	Intervalo numérico
+Z	Splitter	A015	Divisor ajustável
+Z	Steps	B016	Indicador de etapas
+Z	Switch	E028	Interruptor
+Z	Tabs	E006	Abas
+Z	Tags Input	B022	Entrada de etiquetas
+Z	Timer	B058	Contagem temporal
+Z	Toast	E036	Notificação transitória
+Z	Toggle	B002	Botão de alternância
+Z	Toggle Group	B003	Grupo de alternâncias
+Z	Tooltip	E034	Dica curta
+Z	Tour	A011	Visita guiada
+Z	Tree View	B043	Árvore navegável
+H	alert	E035	Aviso em contexto
+H	animated-image	A044	Imagem animada controlável
+H	animation	aparência	—
+H	avatar	E011	Avatar
+H	badge	E037	Selo ou contagem
+H	breadcrumb	E005	Caminho de navegação
+H	breadcrumb-item	E005	Caminho de navegação
+H	button	E001	Botão de ação · ButtonX
+H	button-group	B001	Grupo de ações
+H	card	E013	Cartão de conteúdo
+H	carousel	B045	Carrossel
+H	carousel-item	B045	Carrossel
+H	checkbox	E026	Caixa de seleção
+H	color-picker	B034	Seleção de cor
+H	copy-button	B007	Cópia para área de transferência
+H	details	E033	Seção recolhível
+H	dialog	E032	Diálogo modal
+H	divider	E012	Separador
+H	drawer	B012	Painel lateral
+H	dropdown	B014	Painel suspenso
+H	format-bytes	B057	Tamanho de arquivo
+H	format-date	B054	Data e hora locais
+H	format-number	B056	Número localizado
+H	icon	E008	Ícone
+H	icon-button	E001	Botão de ação · ButtonX
+H	image-comparer	A043	Comparação de imagens
+H	include	A050	Conteúdo remoto incorporado
+H	input	E019	Entrada de texto
+H	menu	E003	Menu de comandos · MenuX
+H	menu-item	E003	Menu de comandos · MenuX
+H	menu-label	E003	Menu de comandos · MenuX
+H	mutation-observer	suporte	—
+H	option	E024	Seleção fechada
+H	popup	B013	Painel contextual
+H	progress-bar	E039	Progresso de tarefa
+H	progress-ring	E039	Progresso de tarefa
+H	qr-code	B059	Código QR
+H	radio	E027	Escolha exclusiva
+H	radio-button	E027	Escolha exclusiva
+H	radio-group	E027	Escolha exclusiva
+H	range	B031	Controle deslizante
+H	rating	B033	Avaliação
+H	relative-time	B055	Tempo relativo
+H	resize-observer	suporte	—
+H	select	E024	Seleção fechada
+H	skeleton	E040	Reserva de carregamento
+H	spinner	E038	Espera indeterminada
+H	split-panel	A015	Divisor ajustável
+H	switch	E028	Interruptor
+H	tab	E006	Abas
+H	tab-group	E006	Abas
+H	tab-panel	E006	Abas
+H	tag	B023	Etiqueta
+H	textarea	E020	Texto multilinha
+H	tooltip	E034	Dica curta
+H	tree	B043	Árvore navegável
+H	tree-item	B043	Árvore navegável
+H	visually-hidden	B069	Conteúdo exclusivo para leitura assistida
+K	accordion	B011	Acordeão
+K	action-icon	E001	Botão de ação · ButtonX
+K	alert	E035	Aviso em contexto
+K	ambient-background	aparência	—
+K	anchor	E002	Link
+K	app-shell	estrutura	—
+K	aspect-ratio	B073	Quadro proporcional
+K	autocomplete	B021	Sugestões de texto
+K	avatar	E011	Avatar
+K	badge	E037	Selo ou contagem
+K	breadcrumb	E005	Caminho de navegação
+K	button	E001	Botão de ação · ButtonX
+K	button-group	B001	Grupo de ações
+K	button-multi-select	B020	Seleção múltipla compacta
+K	button-select	B004	Controle segmentado
+K	calendar	B029	Calendário em linha
+K	calendar-heatmap	A055	Mapa de atividade por data
+K	camera	A041	Captura de foto
+K	card	E013	Cartão de conteúdo
+K	carousel	B045	Carrossel
+K	chart	A053	Visualização de dados
+K	checkbox	E026	Caixa de seleção
+K	choice-card-group	B065	Escolha por cartões
+K	circular-progress	E039	Progresso de tarefa
+K	clipboard	B007	Cópia para área de transferência
+K	code	B050	Trecho de código
+K	code-block	B050	Trecho de código
+K	collapse	E033	Seção recolhível
+K	combobox	E025	Seleção com busca
+K	combobox-list	E025	Seleção com busca
+K	compare	A043	Comparação de imagens
+K	container	estrutura	—
+K	data-list	B041	Lista de registros
+K	data-table	E015	Tabela de leitura
+K	date-picker	E030	Escolha de data
+K	divider	E012	Separador
+K	download-button	B008	Download
+K	drawer	B012	Painel lateral
+K	empty-state	E041	Estado vazio
+K	field	E017	Campo com rótulo e ajuda
+K	fieldset	E018	Grupo de campos
+K	figure	B048	Figura com legenda
+K	file-item	B037	Envio de arquivos
+K	file-preview	A040	Prévia de arquivo
+K	file-queue-summary	B037	Envio de arquivos
+K	file-trigger	E031	Anexo local
+K	file-upload	B037	Envio de arquivos
+K	flex	estrutura	—
+K	gallery	B047	Galeria
+K	geodesic	A064	Insígnia de conquista
+K	grid	estrutura	—
+K	hover-card	A010	Prévia contextual
+K	image	E010	Imagem responsiva
+K	image-cropper	A042	Recorte de imagem
+K	indicator	E037	Selo ou contagem
+K	input	E019	Entrada de texto
+K	kbd	B051	Atalho apresentado
+K	lightbox	B046	Visualizador de mídia
+K	mark	B052	Marcação de resultados
+K	menu	E003	Menu de comandos · MenuX
+K	modal	E032	Diálogo modal
+K	multi-combobox-list	B020	Seleção múltipla compacta
+K	multi-select	B020	Seleção múltipla compacta
+K	nav-link	E002	Link
+K	navigation-progress	A058	Progresso de navegação
+K	notification	E036	Notificação transitória
+K	number-input	E023	Entrada numérica
+K	overlays	suporte	—
+K	pagination	E007	Paginação
+K	password-input	E022	Senha
+K	phone-input	B025	Telefone
+K	photo-capture	A041	Captura de foto
+K	pill	B023	Etiqueta
+K	pills-input	B022	Entrada de etiquetas
+K	pin-input	B027	Código de verificação
+K	popover	B013	Painel contextual
+K	progress	E039	Progresso de tarefa
+K	prose	E009	Texto e título
+K	radio-group	E027	Escolha exclusiva
+K	rating	B033	Avaliação
+K	schedule	A031	Agenda
+K	scroll-area	B044	Região rolável
+K	segment-group	B004	Controle segmentado
+K	select	E024	Seleção fechada
+K	skeleton	E040	Reserva de carregamento
+K	slider	B031	Controle deslizante
+K	spinner	E038	Espera indeterminada
+K	splitter	A015	Divisor ajustável
+K	spotlight	A008	Paleta de comandos
+K	steps	B016	Indicador de etapas
+K	switch	E028	Interruptor
+K	table	E015	Tabela de leitura
+K	table-of-contents	B010	Sumário navegável
+K	tabs	E006	Abas
+K	tags-input	B022	Entrada de etiquetas
+K	text	E009	Texto e título
+K	text-input	E019	Entrada de texto
+K	textarea	E020	Texto multilinha
+K	theme-icon	E008	Ícone
+K	theme-script	aparência	—
+K	time-input	B028	Hora
+K	timeline	B017	Linha do tempo
+K	title	E009	Texto e título
+K	tooltip	E034	Dica curta
+K	tour	A011	Visita guiada
+K	tree	B043	Árvore navegável
+K	tree-multi-select	A017	Seleção hierárquica
+K	tree-select	A017	Seleção hierárquica
+I	accordion	B011	Acordeão
+I	accordion-group	B011	Acordeão
+I	action-sheet	A002	Escolha de ações em folha
+I	alert	B015	Confirmação de decisão
+I	app	estrutura	—
+I	avatar	E011	Avatar
+I	back-button	B066	Retorno contextual
+I	backdrop	estrutura	—
+I	badge	E037	Selo ou contagem
+I	breadcrumb	E005	Caminho de navegação
+I	breadcrumbs	E005	Caminho de navegação
+I	button	E001	Botão de ação · ButtonX
+I	buttons	B001	Grupo de ações
+I	card	E013	Cartão de conteúdo
+I	card-content	E013	Cartão de conteúdo
+I	card-header	E013	Cartão de conteúdo
+I	card-subtitle	E013	Cartão de conteúdo
+I	card-title	E013	Cartão de conteúdo
+I	checkbox	E026	Caixa de seleção
+I	chip	B023	Etiqueta
+I	col	estrutura	—
+I	content	estrutura	—
+I	datetime	A030	Data e hora combinadas
+I	datetime-button	A030	Data e hora combinadas
+I	fab	B006	Ação flutuante
+I	fab-button	B006	Ação flutuante
+I	fab-list	B006	Ação flutuante
+I	footer	estrutura	—
+I	grid	estrutura	—
+I	header	estrutura	—
+I	icon	E008	Ícone
+I	img	E010	Imagem responsiva
+I	infinite-scroll	A036	Carregamento incremental
+I	infinite-scroll-content	A036	Carregamento incremental
+I	input	E019	Entrada de texto
+I	input-otp	B027	Código de verificação
+I	input-password-toggle	E022	Senha
+I	item	E014	Lista
+I	item-divider	E014	Lista
+I	item-group	E014	Lista
+I	item-option	A039	Ações por deslizamento
+I	item-options	A039	Ações por deslizamento
+I	item-sliding	A039	Ações por deslizamento
+I	label	E017	Campo com rótulo e ajuda
+I	list	E014	Lista
+I	list-header	E014	Lista
+I	loading	E038	Espera indeterminada
+I	menu	E004	Navegação de links
+I	menu-button	E004	Navegação de links
+I	menu-toggle	E004	Navegação de links
+I	modal	E032	Diálogo modal
+I	nav	estrutura	—
+I	nav-link	estrutura	—
+I	note	E009	Texto e título
+I	picker	A029	Seletor por colunas móveis
+I	picker-column	A029	Seletor por colunas móveis
+I	picker-column-option	A029	Seletor por colunas móveis
+I	popover	B013	Painel contextual
+I	progress-bar	E039	Progresso de tarefa
+I	radio	E027	Escolha exclusiva
+I	radio-group	E027	Escolha exclusiva
+I	range	B031	Controle deslizante
+I	refresher	A037	Atualização por gesto
+I	refresher-content	A037	Atualização por gesto
+I	reorder	A038	Reordenação de itens
+I	reorder-group	A038	Reordenação de itens
+I	ripple-effect	aparência	—
+I	route	estrutura	—
+I	route-redirect	estrutura	—
+I	router	estrutura	—
+I	router-link	E002	Link
+I	router-outlet	estrutura	—
+I	row	estrutura	—
+I	searchbar	E021	Busca
+I	segment	B004	Controle segmentado
+I	segment-button	B004	Controle segmentado
+I	segment-content	B004	Controle segmentado
+I	segment-view	B004	Controle segmentado
+I	select	E024	Seleção fechada
+I	select-modal	E024	Seleção fechada
+I	select-option	E024	Seleção fechada
+I	select-popover	E024	Seleção fechada
+I	skeleton-text	E040	Reserva de carregamento
+I	slides	B045	Carrossel
+I	spinner	E038	Espera indeterminada
+I	split-pane	estrutura	—
+I	tab	E006	Abas
+I	tab-bar	E006	Abas
+I	tab-button	E006	Abas
+I	tabs	E006	Abas
+I	text	E009	Texto e título
+I	textarea	E020	Texto multilinha
+I	thumbnail	E010	Imagem responsiva
+I	title	E009	Texto e título
+I	toast	E036	Notificação transitória
+I	toggle	E028	Interruptor
+I	toolbar	B005	Barra de ferramentas
+N	Accordion	B011	Acordeão
+N	ActionBar	A001	Ações sobre seleção
+N	ActionIcon	E001	Botão de ação · ButtonX
+N	Affix	B071	Elemento aderente
+N	Alert	E035	Aviso em contexto
+N	Anchor	E002	Link
+N	AngleSlider	A025	Seletor angular
+N	AppShell	estrutura	—
+N	AspectRatio	B073	Quadro proporcional
+N	Autocomplete	B021	Sugestões de texto
+N	Avatar	E011	Avatar
+N	BackgroundImage	E010	Imagem responsiva
+N	Badge	E037	Selo ou contagem
+N	Blockquote	B049	Citação
+N	Breadcrumbs	E005	Caminho de navegação
+N	Burger	E004	Navegação de links
+N	Button	E001	Botão de ação · ButtonX
+N	Card	E013	Cartão de conteúdo
+N	Cascader	A016	Escolha em cascata
+N	Center	estrutura	—
+N	Checkbox	E026	Caixa de seleção
+N	Chip	B023	Etiqueta
+N	CloseButton	E001	Botão de ação · ButtonX
+N	Code	B050	Trecho de código
+N	Collapse	E033	Seção recolhível
+N	ColorInput	B034	Seleção de cor
+N	ColorPicker	B034	Seleção de cor
+N	ColorSwatch	B035	Amostras de cor
+N	ColorWheel	A028	Disco cromático
+N	Combobox	E025	Seleção com busca
+N	ComboboxPopover	E025	Seleção com busca
+N	CompareSlider	A043	Comparação de imagens
+N	Container	estrutura	—
+N	CopyButton	B007	Cópia para área de transferência
+N	DataList	B041	Lista de registros
+N	Dialog	E032	Diálogo modal
+N	Divider	E012	Separador
+N	DownloadTrigger	B008	Download
+N	Drawer	B012	Painel lateral
+N	EmptyState	E041	Estado vazio
+N	Fieldset	E018	Grupo de campos
+N	FileButton	E031	Anexo local
+N	FileInput	E031	Anexo local
+N	Flex	estrutura	—
+N	FloatingIndicator	aparência	—
+N	FloatingWindow	A014	Janela flutuante
+N	FocusTrap	A065	Limite de foco temporário
+N	Grid	estrutura	—
+N	Group	estrutura	—
+N	Highlight	B052	Marcação de resultados
+N	HoverCard	A010	Prévia contextual
+N	Image	E010	Imagem responsiva
+N	Indicator	E037	Selo ou contagem
+N	Input	E019	Entrada de texto
+N	InputBase	E017	Campo com rótulo e ajuda
+N	JsonInput	A021	Editor de dados estruturados
+N	Kbd	B051	Atalho apresentado
+N	List	E014	Lista
+N	Loader	E038	Espera indeterminada
+N	LoadingOverlay	A057	Espera sobre região
+N	Mark	B052	Marcação de resultados
+N	Marquee	A059	Faixa de conteúdo em movimento
+N	MaskInput	B026	Entrada com máscara
+N	Mentions	A019	Menções
+N	Menu	E003	Menu de comandos · MenuX
+N	Menubar	A005	Barra de menus
+N	Modal	E032	Diálogo modal
+N	ModalBase	E032	Diálogo modal
+N	MultiSelect	B020	Seleção múltipla compacta
+N	NativeSelect	E024	Seleção fechada
+N	NavLink	E002	Link
+N	Notification	E036	Notificação transitória
+N	NumberFormatter	B056	Número localizado
+N	NumberInput	E023	Entrada numérica
+N	OverflowList	A009	Ações excedentes
+N	Overlay	suporte	—
+N	Pagination	E007	Paginação
+N	Paper	estrutura	—
+N	PasswordInput	E022	Senha
+N	Persona	B062	Identidade de pessoa
+N	PhoneInput	B025	Telefone
+N	Pill	B023	Etiqueta
+N	PillsInput	B022	Entrada de etiquetas
+N	PinInput	B027	Código de verificação
+N	Popover	B013	Painel contextual
+N	Portal	suporte	—
+N	Progress	E039	Progresso de tarefa
+N	QRCode	B059	Código QR
+N	Radio	E027	Escolha exclusiva
+N	Rating	B033	Avaliação
+N	RingProgress	E039	Progresso de tarefa
+N	RollingNumber	A060	Transição numérica
+N	ScrollArea	B044	Região rolável
+N	Scroller	B044	Região rolável
+N	SegmentedControl	B004	Controle segmentado
+N	Select	E024	Seleção fechada
+N	SemiCircleProgress	E039	Progresso de tarefa
+N	SimpleGrid	estrutura	—
+N	Skeleton	E040	Reserva de carregamento
+N	Slider	B031	Controle deslizante
+N	Space	estrutura	—
+N	Splitter	A015	Divisor ajustável
+N	Spoiler	B053	Expansão de texto longo
+N	Stack	estrutura	—
+N	Stat	B040	Indicador numérico
+N	Stepper	B016	Indicador de etapas
+N	Switch	E028	Interruptor
+N	Table	E015	Tabela de leitura
+N	TableOfContents	B010	Sumário navegável
+N	Tabs	E006	Abas
+N	TagsInput	B022	Entrada de etiquetas
+N	Text	E009	Texto e título
+N	TextInput	E019	Entrada de texto
+N	Textarea	E020	Texto multilinha
+N	ThemeIcon	E008	Ícone
+N	Tilt	aparência	—
+N	Timeline	B017	Linha do tempo
+N	Title	E009	Texto e título
+N	Toggle	B002	Botão de alternância
+N	Toolbar	B005	Barra de ferramentas
+N	Tooltip	E034	Dica curta
+N	Tour	A011	Visita guiada
+N	Transition	aparência	—
+N	Tree	B043	Árvore navegável
+N	TreeSelect	A017	Seleção hierárquica
+N	Typography	E009	Texto e título
+N	UnstyledButton	E001	Botão de ação · ButtonX
+N	VisuallyHidden	B069	Conteúdo exclusivo para leitura assistida
+F	AboutModal	E032	Diálogo modal
+F	Accordion	B011	Acordeão
+F	ActionList	B001	Grupo de ações
+F	Alert	E035	Aviso em contexto
+F	Avatar	E011	Avatar
+F	BackToTop	B009	Retorno ao início
+F	Backdrop	estrutura	—
+F	BackgroundImage	E010	Imagem responsiva
+F	Badge	E037	Selo ou contagem
+F	Banner	B061	Faixa de aviso
+F	Brand	E010	Imagem responsiva
+F	Breadcrumb	E005	Caminho de navegação
+F	Button	E001	Botão de ação · ButtonX
+F	CalendarMonth	B029	Calendário em linha
+F	Card	E013	Cartão de conteúdo
+F	Checkbox	E026	Caixa de seleção
+F	ClipboardCopy	B007	Cópia para área de transferência
+F	CodeBlock	B050	Trecho de código
+F	Compass	estrutura	—
+F	Content	E009	Texto e título
+F	DataList	B041	Lista de registros
+F	DatePicker	E030	Escolha de data
+F	DescriptionList	B042	Pares de termo e valor
+F	Divider	E012	Separador
+F	Drawer	B012	Painel lateral
+F	Dropdown	B014	Painel suspenso
+F	DualListSelector	A018	Transferência entre listas
+F	EmptyState	E041	Estado vazio
+F	ExpandableSection	E033	Seção recolhível
+F	FileUpload	B037	Envio de arquivos
+F	Form	E016	Formulário
+F	FormControl	E017	Campo com rótulo e ajuda
+F	FormSelect	E024	Seleção fechada
+F	HelperText	E017	Campo com rótulo e ajuda
+F	Hero	B070	Destaque editorial
+F	Hint	E035	Aviso em contexto
+F	Icon	E008	Ícone
+F	InputGroup	B063	Entrada com ações anexas
+F	JumpLinks	B010	Sumário navegável
+F	Label	E017	Campo com rótulo e ajuda
+F	List	E014	Lista
+F	LoginPage	estrutura	—
+F	Masthead	estrutura	—
+F	Menu	E003	Menu de comandos · MenuX
+F	MenuToggle	E003	Menu de comandos · MenuX
+F	Modal	E032	Diálogo modal
+F	MultipleFileUpload	B037	Envio de arquivos
+F	Nav	E004	Navegação de links
+F	NotificationBadge	E037	Selo ou contagem
+F	NotificationDrawer	A013	Central de notificações
+F	NumberInput	E023	Entrada numérica
+F	OverflowMenu	A009	Ações excedentes
+F	Page	estrutura	—
+F	Pagination	E007	Paginação
+F	Panel	estrutura	—
+F	Popover	B013	Painel contextual
+F	Progress	E039	Progresso de tarefa
+F	ProgressStepper	B016	Indicador de etapas
+F	Radio	E027	Escolha exclusiva
+F	SearchInput	E021	Busca
+F	Select	E024	Seleção fechada
+F	Sidebar	estrutura	—
+F	SimpleList	E014	Lista
+F	Skeleton	E040	Reserva de carregamento
+F	SkipToContent	E042	Salto ao conteúdo
+F	Slider	B031	Controle deslizante
+F	Spinner	E038	Espera indeterminada
+F	Switch	E028	Interruptor
+F	Tabs	E006	Abas
+F	TextArea	E020	Texto multilinha
+F	TextInput	E019	Entrada de texto
+F	TextInputGroup	B063	Entrada com ações anexas
+F	TimePicker	B028	Hora
+F	Timestamp	B054	Data e hora locais
+F	Title	E009	Texto e título
+F	ToggleGroup	B003	Grupo de alternâncias
+F	Toolbar	B005	Barra de ferramentas
+F	Tooltip	E034	Dica curta
+F	TreeView	B043	Árvore navegável
+F	Truncate	B053	Expansão de texto longo
+F	Wizard	A012	Assistente de etapas
+A	affix	B071	Elemento aderente
+A	alert	E035	Aviso em contexto
+A	anchor	B010	Sumário navegável
+A	app	estrutura	—
+A	auto-complete	B021	Sugestões de texto
+A	avatar	E011	Avatar
+A	back-top	B009	Retorno ao início
+A	badge	E037	Selo ou contagem
+A	border-beam	aparência	—
+A	breadcrumb	E005	Caminho de navegação
+A	button	E001	Botão de ação · ButtonX
+A	calendar	B029	Calendário em linha
+A	card	E013	Cartão de conteúdo
+A	carousel	B045	Carrossel
+A	cascader	A016	Escolha em cascata
+A	checkbox	E026	Caixa de seleção
+A	col	estrutura	—
+A	collapse	E033	Seção recolhível
+A	color-picker	B034	Seleção de cor
+A	config-provider	suporte	—
+A	date-picker	E030	Escolha de data
+A	descriptions	B042	Pares de termo e valor
+A	divider	E012	Separador
+A	drawer	B012	Painel lateral
+A	dropdown	B014	Painel suspenso
+A	empty	E041	Estado vazio
+A	flex	estrutura	—
+A	float-button	B006	Ação flutuante
+A	form	E016	Formulário
+A	grid	estrutura	—
+A	image	E010	Imagem responsiva
+A	input	E019	Entrada de texto
+A	input-number	E023	Entrada numérica
+A	layout	estrutura	—
+A	list	E014	Lista
+A	listy	E014	Lista
+A	locale	suporte	—
+A	masonry	A051	Mural de alturas variáveis
+A	mentions	A019	Menções
+A	menu	E003	Menu de comandos · MenuX
+A	message	E036	Notificação transitória
+A	modal	E032	Diálogo modal
+A	notification	E036	Notificação transitória
+A	pagination	E007	Paginação
+A	popconfirm	B015	Confirmação de decisão
+A	popover	B013	Painel contextual
+A	progress	E039	Progresso de tarefa
+A	qr-code	B059	Código QR
+A	qrcode	B059	Código QR
+A	radio	E027	Escolha exclusiva
+A	rate	B033	Avaliação
+A	result	B060	Resultado de operação
+A	row	estrutura	—
+A	segmented	B004	Controle segmentado
+A	select	E024	Seleção fechada
+A	skeleton	E040	Reserva de carregamento
+A	slider	B031	Controle deslizante
+A	space	estrutura	—
+A	spin	E038	Espera indeterminada
+A	splitter	A015	Divisor ajustável
+A	statistic	B040	Indicador numérico
+A	steps	B016	Indicador de etapas
+A	style	aparência	—
+A	switch	E028	Interruptor
+A	table	E015	Tabela de leitura
+A	tabs	E006	Abas
+A	tag	B023	Etiqueta
+A	theme	aparência	—
+A	time-picker	B028	Hora
+A	timeline	B017	Linha do tempo
+A	tooltip	E034	Dica curta
+A	tour	A011	Visita guiada
+A	transfer	A018	Transferência entre listas
+A	tree	B043	Árvore navegável
+A	tree-select	A017	Seleção hierárquica
+A	typography	E009	Texto e título
+A	upload	B037	Envio de arquivos
+A	version	suporte	—
+A	watermark	A052	Marca de identificação
+A	Input.OTP	B027	Código de verificação
+A	Input.Password	E022	Senha
+A	Input.TextArea	E020	Texto multilinha
+A	Input.Search	E021	Busca
+A	Table.EditableCells	A033	Grade interativa
+U	alert	E035	Aviso em contexto
+U	avatar	E011	Avatar
+U	badge	E037	Selo ou contagem
+U	breadcrumb	E005	Caminho de navegação
+U	button	E001	Botão de ação · ButtonX
+U	card	E013	Cartão de conteúdo
+U	choice-groups	B019	Seleção múltipla em grupo
+U	code	B050	Trecho de código
+U	collapsible	E033	Seção recolhível
+U	color-picker	B034	Seleção de cor
+U	color-swatch	B035	Amostras de cor
+U	combobox	E025	Seleção com busca
+U	context-menu	A004	Menu de contexto
+U	copy-button	B007	Cópia para área de transferência
+U	dialog	E032	Diálogo modal
+U	empty	E041	Estado vazio
+U	floating	suporte	—
+U	form	E016	Formulário
+U	forms	E016	Formulário
+U	group	estrutura	—
+U	kbd	B051	Atalho apresentado
+U	list	E014	Lista
+U	listbox	B018	Lista de seleção
+U	menu	E003	Menu de comandos · MenuX
+U	meter	B039	Medidor de nível
+U	number-stepper	E023	Entrada numérica
+U	options	E024	Seleção fechada
+U	otp-field	B027	Código de verificação
+U	pagination	E007	Paginação
+U	popover	B013	Painel contextual
+U	progress	E039	Progresso de tarefa
+U	range	B031	Controle deslizante
+U	range-field	B032	Intervalo numérico
+U	select	E024	Seleção fechada
+U	separator	E012	Separador
+U	sheet	A003	Folha deslizante
+U	skeleton	E040	Reserva de carregamento
+U	spinner	E038	Espera indeterminada
+U	table	E015	Tabela de leitura
+U	tabs	E006	Abas
+U	toast	E036	Notificação transitória
+U	toggle	B002	Botão de alternância
+U	toolbar	B005	Barra de ferramentas
+X	layout-auth-split	estrutura	—
+X	layout-blog	estrutura	—
+X	layout-card	estrutura	—
+X	layout-centered	estrutura	—
+X	layout-dashboard	estrutura	—
+X	layout-docs	estrutura	—
+X	layout-fullscreen	estrutura	—
+X	layout-landing	estrutura	—
+X	layout-master-detail	estrutura	—
+X	layout-minimal	estrutura	—
+X	layout-sidebar	estrutura	—
+X	layout-split	estrutura	—
+L	accordion	B011	Acordeão
+L	aria	suporte	—
+L	avatar	E011	Avatar
+L	badge	E037	Selo ou contagem
+L	breadcrumb	E005	Caminho de navegação
+L	button	E001	Botão de ação · ButtonX
+L	card	E013	Cartão de conteúdo
+L	carousel	B045	Carrossel
+L	checkbox	E026	Caixa de seleção
+L	color-picker	B034	Seleção de cor
+L	combobox	E025	Seleção com busca
+L	dialog	E032	Diálogo modal
+L	divider	E012	Separador
+L	drawer	B012	Painel lateral
+L	field	E017	Campo com rótulo e ajuda
+L	image	E010	Imagem responsiva
+L	infolabel	B064	Ajuda sob demanda
+L	input	E019	Entrada de texto
+L	label	E017	Campo com rótulo e ajuda
+L	link	E002	Link
+L	list	E014	Lista
+L	menu	E003	Menu de comandos · MenuX
+L	message-bar	E035	Aviso em contexto
+L	motion	aparência	—
+L	nav	E004	Navegação de links
+L	overflow	A009	Ações excedentes
+L	persona	B062	Identidade de pessoa
+L	popover	B013	Painel contextual
+L	portal	suporte	—
+L	positioning	suporte	—
+L	progress	E039	Progresso de tarefa
+L	provider	suporte	—
+L	radio	E027	Escolha exclusiva
+L	rating	B033	Avaliação
+L	search	E021	Busca
+L	select	E024	Seleção fechada
+L	shared-contexts	suporte	—
+L	skeleton	E040	Reserva de carregamento
+L	slider	B031	Controle deslizante
+L	spinbutton	E023	Entrada numérica
+L	spinner	E038	Espera indeterminada
+L	swatch-picker	B035	Amostras de cor
+L	switch	E028	Interruptor
+L	table	E015	Tabela de leitura
+L	tabs	E006	Abas
+L	tabster	suporte	—
+L	tag-picker	B022	Entrada de etiquetas
+L	tags	B023	Etiqueta
+L	teaching-popover	A011	Visita guiada
+L	text	E009	Texto e título
+L	textarea	E020	Texto multilinha
+L	theme	aparência	—
+L	toast	E036	Notificação transitória
+L	toolbar	B005	Barra de ferramentas
+L	tooltip	E034	Dica curta
+L	tree	B043	Árvore navegável
+L	utilities	suporte	—
+L	AvatarGroup	B067	Participantes
+L	DataGrid	A033	Grade interativa
+L	SplitButton	B068	Botão com ação alternativa
+L	AlphaSlider	A027	Ajuste de canal de cor
+L	ColorArea	A026	Área de cor bidimensional
+L	ColorSlider	A027	Ajuste de canal de cor
+L	ColorSwatch	B035	Amostras de cor
+L	PresenceBadge	B038	Indicador de estado
+L	CounterBadge	E037	Selo ou contagem
+L	MenuButton	E003	Menu de comandos · MenuX
+L	NavDrawer	E004	Navegação de links
+L	CompoundButton	E001	Botão de ação · ButtonX
+L	ToolbarToggleButton	B002	Botão de alternância
+L	AriaLiveAnnouncer	A062	Anúncio de mudanças
+L	SearchBox	E021	Busca
+L	RadioGroup	E027	Escolha exclusiva
+L	InteractionTag	B023	Etiqueta
+L	RatingDisplay	B033	Avaliação
+L	InfoButton	B064	Ajuda sob demanda
+L	TeachingPopoverCarousel	A011	Visita guiada

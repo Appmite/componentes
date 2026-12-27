@@ -8,6 +8,12 @@ Este repositório detém a especificação, protótipos, estados, evolução, fo
 
 Aplicar a cada item a matriz G4, a aprovação G5 e os três formatos G3. Preservar contratos do perfil Preact herdado, inclusive grafias públicas, eventos, configuração de classes, escopo e ícones. Mudança incompatível exige transição versionada, equivalência demonstrada e manutenção de caminhos anteriores durante a migração.
 
+## C1.1 Escopo do catálogo
+
+O [catálogo de 180 componentes](CATALOGO.md) é a linha de base obrigatória da evolução do produto. Abrange 42 essenciais, 73 básicos e 65 avançados. A classificação indica disponibilidade planejada por necessidade de uso. As três categorias integram o escopo. Não descartar uma tarefa distinta por ocorrer em um único concorrente nem criar outro item apenas por variação de tema, fabricante, estilo ou nome. Reavaliar os [vínculos de origem](ORIGENS.md) em cada revisão G7. Preservar os IDs em eventuais mudanças de classificação.
+
+O registro de cada ID deve distinguir requisito, desenho de conjunto, aprovação, protótipo individual, implementação, evidências de compatibilidade e versão publicada. Na ausência de prova, aplicar o estado de requisito. Acervo herdado, nomenclatura pública de terceiros e presença em um desenho não promovem estado. Avaliar instalação seletiva, acessibilidade, modos claro e escuro, interação, dimensões, ausência de opcionais e erros por item e por composição. Em cada versão e formato G3 demonstrar a parcela coberta, a limitação e a alternativa utilizável. Não confundir as três categorias de uso com os três formatos de distribuição ou com a classificação do suporte sem JS.
+
 ## C2. ButtonX
 
 - Compor ícone esquerdo opcional, legenda opcional e ícone direito opcional nessa ordem visual de referência. Manter as combinações de texto, um ou dois ícones e somente ícone. Preservar dimensões dos ícones, centralização, tamanho, modo compacto e contenção de texto longo sem deslocamento. Testar RTL, rótulo extenso e ausência de biblioteca de ícones.
