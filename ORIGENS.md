@@ -32,7 +32,7 @@ No material inspecionado, a declaração de RangeField de Timeless associa dois 
 
 **Só nesta fonte** significa presença isolada no índice examinado. Há 51 casos assim. Outras edições ou composições podem oferecer a mesma função. O levantamento cobre os recortes indicados, sem presumir acesso a códigos comerciais, todos os submódulos, comportamento executado ou exclusividade de mercado. Todos os 18 nomes Pro têm destino, inclusive as oito variantes de A053. A meta de paridade continua aberta.
 
-- **estrutura** cobre páginas, shells, contêineres, regiões e navegação entre páginas. As composições pertencem ao Appmite ou ao hospedeiro. O mesmo vale para o shell Vaadin, as áreas de Dockview e Lumino, e o posicionamento de GridStack. A014 delimita somente o divisor operável.
+- **estrutura** cobre páginas, shells, contêineres, regiões e navegação entre páginas. As composições pertencem ao Appmite ou ao hospedeiro. O mesmo vale para o shell Vaadin, as áreas de Dockview e Lumino, e o posicionamento de GridStack. A015 delimita somente o divisor operável. A014 trata da janela flutuante.
 - **aparência** cobre estilos, movimento e temas aplicáveis a outros itens. Bibliotecas de ícones e design tokens são insumos. Não contar cada ícone ou combinação visual.
 - **suporte** abrange mecanismos, contexto, provedores, observadores, configuração e auxiliares internos. Adaptadores de framework, bundlers, Storybook e Sandpack permanecem ferramentas e integrações.
 - **privado** identifica entrada não pública no caminho observado em Spectrum. Não a promover como API suportada. Não distribuir código, ativos nem blocos comerciais.
@@ -160,6 +160,8 @@ Captura, prévia de arquivo, agenda, insígnias e calendário de atividade.
 - suporte — overlays.
 
 ## I · Ionic Core
+
+Para B045, slides é uma referência histórica. A [migração oficial](https://ionicframework.com/docs/react/slides) registra a remoção de IonSlides na versão 7. O diretório da coleta não confirma disponibilidade de API.
 
 Seleção por colunas e manipulação de listas por gesto.
 

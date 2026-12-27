@@ -11,6 +11,11 @@ Anexo de [C1.1](../RCF.md) válido para as três categorias. **Todos os recursos
 | [B018–B037](B018.md) | Seleção, formatos e arquivos | 20 |
 | [B038–B053](B038.md) | Dados, mídia e publicação | 16 |
 | [B054–B073](B054.md) | Valores, identidade e composição | 20 |
+| [A001–A015](A001.md) | Superfícies e fluxos especializados | 15 |
+| [A016–A032](A016.md) | Edição e escolhas complexas | 17 |
+| [A033–A039](A033.md) | Coleções e manipulação direta | 7 |
+| [A040–A052](A040.md) | Mídia e conteúdo dinâmico | 13 |
+| [A053–A065](A053.md) | Visualização, operação e acesso | 13 |
 
 Consultar a [lista por nome e uso](../CATALOGO.md), as [capacidades comerciais incorporadas](AMPLIADO.md) e o [índice das referências técnicas](evidencias/README.md). Nas fichas, as letras finais abrem as linhas exatas da coleta de origem. Na consulta local, abrir o TSV da mesma letra e filtrar pelo ID. O conteúdo normativo é formado pelas regras comuns, a ficha, os complementos aplicáveis e os [contratos globais](https://github.com/Appmite/RCF-transversal/blob/dev/CONTRATOS.md). A evidência externa documenta o universo comparado.
 
