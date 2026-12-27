@@ -35,7 +35,7 @@ Anexo de [C1.1](RCF.md) e [Personalização](PERSONALIZACAO.md). Usar os nomes, 
 ### Regras de atribuição
 
 - Aplicar a cor do símbolo sobre o fundo efetivo. Um ícone monocromático usa a tinta herdada do contexto, inclusive conteúdo sobre ação. Não criar variável de cor por ícone. A marca selecionada não substitui a indicação de foco. Para B034, B035, A026, A027 e A028 as cores só afetam a interface de edição. O valor, a escala de canais e a transparência pertencem aos dados.
-- A distinção entre área externa e detalhe interno é uma decisão de uso. Aplicar `control` à altura útil do controle, `row` à linha, `cell` à célula e `addon` à reserva lateral. Dimensão visual de alça, marca, símbolo e diâmetro não reduz a caixa de interação. Em B032, `rail` controla pista, `stroke` o aro e `thumb` a pega. Em A033 a largura visual da alça usa `rail` somente como traço de arraste, sem governar redimensionamento.
+- A distinção entre área externa e detalhe interno é uma decisão de uso. Aplicar `control` à altura útil do controle, `row` à linha, `cell` à célula e `addon` à reserva lateral. Dimensão visual de alça, marca, símbolo e diâmetro não reduz a caixa de interação. Em B032, `rail` controla pista, `stroke` o aro e `thumb` a pega. Em A033, usar `stroke` na guia de arraste, sem governar redimensionamento. Alterar a espessura da pista de B032 não pode atingir a guia da grade. A espessura da grade permanece independente de ambas.
 - Para E028 conferir que a altura interna comporta a pega, que há curso visível e que o movimento reflete o valor confirmado. Para B067 limitar a magnitude da sobreposição ao que mantém identidade e acesso. Em A031 usar a mesma escala de hora para a vista inteira. Em A035, validar medidas da janela antes da troca. Em A052 o símbolo de marca usa caixa preferida, mantendo conteúdo, razão e impressão. Uma forma funcional ou valor explícito restringe a personalização, inclusive em modo pleno.
 - A marca de escopo da chave vale nas três saídas. Para reaproveitamento em fonte conservar o nome e a semântica. Dependência de reserva, anel de foco e tipografia herdada contam na análise de custo. Não emitir automaticamente o conjunto inteiro de uma letra nem registrar um conjunto separado por ID. Não usar os códigos desta tabela como nomes CSS.
 
@@ -237,7 +237,7 @@ Anexo de [C1.1](RCF.md) e [Personalização](PERSONALIZACAO.md). Usar os nomes, 
 
 | ID e ficha | Simples | Avançado | Pleno |
 |---|---|---|---|
-| [A033 · Grade interativa](especificacoes/A033.md#a033) | T U S I N A B F D | `row pad grid-width panel-edge indent rail` | `region-min region-weight` |
+| [A033 · Grade interativa](especificacoes/A033.md#a033) | T U S I N A B F D | `row pad grid-width panel-edge indent stroke` | `region-min region-weight` |
 | [A034 · Coleção com navegação em grade](especificacoes/A033.md#a034) | T B S F A | `tile panel-edge panel-radius gap` | `region-min region-weight` |
 | [A035 · Coleção virtualizada](especificacoes/A033.md#a035) | T U | `row pad divider` | `region-weight` |
 | [A036 · Carregamento incremental](especificacoes/A033.md#a036) | T N A F | `stack message gap` | `region-min region-weight` |
