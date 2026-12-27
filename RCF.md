@@ -73,6 +73,8 @@ Aplicar C1.1, C5.1 e C7.1 dos [contratos globais](https://github.com/Appmite/RCF
 
 ### C5.5 Projeto verificável e classificação por tarefa
 
+Usar o [inventário de operações por formato](OPERACOES.md) com as fichas completas. Aplicar a [escolha de meios de G5](https://github.com/Appmite/RCF-transversal/blob/dev/PROTOTIPACAO.md#escolha-e-combinação-dos-meios-de-prototipação) à dúvida de cada tarefa. Preservar o caso de regressão de qualquer falha observada na prototipação. A eventual incorporação de HTML ou SCSS experimental ao controle cabe exclusivamente ao titular na etapa 8, após revisão.
+
 Vincular o ID à [pauta do conjunto](COBERTURA-CONJUNTO.md) e aplicar a [ordem de engenharia](https://github.com/Appmite/RCF-transversal/blob/dev/ENGENHARIA.md). Antes do desenho individual, registrar a variante representativa do conjunto e sua aprovação. Antes da implementação correspondente, exigir revisão integral do ID e dos percursos que dependem dele. A ficha escrita define requisitos, sem promover o estado visual. Um componente que usa outro não herda automaticamente sua aprovação.
 
 | Caso de fronteira | Comprovar separadamente | Circunstância que invalida a conclusão |

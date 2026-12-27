@@ -1,5 +1,7 @@
 # Contratos funcionais dos 180 componentes
 
+Para preparar os ensaios, cruzar a ficha com as [operações e contraprovas dos três formatos](../OPERACOES.md).
+
 Em cada ID, ler **Personalização** após a base sem script. A [norma de personalização](../PERSONALIZACAO.md) define como somar os três níveis, interpretar partes opcionais e testar a restrição individual em Linha, Acervo e folhas externas. As cores de um tema simples são compartilhadas por função.
 
 Consultar em conjunto o [dicionário comum](../REUTILIZACAO.md) e a [matriz por componente](../MATRIZ-REUSO.md). Toda nova capacidade deve declarar o contrato reaproveitado ou a diferença funcional que exige tratamento local.
