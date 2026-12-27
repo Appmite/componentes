@@ -25,3 +25,5 @@ Na compilação isolada com estilo compressed de **ButtonX.scss**, as duas orige
 - Comparar o painel visual do [DaisyUI](https://daisyui.com/components/dropdown/) e a coordenação de estado do [Zag.js](https://zagjs.com/components/react/menu) em ensaios separados. Alinhamento não comprova navegação por teclado. Preservar caso básico sem dependência externa.
 
 Condições para retirar os caminhos antigos de Appmite — resolver a fronteira MenuX/NavIcon, demonstrar as duas folhas e suas dependências em consumidor limpo, verificar G3–G6 e repetir as medições com pacote completo, sem registrar suporte antes da prova.
+
+O [ensaio posterior em navegador e sem JavaScript](ENSAIO-FORMULARIO.md) registra interferência entre menus e nos dados do formulário de origem.
