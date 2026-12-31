@@ -69,6 +69,8 @@ Aplicar o [ensaio de cascata](acervo/6c4449e/README.md) também por controle. CS
 
 ### C5.4 Falha de campo e retomada
 
+Aplicar o [contrato de campos compostos](CAMPOS-COMPOSTOS.md) ao integrar ações internas, seleção, ícones e ajuda de preenchimento. A integração visual não autoriza alteração implícita de valor, foco ou envio.
+
 Aplicar C1.1, C5.1 e C7.1 dos [contratos globais](https://github.com/Appmite/RCF-transversal/blob/dev/CONTRATOS.md). O controle identifica o campo, expõe instrução e erro associados e oferece destino de foco. O formulário coordena o resumo e a primeira correção. Selecionar a opção de um menu não confirma envio implicitamente. Testar edição com falha de rede, segunda tentativa e associação correta após reordenação. O [recorte do formulário](docs/prototipos/ampliacao/README.md) verifica apenas a acomodação visual.
 
 ### C5.5 Projeto verificável e classificação por tarefa

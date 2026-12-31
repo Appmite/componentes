@@ -140,6 +140,8 @@ Consulte as regras de acesso e cancele uma decisão dentro do painel, um nível 
 
 ## 04 · Corrigir o cadastro
 
+Aplicar a [composição de editor, unidade e ajuda](CAMPOS-COMPOSTOS.md). O destino da ajuda de cálculo também aparece no percurso 03.
+
 Preencha o cadastro, recupere o telefone inválido e preserve o texto ao tentar novamente.
 
 ### Identificar o contato
@@ -172,6 +174,8 @@ Preencha o cadastro, recupere o telefone inválido e preserve o texto ao tentar 
 
 
 ## 05 · Filtrar participantes
+
+Conferir a [seleção com ícones e qualificador](CAMPOS-COMPOSTOS.md). A escolha de lista fixa, a busca vinculada e a sugestão livre permanecem operações distintas.
 
 Encontre participantes, ajuste os critérios e transfira só as escolhas confirmadas.
 
