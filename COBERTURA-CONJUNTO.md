@@ -2,6 +2,10 @@
 
 Instrumento de [G5](https://github.com/Appmite/RCF-transversal/blob/dev/PROTOTIPACAO.md) e da [etapa 5](https://github.com/Appmite/RCF-transversal/blob/dev/ENGENHARIA.md). Usar com o [catálogo](CATALOGO.md), as [fichas](especificacoes/README.md), a [matriz de reuso](MATRIZ-REUSO.md) e os [limites de tema](VARIAVEIS.md). A classificação por frequência de uso não define a ordem de prova.
 
+## Revisão 11 · conjunto preparado
+
+O [caderno de conjunto](docs/prototipos/conjunto/README.md) dá uma referência primária própria a cada um dos 180 IDs, incluindo os 25 candidatos da triagem e os 155 restantes. Consultar o [localizador dos quatro contextos](docs/prototipos/conjunto/INDICE.md) e as [decisões por operação](DECISOES.md). Os vínculos originais a seguir continuam como indícios do estúdio de layout. O novo conjunto cobre os IDs por desenho próprio sem atribuir novos comportamentos ao estúdio anterior. A conferência estrutural e o aceite visual são registros distintos.
+
 ## O que está localizado
 
 Conferência estrutural do [estúdio de referência](https://github.com/Appmite/Appmite/blob/a0e08b6f4d49dd73f414282e86af55a99e13f65f/docs/prototipos/estudio/README.md). Cada uma das 24 cenas tem destino e grupo em Linha e Acervo, claro e escuro, nos três tamanhos estáticos. Total de 288 vistas. Na coluna de cena, o destino de exemplo aponta para Linha claro no celular. Para inspecionar no arquivo original, selecionar mobile.svg, tablet.svg ou desktop.svg e a vista com tema, modo e sufixo indicados, como em `acervo-escuro-invalido`. A prévia do GitHub pode não navegar para a vista interna.

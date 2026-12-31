@@ -1,5 +1,7 @@
 # Contratos funcionais dos 180 componentes
 
+O [localizador visual](../docs/prototipos/conjunto/INDICE.md) faz o caminho de cada ficha para a variante de conjunto e para os quatro desenhos. O [caderno de revisão](../docs/prototipos/conjunto/README.md) explica a autoria e os limites da evidência.
+
 Ler cada ID com as [decisões de projeto e rotas de prova](../DECISOES.md). Localizar o mesmo identificador para conferir o caso representativo, a condição de limite e o resultado exigido de cada operação.
 
 Para preparar os ensaios, cruzar a ficha com as [operações e contraprovas dos três formatos](../OPERACOES.md).
