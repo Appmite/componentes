@@ -1,5 +1,7 @@
 # Operações a provar nos três formatos
 
+Consultar as [decisões por operação](DECISOES.md) para separar a expectativa de cada verbo nos formatos H, J e F.
+
 Complemento de [C5.5](RCF.md#c55-projeto-verificável-e-classificação-por-tarefa) na etapa 4 de [Engenharia](https://github.com/Appmite/RCF-transversal/blob/dev/ENGENHARIA.md). O vínculo de cada ID abre a ficha que define variantes, transições, riscos, **base sem script** e partes. Consultar também [capacidades ampliadas](especificacoes/AMPLIADO.md) e [comportamentos comuns](MATRIZ-REUSO.md). As colunas abaixo fixam **699 verificações de operação em 180 IDs** e uma contraprova por ID. Cada expressão entre vírgulas na segunda coluna é verificável separadamente. A mesma operação em dois controles exige duas provas. Não é contagem de funcionalidades exclusivas.
 
 ## Como preparar e ler o ensaio

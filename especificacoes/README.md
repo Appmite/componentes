@@ -1,5 +1,7 @@
 # Contratos funcionais dos 180 componentes
 
+Ler cada ID com as [decisões de projeto e rotas de prova](../DECISOES.md). Localizar o mesmo identificador para conferir o caso representativo, a condição de limite e o resultado exigido de cada operação.
+
 Para preparar os ensaios, cruzar a ficha com as [operações e contraprovas dos três formatos](../OPERACOES.md).
 
 Em cada ID, ler **Personalização** após a base sem script. A [norma de personalização](../PERSONALIZACAO.md) define como somar os três níveis, interpretar partes opcionais e testar a restrição individual em Linha, Acervo e folhas externas. As cores de um tema simples são compartilhadas por função.
